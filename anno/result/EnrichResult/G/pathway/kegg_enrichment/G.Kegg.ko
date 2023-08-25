@@ -1,0 +1,107 @@
+#Gene_id	KO|e_value|Database_Genes|Anno
+Seita.2G032500.v2.2	K03676|2.65677e-41|sita:101752781|(RefSeq) glutaredoxin-C9-like; K03676 glutaredoxin 3
+Seita.2G134500.v2.2	K08099|2.24811e-40|zma:103632406|(RefSeq) chlorophyllase-2, chloroplastic; K08099 chlorophyllase [EC:3.1.1.14]
+Seita.2G205900.v2.2	K12126|4.88409e-12|smo:SELMODRAFT_114141|(RefSeq) hypothetical protein; K12126 phytochrome-interacting factor 3
+Seita.2G228400.v2.2	K04733|5.04101e-76|rcu:8285173|(RefSeq) G-type lectin S-receptor-like serine/threonine-protein kinase At2g19130
+Seita.2G238600.v2.2	K03327|0|sita:101755749|(RefSeq) protein DETOXIFICATION 27; K03327 multidrug resistance protein, MATE family
+Seita.2G258500.v2.2	K00434|1.50693e-163|obr:102718860|(RefSeq) uncharacterized LOC102718860
+Seita.2G314200.v2.2	K04733|1.58756e-151|sita:101757922|(RefSeq) G-type lectin S-receptor-like serine/threonine-protein kinase At2g19130 isoform X2
+Seita.2G351500.v2.2	K01082|0|sita:101782630|(RefSeq) putative PAP-specific phosphatase, mitochondrial isoform X1; K01082 3'(2'), 5'-bisphosphate nucleotidase [EC:3.1.3.7]
+Seita.2G367800.v2.2	K14503|1.55537e-131|sita:101762644|(RefSeq) protein BZR1 homolog 1; K14503 brassinosteroid resistant 1/2
+Seita.2G377900.v2.2	K03437|3.29863e-07|olu:OSTLU_87970|(RefSeq) predicted protein; K03437 RNA methyltransferase, TrmH family
+Seita.2G403000.v2.2	K14778|0|sita:101779279|(RefSeq) DEAD-box ATP-dependent RNA helicase 36; K14778 ATP-dependent RNA helicase DDX49/DBP8 [EC:3.6.4.13]
+Seita.2G424400.v2.2	K10960|1.07719e-67|atr:18422248|(RefSeq) GDSL esterase/lipase At1g74460 isoform X1
+Seita.3G037100.v2.2	K10900|0|sita:101776716|(RefSeq) ATP-dependent DNA helicase Q-like SIM isoform X1; K10900 werner syndrome ATP-dependent helicase [EC:3.6.4.12]
+Seita.3G044600.v2.2	K09284|4.81054e-179|bdi:100828894|(RefSeq) floral homeotic protein APETALA 2 isoform X1; K09284 AP2-like factor, euAP2 lineage
+Seita.3G078800.v2.2	K04730|0|mus:103999700|(RefSeq) proline-rich receptor-like protein kinase PERK1
+Seita.3G088800.v2.2	K18054|0|sita:101783070|(RefSeq) mugineic-acid 3-dioxygenase; K18054 2'-deoxymugineic-acid 2'-dioxygenase / mugineic-acid 3-dioxygenase [EC:1.14.11.25]
+Seita.3G101400.v2.2	K13420|1.00986e-131|cit:102618529|(RefSeq) LRR receptor-like serine/threonine-protein kinase FLS2; K13420 LRR receptor-like serine/threonine-protein kinase FLS2 [EC:2.7.11.1]
+Seita.3G171200.v2.2	K12938|4.30311e-110|fve:101302986|(RefSeq) anthocyanidin 5,3-O-glucosyltransferase; K12938 anthocyanidin 5,3-O-glucosyltransferase [EC:2.4.1.-]
+Seita.3G178000.v2.2	K01870|1.69608e-08|smo:SELMODRAFT_437676|(RefSeq) hypothetical protein; K01870 isoleucyl-tRNA synthetase [EC:6.1.1.5]
+Seita.3G217700.v2.2	K05909|0|sita:101754440|(RefSeq) laccase-13; K05909 laccase [EC:1.10.3.2]
+Seita.3G272600.v2.2	K09286|3.19327e-33|pda:103707265|(RefSeq) ethylene-responsive transcription factor ERF071-like; K09286 EREBP-like factor
+Seita.3G297100.v2.2	K05909|0|sita:101760937|(RefSeq) laccase-25; K05909 laccase [EC:1.10.3.2]
+Seita.1G077900.v2.2	K09422|2.08337e-46|sita:101767992|(RefSeq) transcription factor GAMYB; K09422 transcription factor MYB, plant
+Seita.3G356600.v2.2	K13366|0|sita:101771622|(RefSeq) polyamine oxidase; K13366 polyamine oxidase [EC:1.5.3.16 1.5.3.-]
+Seita.3G360400.v2.2	K18443|0|bdi:100825923|(RefSeq) ARF guanine-nucleotide exchange factor GNL2; K18443 golgi-specific brefeldin A-resistance guanine nucleotide exchange factor 1
+Seita.3G386200.v2.2	K12581|9.13128e-22|bna:106383523|(RefSeq) NAC domain-containing protein 89-like
+Seita.3G402100.v2.2	K00924|4.10338e-107|aly:ARALYDRAFT_473063|(RefSeq) hypothetical protein
+Seita.4G011000.v2.2	K19589|3.50973e-92|mtr:MTR_4g024860|(RefSeq) SLOW growth protein; K19589 release factor glutamine methyltransferase [EC:2.1.1.297]
+Seita.4G014200.v2.2	K01381|1.93145e-23|smo:SELMODRAFT_13348|(RefSeq) hypothetical protein; K22683 aspartyl protease family protein [EC:3.4.23.-]
+Seita.4G014300.v2.2	K02882|1.94668e-30|adu:107496420|(RefSeq) aspartic proteinase nepenthesin-1; K22683 aspartyl protease family protein [EC:3.4.23.-]
+Seita.4G014500.v2.2	K02882|5.69817e-31|adu:107496420|(RefSeq) aspartic proteinase nepenthesin-1; K22683 aspartyl protease family protein [EC:3.4.23.-]
+Seita.4G055600.v2.2	K10684|9.69687e-15|cvr:CHLNCDRAFT_134704|(RefSeq) hypothetical protein; K10684 ubiquitin-like 1-activating enzyme E1 A [EC:6.2.1.45]
+Seita.4G087500.v2.2	K04733|2.23629e-150|nnu:104609272|(RefSeq) serine/threonine-protein kinase At5g01020-like
+Seita.4G157500.v2.2	K12581|4.14558e-20|bna:106383523|(RefSeq) NAC domain-containing protein 89-like
+Seita.4G225500.v2.2	K13201|3.81148e-69|apro:F751_2792|(RefSeq) Nucleolysin TIAR; K13201 nucleolysin TIA-1/TIAR
+Seita.4G253500.v2.2	K01365|0|zma:542561|(RefSeq) maize insect resistance 1 precursor; K01365 cathepsin L [EC:3.4.22.15]
+Seita.4G263400.v2.2	K12581|1.29489e-21|bna:106383523|(RefSeq) NAC domain-containing protein 89-like
+Seita.4G267100.v2.2	K20294|0|sita:101772695|(RefSeq) conserved oligomeric Golgi complex subunit 7; K20294 conserved oligomeric Golgi complex subunit 7
+Seita.5G007500.v2.2	K09873|6.15204e-127|sita:101764478|(RefSeq) aquaporin TIP4-4; K09873 aquaporin TIP
+Seita.5G029100.v2.2	K15920|0|sita:101772162|(RefSeq) beta-xylosidase/alpha-L-arabinofuranosidase 1; K15920 xylan 1,4-beta-xylosidase [EC:3.2.1.37]
+Seita.5G043800.v2.2	K09422|6.18778e-81|sita:101760322|(RefSeq) transcription factor CSA; K09422 transcription factor MYB, plant
+Seita.5G052000.v2.2	K10960|0|sita:101769245|(RefSeq) geranylgeranyl diphosphate reductase, chloroplastic; K10960 geranylgeranyl diphosphate/geranylgeranyl-bacteriochlorophyllide a reductase [EC:1.3.1.111]
+Seita.5G129900.v2.2	K20279|6.31979e-164|mtr:MTR_1g097690|(RefSeq) type I inositol-1,4,5-trisphosphate 5-phosphatase; K20279 synaptojanin [EC:3.1.3.36]
+Seita.5G144700.v2.2	K10999|4.42163e-131|vvi:100261696|(RefSeq) cellulose synthase A catalytic subunit 8 [UDP-forming]; K10999 cellulose synthase A [EC:2.4.1.12]
+Seita.5G162900.v2.2	K10393|0|sita:101779884|(RefSeq) kinesin-like protein KIN-13A; K10393 kinesin family member 2/24
+Seita.5G195700.v2.2	K15407|2.1063e-19|csl:COCSUDRAFT_65423|(RefSeq) tRNA-guanine transglycosylase; K15407 queuine tRNA-ribosyltransferase subunit QTRTD1 [EC:2.4.2.29]
+Seita.5G233300.v2.2	K09419|2.64663e-169|sita:101754496|(RefSeq) heat stress transcription factor C-1a; K09419 heat shock transcription factor, other eukaryote
+Seita.5G309200.v2.2	K12938|4.38177e-114|fve:101302986|(RefSeq) anthocyanidin 5,3-O-glucosyltransferase; K12938 anthocyanidin 5,3-O-glucosyltransferase [EC:2.4.1.-]
+Seita.5G325900.v2.2	K10418|0|bvg:104905045|(RefSeq) rop guanine nucleotide exchange factor 12
+Seita.5G341100.v2.2	K05391|0|zma:100273558|(RefSeq) uncharacterized protein LOC100273558; K05391 cyclic nucleotide gated channel, plant
+Seita.5G355300.v2.2	K09422|0|sita:101777603|(RefSeq) transcription factor GAMYB; K09422 transcription factor MYB, plant
+Seita.5G416100.v2.2	K16818|3.48453e-63|gmx:100801635|(RefSeq) phospholipase A(1) DAD1, chloroplastic; K16818 phospholipase A1 [EC:3.1.1.32]
+Seita.1G157400.v2.2	K00913|0|sita:101772461|(RefSeq) inositol-tetrakisphosphate 1-kinase 4; K00913 inositol-1,3,4-trisphosphate 5/6-kinase / inositol-tetrakisphosphate 1-kinase [EC:2.7.1.134]
+Seita.5G433500.v2.2	K15196|1.86925e-20|smo:SELMODRAFT_417248|(RefSeq) hypothetical protein; K15196 transcription factor IIIB 90 kDa subunit
+Seita.6G090400.v2.2	K13065|0|sita:101762348|(RefSeq) agmatine coumaroyltransferase-2; K13065 shikimate O-hydroxycinnamoyltransferase [EC:2.3.1.133]
+Seita.6G101400.v2.2	K12938|1.8621e-105|fve:101302986|(RefSeq) anthocyanidin 5,3-O-glucosyltransferase; K12938 anthocyanidin 5,3-O-glucosyltransferase [EC:2.4.1.-]
+Seita.6G169400.v2.2	K11975|0|sita:101768180|(RefSeq) probable E3 ubiquitin-protein ligase RNF217; K11975 E3 ubiquitin-protein ligase RNF144 [EC:2.3.2.31]
+Seita.6G169800.v2.2	K12663|1.78755e-17|aip:107640222|(RefSeq) delta(3,5)-Delta(2,4)-dienoyl-CoA isomerase, peroxisomal-like; K12663 Delta3,5-Delta2,4-dienoyl-CoA isomerase [EC:5.3.3.21]
+Seita.6G203200.v2.2	K14445|0|sita:101770600|(RefSeq) tonoplast dicarboxylate transporter; K14445 solute carrier family 13 (sodium-dependent dicarboxylate transporter), member 2/3/5
+Seita.7G030500.v2.2	K13100|0|sita:101770091|(RefSeq) pre-mRNA-splicing factor cwc22; K13100 pre-mRNA-splicing factor CWC22
+Seita.7G045200.v2.2	K16190|1.76194e-13|bdi:100843665|(RefSeq) transcription factor TDR; K16190 glucuronokinase [EC:2.7.1.43]
+Seita.7G053800.v2.2	K00512|5.63901e-07|vvi:100265476|(RefSeq) cytochrome P450 82C4-like
+Seita.7G058500.v2.2	K10400|0|sita:101771406|(RefSeq) kinesin-like protein KIN-12A; K10400 kinesin family member 15
+Seita.1G196600.v2.2	K08819|0|sita:101780330|(RefSeq) probable serine/threonine-protein kinase At1g54610; K08819 cyclin-dependent kinase 12/13 [EC:2.7.11.23]
+Seita.7G132000.v2.2	K00850|0|sita:101768461|(RefSeq) ATP-dependent 6-phosphofructokinase 2; K00850 6-phosphofructokinase 1 [EC:2.7.1.11]
+Seita.7G150500.v2.2	K01183|1.31773e-175|sita:101763587|(RefSeq) endochitinase A; K01183 chitinase [EC:3.2.1.14]
+Seita.7G163700.v2.2	K13103|0|sita:101774673|(RefSeq) septin and tuftelin-interacting protein 1 homolog 1; K13103 tuftelin-interacting protein 11
+Seita.7G172700.v2.2	K01807|1.42697e-18|nnu:104595031|(RefSeq) probable ribose-5-phosphate isomerase 2; K01807 ribose 5-phosphate isomerase A [EC:5.3.1.6]
+Seita.7G189500.v2.2	K09873|6.03861e-139|sita:101760364|(RefSeq) probable aquaporin TIP5-1; K09873 aquaporin TIP
+Seita.7G205900.v2.2	K00108|0|sita:101780348|(RefSeq) protein HOTHEAD
+Seita.7G245900.v2.2	K19613|3.22495e-82|vvi:100852948|(RefSeq) putative disease resistance protein At3g14460
+Seita.7G249900.v2.2	K08202|0|sita:101760228|(RefSeq) organic cation/carnitine transporter 4; K08202 MFS transporter, OCT family, solute carrier family 22 (organic cation transporter), member 4/5
+Seita.7G268100.v2.2	K10532|0|sita:101754273|(RefSeq) heparan-alpha-glucosaminide N-acetyltransferase isoform X1; K10532 heparan-alpha-glucosaminide N-acetyltransferase [EC:2.3.1.78]
+Seita.7G290600.v2.2	K09286|5.38775e-23|ath:AT1G43160|(RefSeq) related to AP2 6; K09286 EREBP-like factor
+Seita.7G318200.v2.2	K03013|6.40265e-116|sita:101756433|(RefSeq) DNA-directed RNA polymerase V subunit 5A-like; K03013 DNA-directed RNA polymerases I, II, and III subunit RPABC1
+Seita.8G027200.v2.2	K03013|3.52214e-155|sita:101768881|(RefSeq) DNA-directed RNA polymerase V subunit 5A; K03013 DNA-directed RNA polymerases I, II, and III subunit RPABC1
+Seita.8G049800.v2.2	K04730|0|dosa:Os11t0692500-00|(RAP-DB) Protein kinase, catalytic domain domain containing protein.
+Seita.8G082400.v2.2	K14664|6.66213e-06|sind:105156767|(RefSeq) IAA-amino acid hydrolase ILR1-like 2 isoform X1; K14664 IAA-amino acid hydrolase [EC:3.5.1.-]
+Seita.8G129900.v2.2	K04730|5.08772e-116|obr:102722826|(RefSeq) serine/threonine-protein kinase CDL1-like
+Seita.8G142500.v2.2	K16040|5.79695e-74|vvi:100233030|(RefSeq) O-methyltransferase; K16040 trans-resveratrol di-O-methyltransferase [EC:2.1.1.240]
+Seita.1G223800.v2.2	K01206|1.61288e-39|aly:ARALYDRAFT_475890|(RefSeq) hypothetical protein; K01206 alpha-L-fucosidase [EC:3.2.1.51]
+Seita.1G224500.v2.2	K01206|5.73517e-36|brp:103831209|(RefSeq) alpha-L-fucosidase 3; K01206 alpha-L-fucosidase [EC:3.2.1.51]
+Seita.8G206100.v2.2	K08150|2.3795e-40|bvg:104888509|(RefSeq) inositol transporter 1; K08150 MFS transporter, SP family, solute carrier family 2 (myo-inositol transporter), member 13
+Seita.9G043300.v2.2	K06617|0|sita:101763493|(RefSeq) probable galactinol--sucrose galactosyltransferase 2; K06617 raffinose synthase [EC:2.4.1.82]
+Seita.9G116700.v2.2	K06883|0|sita:101784963|(RefSeq) GPN-loop GTPase 3 isoform X1; K06883 uncharacterized protein
+Seita.9G119700.v2.2	K00888|0|sita:101759858|(RefSeq) phosphatidylinositol 4-kinase alpha 1 isoform X1; K00888 phosphatidylinositol 4-kinase A [EC:2.7.1.67]
+Seita.9G160700.v2.2	K16189|0|sita:101760676|(RefSeq) transcription factor PIF1 isoform X1; K16189 phytochrome-interacting factor 4
+Seita.9G183500.v2.2	K12153|2.26758e-164|zma:103644042|(RefSeq) tyrosine N-monooxygenase; K12153 phenylalanine N-monooxygenase [EC:1.14.14.40]
+Seita.9G193500.v2.2	K09874|1.25726e-180|sita:101768250|(RefSeq) aquaporin NIP3-1; K09874 aquaporin NIP
+Seita.9G199700.v2.2	K20478|2.38004e-18|smo:SELMODRAFT_446143|(RefSeq) hypothetical protein; K20478 golgin subfamily B member 1
+Seita.9G242900.v2.2	K05280|0|sita:101759053|(RefSeq) flavonoid 3'-monooxygenase CYP75B3; K05280 flavonoid 3'-monooxygenase [EC:1.14.14.82]
+Seita.9G244600.v2.2	K05280|0|sita:101763802|(RefSeq) flavonoid 3'-monooxygenase CYP75B4; K05280 flavonoid 3'-monooxygenase [EC:1.14.14.82]
+Seita.9G252300.v2.2	K13464|9.42878e-75|sita:105915211|(RefSeq) protein TIFY 11b; K13464 jasmonate ZIM domain-containing protein
+Seita.1G259800.v2.2	K09873|1.34962e-153|sita:101752737|(RefSeq) probable aquaporin TIP5-1; K09873 aquaporin TIP
+Seita.1G279300.v2.2	K18485|3.40332e-25|vvi:100259155|(RefSeq) transcription factor bHLH96; K18485 myogenic factor 6
+Seita.9G346800.v2.2	K00799|1.28513e-153|sita:101763376|(RefSeq) uncharacterized protein LOC101763376; K00799 glutathione S-transferase [EC:2.5.1.18]
+Seita.9G359300.v2.2	K01365|1.71411e-93|egu:105038572|(RefSeq) zingipain-2-like
+Seita.9G397000.v2.2	K05280|4.48222e-134|vvi:100263810|(RefSeq) flavonoid 3'-monooxygenase-like; K05280 flavonoid 3'-monooxygenase [EC:1.14.14.82]
+Seita.9G407600.v2.2	K03239|2.38396e-41|rcu:8276560|(RefSeq) methylthioribose-1-phosphate isomerase; K03239 translation initiation factor eIF-2B subunit alpha
+Seita.9G437000.v2.2	K05909|0|sita:101786585|(RefSeq) laccase-3; K05909 laccase [EC:1.10.3.2]
+Seita.9G470500.v2.2	K19891|8.90419e-73|atr:18423853|(RefSeq) glucan endo-1,3-beta-glucosidase 3; K19891 glucan endo-1,3-beta-glucosidase 1/2/3 [EC:3.2.1.39]
+Seita.9G499700.v2.2	K02184|1.05356e-90|pvu:PHAVU_011G141900g|(RefSeq) hypothetical protein; K02184 formin 2
+Seita.9G506200.v2.2	K17469|0|sita:101765017|(RefSeq) low affinity sulfate transporter 3; K17469 sulfate transporter 2, low-affinity
+Seita.9G511000.v2.2	K00121|0|sita:101784324|(RefSeq) alcohol dehydrogenase-like 7; K00121 S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase [EC:1.1.1.1]
+Seita.9G515500.v2.2	K00750|0|sly:101260637|(RefSeq) UDP-glucuronate:xylan alpha-glucuronosyltransferase 2; K20890 xylan alpha-glucuronosyltransferase [EC:2.4.1.-]
+Seita.1G317400.v2.2	K13947|0|sita:101754121|(RefSeq) auxin efflux carrier component 1a; K13947 auxin efflux carrier family

@@ -1,0 +1,3 @@
+string_actions          /share/work/database/STRING/latest/PLN_actions.txt
+string_links		~/tmp/A/zero/database/3702.protein.links.v11.5.txt
+string_sequences	~/tmp/A/zero/database/3702.protein.sequences.v11.5.fa

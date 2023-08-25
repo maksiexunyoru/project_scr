@@ -1,0 +1,56 @@
+#Gene name	Portein name in COG	E_value	Identity	Score	Organism	COG id	COG class defination	Function code	Functional categories	Function class defination
+Seita.2G228400.v2.2	YOR231w	7e-21	70/218(32.11)	99.8	Sce	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.2G238600.v2.2	SPCC4B3.13	1e-28	116/447(25.95)	120	Spo	COG0534	Na+-driven multidrug efflux pump	[V]	CELLULAR PROCESSES AND SIGNALING	Defense mechanisms 
+Seita.2G258500.v2.2	STM0233	1e-08	46/154(29.87)	58.2	Sty	COG3979	Uncharacterized protein contain chitin-binding domain type 3	[R]	POORLY CHARACTERIZED	General function prediction only 
+Seita.2G314200.v2.2	lin1934_1	1e-20	60/196(30.61)	96.7	Lin	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.2G351500.v2.2	SPCC1753.04	1e-31	102/339(30.09)	126	Spo	COG1218	3'-Phosphoadenosine 5'-phosphosulfate (PAPS) 3'-phosphatase	[P]	METABOLISM	Inorganic ion transport and metabolism 
+Seita.2G377900.v2.2	aq_1661	1e-30	60/181(33.15)	119	Aae	COG0566	rRNA methylases	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+Seita.2G403000.v2.2	SPBC543.06c	1e-104	186/429(43.36)	326	Spo	COG0513	Superfamily II DNA and RNA helicases	[LKJ]	--	--
+Seita.3G037100.v2.2	RSc3025	9e-46	111/273(40.66)	177	Rso	COG0514	Superfamily II DNA helicase	[L]	INFORMATION STORAGE AND PROCESSING	Replication, recombination and repair 
+Seita.3G078800.v2.2	BS_yloP_1	3e-18	65/203(32.02)	89.0	Bsu	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.3G088800.v2.2	PA4191	5e-23	85/284(29.93)	99.8	Pae	COG3491	Isopenicillin N synthase and related dioxygenases	[R]	POORLY CHARACTERIZED	General function prediction only 
+Seita.3G170500.v2.2	mll5057	5e-35	53/91(58.24)	122	Mlo	COG0292	Ribosomal protein L20	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+Seita.3G297100.v2.2	YFL041w	2e-40	148/534(27.72)	157	Sce	COG2132	Putative multicopper oxidases	[Q]	METABOLISM	Secondary metabolites biosynthesis, transport and catabolism 
+Seita.1G063900.v2.2	VNG2501C	8e-26	60/139(43.17)	105	Hbs	COG0518	GMP synthase - Glutamine amidotransferase domain	[F]	METABOLISM	Nucleotide transport and metabolism 
+Seita.3G356600.v2.2	alr7169	3e-11	59/226(26.11)	65.9	Nos	COG1231	Monoamine oxidase	[E]	METABOLISM	Amino acid transport and metabolism 
+Seita.3G360400.v2.2	SPBC211.03c	1e-42	143/486(29.42)	173	Spo	COG5307	SEC7 domain proteins	[R]	POORLY CHARACTERIZED	General function prediction only 
+Seita.3G383600.v2.2	SMc01172	2e-91	137/294(46.60)	283	Sme	COG2897	Rhodanese-related sulfurtransferase	[P]	METABOLISM	Inorganic ion transport and metabolism 
+Seita.3G400100.v2.2	PA3200	3e-17	40/82(48.78)	85.5	Pae	COG0613	Predicted metal-dependent phosphoesterases (PHP family)	[R]	POORLY CHARACTERIZED	General function prediction only 
+Seita.4G087500.v2.2	CAC0404_1	5e-20	69/221(31.22)	92.4	Cac	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.5G007500.v2.2	MTH103	4e-12	74/239(30.96)	65.9	Mth	COG0580	Glycerol uptake facilitator and related permeases (Major Intrinsic Protein Family)	[G]	METABOLISM	Carbohydrate transport and metabolism 
+Seita.5G029100.v2.2	XF0845	6e-66	155/431(35.96)	239	Xfa	COG1472	Beta-glucosidase-related glycosidases	[G]	METABOLISM	Carbohydrate transport and metabolism 
+Seita.5G043800.v2.2	ECU11g1690	7e-23	52/115(45.22)	96.7	Ecu	COG5147	Myb superfamily proteins, including transcription factors and mRNA splicing factors	[KAD]	--	--
+Seita.5G052000.v2.2	alr0128	2e-139	213/374(56.95)	411	Nos	COG0644	Dehydrogenases (flavoproteins)	[C]	METABOLISM	Energy production and conversion 
+Seita.5G129900.v2.2	SPBC577.13_2	2e-41	91/257(35.41)	156	Spo	COG5411	Phosphatidylinositol 5-phosphate phosphatase	[T]	CELLULAR PROCESSES AND SIGNALING	Signal transduction mechanisms 
+Seita.5G162900.v2.2	ECU11g0470	9e-64	137/336(40.77)	228	Ecu	COG5059	Kinesin-like protein	[Z]	CELLULAR PROCESSES AND SIGNALING	Cytoskeleton 
+Seita.5G233300.v2.2	SPAC2E12.02.02	1e-18	45/96(46.88)	88.2	Spo	COG5169	Heat shock transcription factor	[K]	INFORMATION STORAGE AND PROCESSING	Transcription 
+Seita.6G169800.v2.2	BS_vpr	4e-15	111/396(28.03)	82.0	Bsu	COG1404	Subtilisin-like serine proteases	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+Seita.6G203200.v2.2	SA1732	2e-62	147/442(33.26)	218	Sau	COG0471	Di- and tricarboxylate transporters	[P]	METABOLISM	Inorganic ion transport and metabolism 
+Seita.7G057500.v2.2	SPAC644.12	1e-120	279/585(47.69)	391	Spo	COG5147	Myb superfamily proteins, including transcription factors and mRNA splicing factors	[KAD]	--	--
+Seita.7G058500.v2.2	SPAC1834.07	1e-67	153/382(40.05)	241	Spo	COG5059	Kinesin-like protein	[Z]	CELLULAR PROCESSES AND SIGNALING	Cytoskeleton 
+Seita.1G196600.v2.2	SPAC2F3.15	1e-71	134/301(44.52)	248	Spo	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.7G132000.v2.2	BB0727	2e-102	170/387(43.93)	319	Bbu	COG0205	6-phosphofructokinase	[G]	METABOLISM	Carbohydrate transport and metabolism 
+Seita.7G172700.v2.2	YGL114w	4e-22	151/693(21.79)	103	Sce	COG1297	Predicted membrane protein	[S]	POORLY CHARACTERIZED	Function unknown 
+Seita.7G189500.v2.2	slr2057	4e-10	74/234(31.62)	60.8	Syn	COG0580	Glycerol uptake facilitator and related permeases (Major Intrinsic Protein Family)	[G]	METABOLISM	Carbohydrate transport and metabolism 
+Seita.7G205900.v2.2	PA4100	3e-24	150/576(26.04)	109	Pae	COG2303	Choline dehydrogenase and related flavoproteins	[E]	METABOLISM	Amino acid transport and metabolism 
+Seita.7G249900.v2.2	AGc4107	3e-22	114/410(27.80)	101	Atu	COG0477	Permeases of the major facilitator superfamily	[GEPR]	--	--
+Seita.7G268100.v2.2	CC0541	8e-22	106/341(31.09)	99.0	Ccr	COG4299	Uncharacterized conserved protein	[S]	POORLY CHARACTERIZED	Function unknown 
+Seita.7G318200.v2.2	ECU07g0960	8e-11	51/199(25.63)	61.2	Ecu	COG2012	DNA-directed RNA polymerase, subunit H, RpoH/RPB5	[K]	INFORMATION STORAGE AND PROCESSING	Transcription 
+Seita.8G027200.v2.2	YBR154c	2e-32	71/202(35.15)	121	Sce	COG2012	DNA-directed RNA polymerase, subunit H, RpoH/RPB5	[K]	INFORMATION STORAGE AND PROCESSING	Transcription 
+Seita.8G049800.v2.2	lin1934_1	5e-18	66/221(29.86)	88.2	Lin	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.8G129900.v2.2	YJL164c	1e-17	71/251(28.29)	87.0	Sce	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.8G142500.v2.2	mll8050	2e-15	68/253(26.88)	78.6	Mlo	COG0500	SAM-dependent methyltransferases	[QR]	--	--
+Seita.8G206100.v2.2	BS_ywtG	1e-43	141/440(32.05)	164	Bsu	COG0477	Permeases of the major facilitator superfamily	[GEPR]	--	--
+Seita.9G116700.v2.2	YLR243w	4e-98	141/258(54.65)	294	Sce	COG1100	GTPase SAR1 and related small G proteins	[R]	POORLY CHARACTERIZED	General function prediction only 
+Seita.9G183500.v2.2	all1361	1e-13	50/153(32.68)	75.5	Nos	COG2124	Cytochrome P450	[Q]	METABOLISM	Secondary metabolites biosynthesis, transport and catabolism 
+Seita.9G193500.v2.2	SP1778	3e-19	67/206(32.52)	86.7	Spn	COG0580	Glycerol uptake facilitator and related permeases (Major Intrinsic Protein Family)	[G]	METABOLISM	Carbohydrate transport and metabolism 
+Seita.9G242900.v2.2	alr4833	2e-26	62/189(32.80)	113	Nos	COG2124	Cytochrome P450	[Q]	METABOLISM	Secondary metabolites biosynthesis, transport and catabolism 
+Seita.9G244600.v2.2	BH0579	8e-29	87/294(29.59)	120	Bha	COG2124	Cytochrome P450	[Q]	METABOLISM	Secondary metabolites biosynthesis, transport and catabolism 
+Seita.1G259800.v2.2	mll6943	4e-12	66/237(27.85)	65.9	Mlo	COG0580	Glycerol uptake facilitator and related permeases (Major Intrinsic Protein Family)	[G]	METABOLISM	Carbohydrate transport and metabolism 
+Seita.9G359300.v2.2	MA1513_1	1e-08	59/218(27.06)	58.2	Mac	COG4870	Cysteine protease	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+Seita.9G369400.v2.2	alr4412	6e-22	116/492(23.58)	103	Nos	COG2304	Uncharacterized protein containing a von Willebrand factor type A (vWA) domain	[R]	POORLY CHARACTERIZED	General function prediction only 
+Seita.9G397000.v2.2	alr1450	3e-18	59/202(29.21)	89.7	Nos	COG2124	Cytochrome P450	[Q]	METABOLISM	Secondary metabolites biosynthesis, transport and catabolism 
+Seita.9G470100.v2.2	SPAC4D7.01c	0.0	388/1228(31.60)	603	Spo	COG5307	SEC7 domain proteins	[R]	POORLY CHARACTERIZED	General function prediction only 
+Seita.9G506200.v2.2	PA1647	1e-60	165/561(29.41)	217	Pae	COG0659	Sulfate permease and related transporters (MFS superfamily)	[P]	METABOLISM	Inorganic ion transport and metabolism 
+Seita.9G511000.v2.2	YPO1502	1e-102	161/372(43.28)	313	Ype	COG1062	Zn-dependent alcohol dehydrogenases, class III	[C]	METABOLISM	Energy production and conversion 
+Seita.9G515500.v2.2	SMc04081	1e-23	80/259(30.89)	104	Sme	COG5597	Alpha-N-acetylglucosamine transferase	[M]	CELLULAR PROCESSES AND SIGNALING	Cell wall/membrane/envelope biogenesis 

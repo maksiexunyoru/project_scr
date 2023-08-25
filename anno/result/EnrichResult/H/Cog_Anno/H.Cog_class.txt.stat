@@ -1,0 +1,26 @@
+#ID	Class_Name	Numbers
+J	Translation, ribosomal structure and biogenesis	0
+A	RNA processing and modification	1
+K	Transcription	4
+L	Replication, recombination and repair	2
+B	Chromatin structure and dynamics	0
+D	Cell cycle control, cell division, chromosome partitioning	2
+Y	Nuclear structure	0
+V	Defense mechanisms	2
+T	Signal transduction mechanisms	3
+M	Cell wall/membrane/envelope biogenesis	1
+N	Cell motility	0
+Z	Cytoskeleton	1
+W	Extracellular structures	0
+U	Intracellular trafficking, secretion, and vesicular transport	0
+O	Posttranslational modification, protein turnover, chaperones	2
+C	Energy production and conversion	1
+G	Carbohydrate transport and metabolism	0
+E	Amino acid transport and metabolism	3
+F	Nucleotide transport and metabolism	0
+H	Coenzyme transport and metabolism	1
+I	Lipid transport and metabolism	0
+P	Inorganic ion transport and metabolism	1
+Q	Secondary metabolites biosynthesis, transport and catabolism	2
+R	General function prediction only	7
+S	Function unknown	1

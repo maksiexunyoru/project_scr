@@ -1,0 +1,41 @@
+#SwissprotGeneID	Database_ID	E_value	Identity	Score	Annotation
+Seita.2G277800.v2.2	sp|Q3T0X9|DPOD4_BOVIN	4.09538e-10	28/77(36.36)	57	DNA polymerase delta subunit 4 OS=Bos taurus OX=9913 GN=POLD4 PE=1 SV=1
+Seita.1G002600.v2.2	sp|Q9C516|XLG3_ARATH	0	556/875(63.54)	1072	Extra-large guanine nucleotide-binding protein 3 OS=Arabidopsis thaliana OX=3702 GN=XLG3 PE=1 SV=1
+Seita.3G049600.v2.2	sp|Q688R3|C3H33_ORYSJ	0	487/605(80.50)	755	Zinc finger CCCH domain-containing protein 33 OS=Oryza sativa subsp. japonica OX=39947 GN=Os05g0128200 PE=2 SV=1
+Seita.3G235800.v2.2	sp|Q9SA65|CAP4_ARATH	6.02956e-136	281/622(45.18)	417	Putative clathrin assembly protein At1g03050 OS=Arabidopsis thaliana OX=3702 GN=At1g03050 PE=2 SV=1
+Seita.3G345900.v2.2	sp|Q9C950|VIP5_ARATH	5.08614e-148	317/658(48.18)	451	Protein RTF1 homolog OS=Arabidopsis thaliana OX=3702 GN=VIP5 PE=1 SV=1
+Seita.4G056900.v2.2	sp|Q8RX87|RFS6_ARATH	0	484/776(62.37)	970	Probable galactinol--sucrose galactosyltransferase 6 OS=Arabidopsis thaliana OX=3702 GN=RFS6 PE=2 SV=2
+Seita.4G206300.v2.2	sp|Q2MHE4|HT1_ARATH	0	257/342(75.15)	530	Serine/threonine/tyrosine-protein kinase HT1 OS=Arabidopsis thaliana OX=3702 GN=HT1 PE=1 SV=1
+Seita.5G020700.v2.2	sp|Q9SJA7|SOX_ARATH	1.91675e-120	211/402(52.49)	363	Probable sarcosine oxidase OS=Arabidopsis thaliana OX=3702 GN=At2g24580 PE=2 SV=1
+Seita.5G075000.v2.2	sp|P08770|TRA1_MAIZE	6.39839e-34	135/567(23.81)	142	Putative AC transposase OS=Zea mays OX=4577 PE=2 SV=2
+Seita.5G079100.v2.2	sp|P93604|LRK10_WHEAT	4.30801e-100	177/351(50.43)	326	Rust resistance kinase Lr10 OS=Triticum aestivum OX=4565 GN=LRK10 PE=2 SV=1
+Seita.5G123900.v2.2	sp|B9X287|C7346_ORYSJ	0	447/509(87.82)	892	Cytochrome P450 734A6 OS=Oryza sativa subsp. japonica OX=39947 GN=CYP734A6 PE=2 SV=1
+Seita.5G146600.v2.2	sp|P81898|PNAA_PRUDU	1.36641e-127	226/550(41.09)	392	Peptide-N4-(N-acetyl-beta-glucosaminyl)asparagine amidase A OS=Prunus dulcis OX=3755 PE=1 SV=2
+Seita.5G244600.v2.2	sp|B9DG24|TAF7_ARATH	1.69523e-56	104/146(71.23)	185	Transcription initiation factor TFIID subunit 7 OS=Arabidopsis thaliana OX=3702 GN=TAF7 PE=1 SV=1
+Seita.5G255900.v2.2	sp|O22446|HDA19_ARATH	6.47679e-106	192/405(47.41)	331	Histone deacetylase 19 OS=Arabidopsis thaliana OX=3702 GN=HDA19 PE=1 SV=2
+Seita.5G274000.v2.2	sp|Q9C994|DTX14_ARATH	1.22723e-154	236/447(52.80)	456	Protein DETOXIFICATION 14 OS=Arabidopsis thaliana OX=3702 GN=DTX14 PE=1 SV=1
+Seita.5G274100.v2.2	sp|Q9C994|DTX14_ARATH	1.56632e-156	240/463(51.84)	461	Protein DETOXIFICATION 14 OS=Arabidopsis thaliana OX=3702 GN=DTX14 PE=1 SV=1
+Seita.5G283700.v2.2	sp|O80725|AB4B_ARATH	0	751/1246(60.27)	1465	ABC transporter B family member 4 OS=Arabidopsis thaliana OX=3702 GN=ABCB4 PE=1 SV=1
+Seita.5G317500.v2.2	sp|F4IS56|ILK1_ARATH	1.27572e-104	193/432(44.68)	327	Integrin-linked protein kinase 1 OS=Arabidopsis thaliana OX=3702 GN=ILK1 PE=1 SV=1
+Seita.6G217200.v2.2	sp|Q94BT2|AIR12_ARATH	8.15275e-27	68/144(47.22)	109	Auxin-induced in root cultures protein 12 OS=Arabidopsis thaliana OX=3702 GN=AIR12 PE=1 SV=3
+Seita.6G239900.v2.2	sp|Q6ZJJ0|BGA11_ORYSJ	0	632/826(76.51)	1379	Beta-galactosidase 11 OS=Oryza sativa subsp. japonica OX=39947 GN=Os08g0549200 PE=2 SV=1
+Seita.7G011800.v2.2	sp|Q43870|APS2_ARATH	0	330/411(80.29)	711	ATP sulfurylase 2 OS=Arabidopsis thaliana OX=3702 GN=APS2 PE=1 SV=1
+Seita.1G190900.v2.2	sp|Q6YUU5|MDR_ORYSJ	0	1013/1222(82.90)	1981	Putative multidrug resistance protein OS=Oryza sativa subsp. japonica OX=39947 GN=Os02g0190300 PE=3 SV=1
+Seita.1G191000.v2.2	sp|Q6YUU5|MDR_ORYSJ	0	962/1224(78.59)	1749	Putative multidrug resistance protein OS=Oryza sativa subsp. japonica OX=39947 GN=Os02g0190300 PE=3 SV=1
+Seita.7G116800.v2.2	sp|Q0JCU7|ZEP_ORYSJ	0	458/579(79.10)	886	Zeaxanthin epoxidase, chloroplastic OS=Oryza sativa subsp. japonica OX=39947 GN=ZEP PE=2 SV=1
+Seita.7G140300.v2.2	sp|Q9LHD1|AB15B_ARATH	0	645/1242(51.93)	1152	ABC transporter B family member 15 OS=Arabidopsis thaliana OX=3702 GN=ABCB15 PE=3 SV=1
+Seita.7G237800.v2.2	sp|C0LGH2|Y1561_ARATH	0	542/1003(54.04)	936	Probable LRR receptor-like serine/threonine-protein kinase At1g56130 OS=Arabidopsis thaliana OX=3702 GN=At1g56130 PE=2 SV=2
+Seita.8G083400.v2.2	sp|Q53JI9|SPSA5_ORYSJ	0	724/911(79.47)	1276	Probable sucrose-phosphate synthase 5 OS=Oryza sativa subsp. japonica OX=39947 GN=SPS5 PE=2 SV=1
+Seita.8G180200.v2.2	sp|Q9LMP1|WAK2_ARATH	1.69352e-106	241/721(33.43)	347	Wall-associated receptor kinase 2 OS=Arabidopsis thaliana OX=3702 GN=WAK2 PE=1 SV=1
+Seita.9G131300.v2.2	sp|Q41819|IABG_MAIZE	0	375/471(79.62)	634	Indole-3-acetate beta-glucosyltransferase OS=Zea mays OX=4577 GN=IAGLU PE=1 SV=1
+Seita.9G138600.v2.2	sp|Q9FFN0|GDL72_ARATH	2.54968e-142	193/319(60.50)	414	GDSL esterase/lipase At5g03810 OS=Arabidopsis thaliana OX=3702 GN=At5g03810 PE=3 SV=1
+Seita.9G238000.v2.2	sp|A3ANB5|ARP7_ORYSJ	0	331/360(91.94)	671	Actin-related protein 7 OS=Oryza sativa subsp. japonica OX=39947 GN=ARP7 PE=2 SV=2
+Seita.9G276300.v2.2	sp|Q9C533|ZDHC1_ARATH	1.72192e-161	330/614(53.75)	481	Probable protein S-acyltransferase 22 OS=Arabidopsis thaliana OX=3702 GN=PAT22 PE=2 SV=2
+Seita.1G254200.v2.2	sp|Q6H3Z3|YSL15_ORYSJ	0	432/590(73.22)	869	Iron-phytosiderophore transporter YSL15 OS=Oryza sativa subsp. japonica OX=39947 GN=YSL15 PE=2 SV=1
+Seita.9G330700.v2.2	sp|Q6NKX1|PROD2_ARATH	3.64411e-127	229/439(52.16)	385	Proline dehydrogenase 2, mitochondrial OS=Arabidopsis thaliana OX=3702 GN=POX2 PE=2 SV=1
+Seita.9G339900.v2.2	sp|P59669|UBIQP_GEOCY	1.32047e-23	90/264(34.09)	107	Polyubiquitin OS=Geodia cydonium OX=6047 PE=2 SV=2
+Seita.9G345200.v2.2	sp|Q69IL4|RF2A_ORYSJ	5.7964e-33	90/146(61.64)	131	Transcription factor RF2a OS=Oryza sativa subsp. japonica OX=39947 GN=RF2a PE=1 SV=1
+Seita.9G402400.v2.2	sp|O81360|ABA2_PRUAR	3.96738e-21	67/119(56.30)	92	Zeaxanthin epoxidase, chloroplastic OS=Prunus armeniaca OX=36596 PE=2 SV=1
+Seita.9G485600.v2.2	sp|P38563|GLNA5_MAIZE	0	338/357(94.68)	662	Glutamine synthetase root isozyme 5 OS=Zea mays OX=4577 GN=GS1-5 PE=2 SV=2
+Seita.9G496200.v2.2	sp|Q9C533|ZDHC1_ARATH	0	338/618(54.69)	588	Probable protein S-acyltransferase 22 OS=Arabidopsis thaliana OX=3702 GN=PAT22 PE=2 SV=2
+Seita.9G501700.v2.2	sp|Q9FJX0|PPIL2_ARATH	0	443/596(74.33)	778	Peptidyl-prolyl cis-trans isomerase CYP65 OS=Arabidopsis thaliana OX=3702 GN=CYP65 PE=2 SV=1

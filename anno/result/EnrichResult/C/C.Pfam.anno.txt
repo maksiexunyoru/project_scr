@@ -1,0 +1,33 @@
+#Gene_ID	Pfam_IDs	Pfam_Description
+Seita.2G006900.v2.2	PF00931.22;PF18052.1	NB-ARC domain;; Rx N-terminal domain
+Seita.2G007800.v2.2	PF00931.22;PF18052.1	NB-ARC domain;; Rx N-terminal domain
+Seita.2G007900.v2.2	PF00931.22;PF18052.1	NB-ARC domain;; Rx N-terminal domain
+Seita.2G031200.v2.2	PF12799.7;PF16709.5;PF13855.6	Leucine Rich repeats (2 copies);; Ig domain of plant-specific actin-binding protein;; Leucine rich repeat
+Seita.2G151700.v2.2	PF03140.15	Plant protein of unknown function
+Seita.2G241800.v2.2	PF00454.27	Phosphatidylinositol 3- and 4-kinase
+Seita.2G247800.v2.2	PF03181.15	BURP domain
+Seita.3G357400.v2.2	PF00795.22	Carbon-nitrogen hydrolase
+Seita.3G383600.v2.2	PF00581.20	Rhodanese-like domain
+Seita.3G384900.v2.2	PF00010.26	Helix-loop-helix DNA-binding domain
+Seita.3G395000.v2.2	PF01852.19;PF08670.11;PF00046.29	START domain;; MEKHLA domain;; Homeodomain
+Seita.3G400100.v2.2	PF00931.22;PF18052.1;PF02811.19	NB-ARC domain;; Rx N-terminal domain;; PHP domain
+Seita.4G099000.v2.2	PF01535.20;PF13041.6;PF12854.7;PF13812.6;PF14559.6;PF13428.6	PPR repeat;; PPR repeat family;; PPR repeat;; Pentatricopeptide repeat domain;; Tetratricopeptide repeat;; Tetratricopeptide repeat
+Seita.4G194200.v2.2	PF03006.20	Haemolysin-III related
+Seita.4G243500.v2.2	PF00931.22	NB-ARC domain
+Seita.5G141300.v2.2	PF01852.19;PF08670.11;PF00046.29	START domain;; MEKHLA domain;; Homeodomain
+Seita.5G313100.v2.2	PF13855.6;PF12799.7;PF00069.25;PF07714.17;PF00560.33;PF07714.17;PF00069.25	Leucine rich repeat;; Leucine Rich repeats (2 copies);; Protein kinase domain;; Protein tyrosine kinase;; Leucine Rich Repeat;; Protein tyrosine kinase;; Protein kinase domain
+Seita.5G377800.v2.2	PF00394.22;PF07732.15;PF07731.14	Multicopper oxidase;; Multicopper oxidase;; Multicopper oxidase
+Seita.5G426300.v2.2	PF16845.5;PF00031.21	Aspartic acid proteinase inhibitor;; Cystatin domain
+Seita.1G185000.v2.2	PF00069.25;PF13855.6;PF07714.17;PF12799.7;PF00560.33;PF08263.12	Protein kinase domain;; Leucine rich repeat;; Protein tyrosine kinase;; Leucine Rich repeats (2 copies);; Leucine Rich Repeat;; Leucine rich repeat N-terminal domain
+Seita.7G044400.v2.2	PF00005.27;PF00664.23;PF13555.6;PF01926.23;PF00437.20	ABC transporter;; ABC transporter transmembrane region;; P-loop containing region of AAA domain;; 50S ribosome-binding GTPase;; Type II/IV secretion system protein
+Seita.7G057500.v2.2	PF11831.8;PF00249.31;PF13921.6	pre-mRNA splicing factor component;; Myb-like DNA-binding domain;; Myb-like DNA-binding domain
+Seita.1G270500.v2.2	PF01554.18	MatE
+Seita.8G225800.v2.2	PF00069.25;PF07714.17	Protein kinase domain;; Protein tyrosine kinase
+Seita.9G158800.v2.2	PF01852.19;PF08670.11;PF00046.29	START domain;; MEKHLA domain;; Homeodomain
+Seita.9G219700.v2.2	PF08670.11;PF01852.19;PF00046.29	MEKHLA domain;; START domain;; Homeodomain
+Seita.9G263300.v2.2	PF08392.12;PF08541.10;PF02797.15;PF00195.19	FAE1/Type III polyketide synthase-like protein;; 3-Oxoacyl-[acyl-carrier-protein (ACP)] synthase III C terminal;; Chalcone and stilbene synthases, C-terminal domain;; Chalcone and stilbene synthases, N-terminal domain
+Seita.9G399600.v2.2	PF01504.18;PF02493.20	Phosphatidylinositol-4-phosphate 5-Kinase;; MORN repeat
+Seita.9G470100.v2.2	PF01369.20;PF12783.7;PF09324.10;PF16213.5;PF16206.5	Sec7 domain;; Guanine nucleotide exchange factor in Golgi transport N-terminal;; Domain of unknown function (DUF1981);; Dimerisation and cyclophilin-binding domain of Mon2;; C-terminal region of Mon2 protein
+Seita.9G538800.v2.2	PF13639.6;PF17123.5;PF12678.7;PF13923.6;PF00097.25;PF12861.7	Ring finger domain;; RING-like zinc finger;; RING-H2 zinc finger domain;; Zinc finger, C3HC4 type (RING finger);; Zinc finger, C3HC4 type (RING finger);; Anaphase-promoting complex subunit 11 RING-H2 finger
+Seita.9G572600.v2.2	PF08670.11;PF01852.19;PF00046.29	MEKHLA domain;; START domain;; Homeodomain
+Seita.1G323100.v2.2	PF00650.20;PF03765.15	CRAL/TRIO domain;; CRAL/TRIO, N-terminal domain

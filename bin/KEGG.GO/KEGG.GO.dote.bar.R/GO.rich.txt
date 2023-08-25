@@ -1,0 +1,21 @@
+GO_accession	Term_type	Description	Gene_number	Pvalue	Corrected_Pvalue	Rich_factor
+GO:0006412	Molecular Function	G protein-coupled receptor activity	17	2.71E-06	0.000294928	3.711099585
+GO:0020037	Biological Process	neurogenesis	10	6.53E-06	0.000738273	5.860238198
+GO:0008233	Molecular Function	neurotransmitter:sodium symporter activity	11	4.81E-05	0.002720074	4.276846915
+GO:0016020	Molecular Function	oxidoreductase activity	35	4.84E-05	0.00116055	1.948683786
+GO:0005576	Cellular Component	respirasome	8	6.27E-05	0.00116055	5.745833333
+GO:0043666	Molecular Function	transferase activity, transferring hexosyl groups	2	0.000358686	0.019304234	52.61029412
+GO:0004864	Molecular Function	catalytic activity	2	0.000608652	0.018501621	40.43564356
+GO:0016705	Biological Process	calcium ion transmembrane transport	4	0.000671026	0.018501621	9.514269074
+GO:0003735	Molecular Function	serine-type endopeptidase activity	16	0.000818656	0.018501621	2.450645065
+GO:0015935	Molecular Function	calcium ion binding	5	0.000876426	0.01080926	6.529356061
+GO:0043280	Molecular Function	carboxylic ester hydrolase activity	2	0.001062618	0.019304234	35.07352941
+GO:0043086	Biological Process	microtubule-based movement	2	0.001062618	0.019304234	35.07352941
+GO:0006102	Molecular Function	hydrolase activity	2	0.001062618	0.019304234	35.07352941
+GO:0006123	Biological Process	metal ion transport	2	0.001062618	0.019304234	35.07352941
+GO:0005506	Biological Process	ion transmembrane transport	8	0.001548037	0.026442547	3.63466459
+GO:0016712	Molecular Function	glutathione transferase activity	2	0.001796142	0.026442547	26.95709571
+GO:0004497	Cellular Component	synapse	4	0.001872039	0.026442547	7.351935194
+GO:0005840	Molecular Function	microtubule motor activity	11	0.00302048	0.02793944	2.618957182
+GO:0006811	Biological Process	sodium ion transport	4	0.0033321	0.047307246	6.377005348
+GO:0004450	Biological Process	proteolysis	2	0.003533747	0.044368155	20.21782178

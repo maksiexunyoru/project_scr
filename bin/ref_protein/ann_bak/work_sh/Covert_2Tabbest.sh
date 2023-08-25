@@ -1,0 +1,1 @@
+perl /share/work/pipline/euka_no_ref_trans/deg_analysis/util/Blast_bin/blast_parser.pl  -eval 1e-10 -tophit 1 -m 0 -topmatch 1 /share/nas5/wanghj/project_scr/bin/ref_protein/ann/used_gene.list.fa.blastx.raw.txt > /share/nas5/wanghj/project_scr/bin/ref_protein/ann/used_gene.list.fa.blastx.best.xls

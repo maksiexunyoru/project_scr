@@ -1,0 +1,29 @@
+#Gene name	Portein name in COG	E_value	Identity	Score	Organism	COG id	COG class defination	Function code	Functional categories	Function class defination
+Seita.3G345900.v2.2	SPBC651.09c	8e-17	63/220(28.64)	86.3	Spo	COG5296	Transcription factor involved in TATA site selection and in elongation by RNA polymerase II	[K]	INFORMATION STORAGE AND PROCESSING	Transcription 
+Seita.4G206300.v2.2	SPBC1D7.05c	2e-31	86/289(29.76)	125	Spo	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.4G216100.v2.2	BH1877	2e-46	131/431(30.39)	179	Bha	COG3533	Uncharacterized protein conserved in bacteria	[S]	POORLY CHARACTERIZED	Function unknown 
+Seita.5G020700.v2.2	YPO2448	9e-28	118/400(29.50)	115	Ype	COG0665	Glycine/D-amino acid oxidases (deaminating)	[E]	METABOLISM	Amino acid transport and metabolism 
+Seita.5G079100.v2.2	CAC1728_1	3e-20	84/303(27.72)	95.1	Cac	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.5G123900.v2.2	AGc2890	1e-36	122/417(29.26)	144	Atu	COG2124	Cytochrome P450	[Q]	METABOLISM	Secondary metabolites biosynthesis, transport and catabolism 
+Seita.5G255900.v2.2	SPBC36.05c	2e-83	159/398(39.95)	268	Spo	COG0123	Deacetylases, including yeast histone deacetylase and acetoin utilization protein	[BQ]	--	--
+Seita.5G274000.v2.2	SPAC323.07c	1e-62	131/419(31.26)	217	Spo	COG0534	Na+-driven multidrug efflux pump	[V]	CELLULAR PROCESSES AND SIGNALING	Defense mechanisms 
+Seita.5G274100.v2.2	SPCC4B3.13	3e-59	147/460(31.96)	208	Spo	COG0534	Na+-driven multidrug efflux pump	[V]	CELLULAR PROCESSES AND SIGNALING	Defense mechanisms 
+Seita.5G283700.v2.2	SPCC663.03	0.0	465/1292(35.99)	745	Spo	COG1132	ABC-type multidrug transport system, ATPase and permease components	[V]	CELLULAR PROCESSES AND SIGNALING	Defense mechanisms 
+Seita.5G317500.v2.2	SPAC1F5.09c	9e-24	66/216(30.56)	106	Spo	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.6G239900.v2.2	SP0060	2e-30	91/289(31.49)	129	Spn	COG1874	Beta-galactosidase	[G]	METABOLISM	Carbohydrate transport and metabolism 
+Seita.7G011800.v2.2	BH3386	6e-45	128/400(32.00)	165	Bha	COG2046	ATP sulfurylase (sulfate adenylyltransferase)	[P]	METABOLISM	Inorganic ion transport and metabolism 
+Seita.1G190900.v2.2	SPCC663.03	0.0	443/1290(34.34)	693	Spo	COG1132	ABC-type multidrug transport system, ATPase and permease components	[V]	CELLULAR PROCESSES AND SIGNALING	Defense mechanisms 
+Seita.1G191000.v2.2	SPCC663.03	3e-97	203/566(35.87)	343	Spo	COG1132	ABC-type multidrug transport system, ATPase and permease components	[V]	CELLULAR PROCESSES AND SIGNALING	Defense mechanisms 
+Seita.7G116800.v2.2	PA3328	4e-28	82/244(33.61)	119	Pae	COG0654	2-polyprenyl-6-methoxyphenol hydroxylase and related FAD-dependent oxidoreductases	[HC]	--	--
+Seita.7G140300.v2.2	SPCC663.03	1e-93	224/598(37.46)	332	Spo	COG1132	ABC-type multidrug transport system, ATPase and permease components	[V]	CELLULAR PROCESSES AND SIGNALING	Defense mechanisms 
+Seita.7G237800.v2.2	SPCC320.12c	1e-22	69/215(32.09)	103	Spo	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.8G083400.v2.2	sll0045_1	4e-126	231/510(45.29)	396	Syn	COG0438	Glycosyltransferase	[M]	CELLULAR PROCESSES AND SIGNALING	Cell wall/membrane/envelope biogenesis 
+Seita.8G180200.v2.2	PA0074_1	1e-18	78/273(28.57)	90.9	Pae	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.9G131300.v2.2	slr1125	2e-06	26/56(46.43)	52.0	Syn	COG1819	Glycosyl transferases, related to UDP-glucuronosyltransferase	[GC]	--	--
+Seita.9G276300.v2.2	SPBC13G1.07	2e-13	31/73(42.47)	73.9	Spo	COG5273	Uncharacterized protein containing DHHC-type Zn finger	[R]	POORLY CHARACTERIZED	General function prediction only 
+Seita.1G254200.v2.2	YGL114w	1e-11	104/425(24.47)	70.1	Sce	COG1297	Predicted membrane protein	[S]	POORLY CHARACTERIZED	Function unknown 
+Seita.9G330700.v2.2	SPCC70.03c	1e-18	73/254(28.74)	90.9	Spo	COG0506	Proline dehydrogenase	[E]	METABOLISM	Amino acid transport and metabolism 
+Seita.9G339900.v2.2	ECU02g1080	1e-07	28/66(42.42)	53.9	Ecu	COG5272	Ubiquitin	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+Seita.9G485600.v2.2	YPR035w	7e-133	206/341(60.41)	390	Sce	COG0174	Glutamine synthetase	[E]	METABOLISM	Amino acid transport and metabolism 
+Seita.9G496200.v2.2	SPBC3H7.09	8e-14	46/160(28.75)	75.1	Spo	COG5273	Uncharacterized protein containing DHHC-type Zn finger	[R]	POORLY CHARACTERIZED	General function prediction only 
+Seita.9G501700.v2.2	SPAC21E11.05c	4e-54	108/202(53.47)	195	Spo	COG0652	Peptidyl-prolyl cis-trans isomerase (rotamase) - cyclophilin family	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 

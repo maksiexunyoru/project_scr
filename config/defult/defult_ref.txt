@@ -1,0 +1,52 @@
+### read_info ###########################
+# quality shift for different plotform [optional] [default 33]
+Q   33
+read_len    150
+
+# data_type cleanData #cleanData rawData
+data_type   cleanData
+
+# RNA-Seq library type: fr-unstranded (default), fr-firststrand, or fr-secondstrand
+Lib_type    fr-unstranded
+
+
+### Tophat & Cufflinks ###########################
+# max mismatches allowed
+Mismatch    2
+
+# pair-ends inner distance
+Insert_size 40
+
+# Queue Type
+Queue_type2 all.q
+
+# computational memory 
+Memory  20G
+
+
+### SNP analysis ###########################
+#GATK parameter 
+
+gatk_memory                     50G
+FS                              30.0     
+QD                              2.0    
+window                          35
+cluster                         3
+ploidy                          2
+
+
+### Function annotation ###########################
+
+blast_cpu              20
+hmmscan_cpu            10
+blast_e                1e-5
+blast_cut              50
+
+
+### DEG analysis ###########################
+
+# DEG fold
+fold          2
+
+# FDR threshold
+FDR           0.01

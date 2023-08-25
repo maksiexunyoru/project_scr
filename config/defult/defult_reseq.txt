@@ -1,0 +1,61 @@
+Q 33  #quality shift for different plotform [optional] [default 33]
+read_len 300
+data_type cleanData
+
+IsMarkDup 1
+queue general.q
+ploidy 2
+
+#var filter
+
+max_missing 0.7  # Exclude sites on the basis of the proportion of missing data (defined to be between 0 and 1, where 0 allows sites that are completely missing and 1 indicates no missing data allowed).
+
+#max_missing_count 4   #Exclude sites with more than this number of missing genotypes over all individuals.
+
+# Includes only genotypes greater than or equal to the "--minDP" value and less than or equal to the "--maxDP" value. This option requires that the "DP" FORMAT tag is specified for all sites.
+
+minDP  4  #
+maxDP  1000
+
+
+#Exclude all genotypes with a quality below the threshold specified. This option requires that the "GQ" FORMAT tag is specified for all sites.
+#minGQ  30 
+
+#Includes only sites with mean depth values (over all included individuals) greater than or equal to the "--min-meanDP" value and less than or equal to the "--max-meanDP" value. One of these options may be used without the other. These options require that the "DP" FORMAT tag is included for each site.
+
+#min_meanDP 4
+#max_meanDP 1000
+
+
+#Include only sites with a Minor Allele Frequency greater than or equal to the "--maf" value and less than or equal to the "--max-maf" value. One of these options may be used without the other. Allele frequency is defined as the number of times an allele appears over all individuals at that site, divided by the total number of non-missing alleles at that site.
+
+maf  0.05
+
+#hwe 0.0001
+
+#Assesses sites for Hardy-Weinberg Equilibrium using an exact test, as defined by Wigginton, Cutler and Abecasis (2005). #Sites with a p-value below the threshold defined by this option are taken to be out of HWE, and therefore excluded.
+
+
+
+clusterWindowSize 5  #The window size (in bases) in which to evaluate clustered SNPs
+clusterSize 2   #The number of SNPs which make up a cluster
+
+indel_cluster 10 #window size for filtering adjacent gaps
+snp_near_indel 5   #SNP within INT bp around a gap to be filtered
+
+minQ 30 #Includes only sites with Quality value above this threshold
+
+#Include only sites with a number of alleles greater than or equal to the "--min-alleles" value and less than or equal to the "--max-alleles" value. One of these options may be used without the other.
+
+min_alleles 2
+max_alleles 2
+
+#cnv calling
+bin_size_cnv 300
+q0 0.5 #The fraction of reads that can map to two or more locations was denoted q0. All CNV calls with q0 >50 % were filtered out
+length 1000 #remain length >1000
+p_value 0.05 #  RD significantly differed from the average genome RD,p < 0.05
+
+#SV calling
+sv_read 10
+sv_score 40

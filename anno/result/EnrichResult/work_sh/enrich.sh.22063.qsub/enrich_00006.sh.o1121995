@@ -1,0 +1,303 @@
+
+Start Time :[2023-01-16 18:08:23]
+
+gene_ontology_graph_v1.2.pl start at:[2023-01-16 18:08:23]
+/share/work/biosoft/R/R-v3.2.3/bin/Rscript /share/work/wangq/piplines/bin/rna_seqv2.0/deg_analysis/bin/GOClassificationMap2.r --infile /share/nas5/wanghj/project/zx-20181212-181_scr_just/result/EnrichResult/A/go_enrichment/A.GO_ann.stat.xls --outpath /share/nas5/wanghj/project/zx-20181212-181_scr_just/result/EnrichResult/A/go_enrichment --key A 
+WARNING: ignoring environment value of R_HOME
+null device 
+          1 
+null device 
+          1 
+
+gene_ontology_graph_v1.2.pl Done at: [2023-01-16 18:08:34]		Total elapsed time : 11s
+[]Gene_longest_trans_cds.fa.Kegg.ko
+[notice]:These maps are not in datebase
+
+Total elapsed time: 14s
+
+End Time :[2023-01-16 18:08:37]
+
+
+Start Time :[2023-01-16 18:08:38]
+
+
+Done. Total elapsed time : 0s
+/share/work/biosoft/R/R-v3.2.3/bin/Rscript /share/work/wangq/piplines/bin/rna_seqv2.0/deg_analysis/bin/cog_anno_plot.r /share/nas5/wanghj/project/zx-20181212-181_scr_just/result/EnrichResult/A/Cog_Anno/A.Cog_class.txt.stat /share/nas5/wanghj/project/zx-20181212-181_scr_just/result/EnrichResult/A/Cog_Anno/A.Cog.classfy.png
+WARNING: ignoring environment value of R_HOME
+  X.ID                                                 Class_Name Numbers
+1    J            Translation, ribosomal structure and biogenesis       0
+2    A                            RNA processing and modification       0
+3    K                                              Transcription       3
+4    L                      Replication, recombination and repair       3
+5    B                           Chromatin structure and dynamics       0
+6    D Cell cycle control, cell division, chromosome partitioning       0
+null device 
+          1 
+null device 
+          1 
+
+End Time :[2023-01-16 18:08:40]
+
+Total elapsed time: 2s
+Value       = Platinum drug resistance
+Value       = ko01524
+Value       = 2/5 40%
+Value       = 152/12883 1.17984941395638%
+Value       = 33.9026315789474
+Value       = 0.00135106232
+Value       = 0.03647868
+Value       = Seita.7G044400.v2.2;Seita.9G346800.v2.2
+Value       = K05666+K00799
+Value       = Epstein-Barr virus infection
+Value       = ko05169
+Value       = 2/5 40%
+Value       = 812/12883 6.30287976403012%
+Value       = 6.34630541871921
+Value       = 0.034921130736
+Value       = 0.29384689
+Value       = Seita.8G049800.v2.2;Seita.8G225800.v2.2
+Value       = K04730+K03283
+Value       = Measles
+Value       = ko05162
+Value       = 2/5 40%
+Value       = 909/12883 7.05580998214702%
+Value       = 5.66908690869087
+Value       = 0.04309226477
+Value       = 0.29384689
+Value       = Seita.8G049800.v2.2;Seita.8G225800.v2.2
+Value       = K04730+K03283
+Value       = Toxoplasmosis
+Value       = ko05145
+Value       = 2/5 40%
+Value       = 914/12883 7.09462081813242%
+Value       = 5.63807439824945
+Value       = 0.043532873113
+Value       = 0.29384689
+Value       = Seita.8G049800.v2.2;Seita.8G225800.v2.2
+Value       = K04730+K03283
+Value       = Tuberculosis
+Value       = ko05152
+Value       = 1/5 20%
+Value       = 971/12883 7.53706434836606%
+Value       = 2.65355303810505
+Value       = 1
+Value       = 1
+Value       = Seita.8G049800.v2.2
+Value       = K04730
+Value       = Chemical carcinogenesis
+Value       = ko05204
+Value       = 1/5 20%
+Value       = 177/12883 1.37390359388341%
+Value       = 14.5570621468927
+Value       = 1
+Value       = 1
+Value       = Seita.9G346800.v2.2
+Value       = K00799
+Value       = Legionellosis
+Value       = ko05134
+Value       = 1/5 20%
+Value       = 143/12883 1.10998990918264%
+Value       = 18.0181818181818
+Value       = 1
+Value       = 1
+Value       = Seita.8G225800.v2.2
+Value       = K03283
+Value       = Neurotrophin signaling pathway
+Value       = ko04722
+Value       = 1/5 20%
+Value       = 929/12883 7.21105332608864%
+Value       = 2.7735199138859
+Value       = 1
+Value       = 1
+Value       = Seita.8G049800.v2.2
+Value       = K04730
+Value       = Longevity regulating pathway - multiple species
+Value       = ko04213
+Value       = 1/5 20%
+Value       = 153/12883 1.18761158115346%
+Value       = 16.840522875817
+Value       = 1
+Value       = 1
+Value       = Seita.8G225800.v2.2
+Value       = K03283
+Value       = Glutathione metabolism
+Value       = ko00480
+Value       = 1/5 20%
+Value       = 157/12883 1.21866024994178%
+Value       = 16.4114649681529
+Value       = 1
+Value       = 1
+Value       = Seita.9G346800.v2.2
+Value       = K00799
+Value       = Endocytosis
+Value       = ko04144
+Value       = 1/5 20%
+Value       = 325/12883 2.52270433905146%
+Value       = 7.928
+Value       = 1
+Value       = 1
+Value       = Seita.8G225800.v2.2
+Value       = K03283
+Value       = Chagas disease (American trypanosomiasis)
+Value       = ko05142
+Value       = 1/5 20%
+Value       = 873/12883 6.77637196305208%
+Value       = 2.95143184421535
+Value       = 1
+Value       = 1
+Value       = Seita.8G049800.v2.2
+Value       = K04730
+Value       = Influenza A
+Value       = ko05164
+Value       = 1/5 20%
+Value       = 414/12883 3.21353721959171%
+Value       = 6.22367149758454
+Value       = 1
+Value       = 1
+Value       = Seita.8G225800.v2.2
+Value       = K03283
+Value       = Metabolism of xenobiotics by cytochrome P450
+Value       = ko00980
+Value       = 1/5 20%
+Value       = 178/12883 1.38166576108049%
+Value       = 14.4752808988764
+Value       = 1
+Value       = 1
+Value       = Seita.9G346800.v2.2
+Value       = K00799
+Value       = Protein processing in endoplasmic reticulum
+Value       = ko04141
+Value       = 1/5 20%
+Value       = 357/12883 2.77109368935807%
+Value       = 7.21736694677871
+Value       = 1
+Value       = 1
+Value       = Seita.8G225800.v2.2
+Value       = K03283
+Value       = Leishmaniasis
+Value       = ko05140
+Value       = 1/5 20%
+Value       = 838/12883 6.50469611115423%
+Value       = 3.07470167064439
+Value       = 1
+Value       = 1
+Value       = Seita.8G049800.v2.2
+Value       = K04730
+Value       = Toll-like receptor signaling pathway
+Value       = ko04620
+Value       = 1/5 20%
+Value       = 844/12883 6.55126911433672%
+Value       = 3.05284360189573
+Value       = 1
+Value       = 1
+Value       = Seita.8G049800.v2.2
+Value       = K04730
+Value       = Estrogen signaling pathway
+Value       = ko04915
+Value       = 1/5 20%
+Value       = 101/12883 0.783978886905224%
+Value       = 25.5108910891089
+Value       = 1
+Value       = 1
+Value       = Seita.8G225800.v2.2
+Value       = K03283
+Value       = Plant-pathogen interaction
+Value       = ko04626
+Value       = 1/5 20%
+Value       = 799/12883 6.20197159046806%
+Value       = 3.22478097622028
+Value       = 1
+Value       = 1
+Value       = Seita.1G185000.v2.2
+Value       = K13428
+Value       = MAPK signaling pathway
+Value       = ko04010
+Value       = 1/5 20%
+Value       = 108/12883 0.838314057284794%
+Value       = 23.8574074074074
+Value       = 1
+Value       = 1
+Value       = Seita.8G225800.v2.2
+Value       = K03283
+Value       = ABC transporters
+Value       = ko02010
+Value       = 1/5 20%
+Value       = 124/12883 0.962508732438097%
+Value       = 20.7790322580645
+Value       = 1
+Value       = 1
+Value       = Seita.7G044400.v2.2
+Value       = K05666
+Value       = Antigen processing and presentation
+Value       = ko04612
+Value       = 1/5 20%
+Value       = 139/12883 1.07894124039432%
+Value       = 18.536690647482
+Value       = 1
+Value       = 1
+Value       = Seita.8G225800.v2.2
+Value       = K03283
+Value       = NF-kappa B signaling pathway
+Value       = ko04064
+Value       = 1/5 20%
+Value       = 853/12883 6.62112861911046%
+Value       = 3.02063305978898
+Value       = 1
+Value       = 1
+Value       = Seita.8G049800.v2.2
+Value       = K04730
+Value       = Drug metabolism - cytochrome P450
+Value       = ko00982
+Value       = 1/5 20%
+Value       = 121/12883 0.939222230846852%
+Value       = 21.2942148760331
+Value       = 1
+Value       = 1
+Value       = Seita.9G346800.v2.2
+Value       = K00799
+Value       = Bile secretion
+Value       = ko04976
+Value       = 1/5 20%
+Value       = 99/12883 0.768454552511061%
+Value       = 26.0262626262626
+Value       = 1
+Value       = 1
+Value       = Seita.7G044400.v2.2
+Value       = K05666
+Value       = Spliceosome
+Value       = ko03040
+Value       = 1/5 20%
+Value       = 294/12883 2.28207715594194%
+Value       = 8.76394557823129
+Value       = 1
+Value       = 1
+Value       = Seita.8G225800.v2.2
+Value       = K03283
+Value       = Pertussis
+Value       = ko05133
+Value       = 1/5 20%
+Value       = 890/12883 6.90832880540247%
+Value       = 2.89505617977528
+Value       = 1
+Value       = 1
+Value       = Seita.8G049800.v2.2
+Value       = K04730
+WARNING: ignoring environment value of R_HOME
+null device 
+          1 
+null device 
+          1 
+
+Done. Total elapsed time : 65s
+
+Done. Total elapsed time : 0s
+
+[2023-01-16 18:09:47] draw_KEGG_histogram.pl start ...
+About to transcode 1 SVG file(s)
+
+Converting A.KEGG.xxx to ./A.KEGG.png ... ... success
+
+[2023-01-16 18:09:49] draw_KEGG_histogram.pl done. Total elapsed time: 2s
+WARNING: ignoring environment value of R_HOME
+[1] TRUE TRUE TRUE TRUE TRUE TRUE
+This-Work-is-Completed!

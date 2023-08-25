@@ -1,0 +1,33 @@
+### parameter ###########################
+data_type raw    # cleantags (single fq) or raw(paired fq)
+
+# rare OTU filter percent
+
+stamp_tax_confident  0.95   #STAMP 物种差异分析置信度，越大获得差异越少
+stamp_cog_confident 0.95  #STAMP cog差异分析置信度，越大获得差异越少
+stamp_kegg_confident 0.95  #STAMP kegg差异分析置信度，越大获得差异越少
+
+#deseq 差异分析
+fdr  0.01
+foldchange 2
+
+#lefse差异分析
+
+effect 2  
+pval 0.05
+
+#sparcc 共表达网络分析
+sparcc_p 0.05   #显著性
+sparcc_r  0.6   #相关性
+
+
+# rare ASV filter percent
+minfrequency  0.00005  #过滤稀有ASV的参数  The minimum total frequency that a feature must have to be retained.
+
+#过滤污染物种
+p_exclude mitochondria,chloroplast,Archaea
+p_include  p__      #必须注释到门
+
+asv_rare_filter 0.001  #过滤低丰度的ASV，用于venn 展示，随机森林，环境因子，网络分析等等
+
+uchime_ref=/share/work/database/16srRNA_database/chimeric/rdp_gold.fa

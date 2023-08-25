@@ -1,0 +1,180 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="800" height="600" version="1.1" xmlns="http://www.w3.org/2000/svg">
+<rect x="300" y="40" width="71.4285714285714" height="8" style="fill:yellow;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="46.6666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="46.6666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Focal adhesion</text>
+<rect x="300" y="50" width="71.4285714285714" height="8" style="fill:yellow;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="56.6666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="56.6666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Gap junction</text>
+<rect x="300" y="60" width="71.4285714285714" height="8" style="fill:yellow;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="66.6666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="66.6666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Endocytosis</text>
+<line x1="710" y1="40" x2="710" y2="70" style="stroke:yellow;stroke-width:2"/>
+<text x="700" y="60" font-size="10" font-family="Arial" style="text-anchor:end">Cellular Processes</text>
+<line x1="710" y1="70" x2="710" y2="70" style="stroke:gray;stroke-width:2"/>
+<rect x="300" y="70" width="142.857142857143" height="8" style="fill:purple;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="76.6666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="76.6666666666667" font-size="9" font-family="Arial" style="text-anchor:end">ABC transporters</text>
+<rect x="300" y="80" width="71.4285714285714" height="8" style="fill:purple;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="86.6666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="86.6666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Calcium signaling pathway</text>
+<rect x="300" y="90" width="142.857142857143" height="8" style="fill:purple;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="96.6666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="96.6666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Rap1 signaling pathway</text>
+<rect x="300" y="100" width="285.714285714286" height="8" style="fill:purple;stroke-width:1;stroke:black"/>
+<text x="595.714285714286" y="106.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">4</text>
+<text x="280" y="106.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Ras signaling pathway</text>
+<rect x="300" y="110" width="142.857142857143" height="8" style="fill:purple;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="116.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="116.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">cAMP signaling pathway</text>
+<rect x="300" y="120" width="142.857142857143" height="8" style="fill:purple;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="126.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="126.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">cGMP-PKG signaling pathway</text>
+<line x1="710" y1="70" x2="710" y2="130" style="stroke:purple;stroke-width:2"/>
+<text x="700" y="105" font-size="10" font-family="Arial" style="text-anchor:end">Environmental Information Processing</text>
+<rect x="300" y="130" width="71.4285714285714" height="8" style="fill:pink;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="136.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="136.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Fanconi anemia pathway</text>
+<rect x="300" y="140" width="71.4285714285714" height="8" style="fill:pink;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="146.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="146.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Basal transcription factors</text>
+<line x1="710" y1="130" x2="710" y2="150" style="stroke:pink;stroke-width:2"/>
+<text x="700" y="145" font-size="10" font-family="Arial" style="text-anchor:end">Genetic Information Processing</text>
+<rect x="300" y="150" width="71.4285714285714" height="8" style="fill:red;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="156.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="156.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Chemical carcinogenesis</text>
+<rect x="300" y="160" width="142.857142857143" height="8" style="fill:red;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="166.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="166.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">MicroRNAs in cancer</text>
+<rect x="300" y="170" width="71.4285714285714" height="8" style="fill:red;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="176.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="176.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Endometrial cancer</text>
+<rect x="300" y="180" width="71.4285714285714" height="8" style="fill:red;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="186.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="186.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Glioma</text>
+<rect x="300" y="190" width="71.4285714285714" height="8" style="fill:red;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="196.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="196.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Bacterial invasion of epithelial cells</text>
+<rect x="300" y="200" width="214.285714285714" height="8" style="fill:red;stroke-width:1;stroke:black"/>
+<text x="524.285714285714" y="206.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">3</text>
+<text x="280" y="206.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Pertussis</text>
+<rect x="300" y="210" width="142.857142857143" height="8" style="fill:red;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="216.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="216.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Tuberculosis</text>
+<rect x="300" y="220" width="142.857142857143" height="8" style="fill:red;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="226.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="226.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Chagas disease (American trypanosomiasis)</text>
+<rect x="300" y="230" width="142.857142857143" height="8" style="fill:red;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="236.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="236.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Toxoplasmosis</text>
+<rect x="300" y="240" width="71.4285714285714" height="8" style="fill:red;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="246.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="246.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Alzheimer disease</text>
+<rect x="300" y="250" width="142.857142857143" height="8" style="fill:red;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="256.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="256.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Alcoholism</text>
+<rect x="300" y="260" width="71.4285714285714" height="8" style="fill:red;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="266.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="266.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Amphetamine addiction</text>
+<rect x="300" y="270" width="71.4285714285714" height="8" style="fill:red;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="276.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="276.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Cocaine addiction</text>
+<line x1="710" y1="150" x2="710" y2="280" style="stroke:red;stroke-width:2"/>
+<text x="700" y="220" font-size="10" font-family="Arial" style="text-anchor:end">Human Diseases</text>
+<rect x="300" y="280" width="71.4285714285714" height="8" style="fill:green;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="286.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="286.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Alanine, aspartate and glutamate metabolism</text>
+<rect x="300" y="290" width="71.4285714285714" height="8" style="fill:green;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="296.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="296.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Arginine and proline metabolism</text>
+<rect x="300" y="300" width="71.4285714285714" height="8" style="fill:green;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="306.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="306.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Arginine biosynthesis</text>
+<rect x="300" y="310" width="71.4285714285714" height="8" style="fill:green;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="316.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="316.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Cysteine and methionine metabolism</text>
+<rect x="300" y="320" width="71.4285714285714" height="8" style="fill:green;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="326.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="326.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Carbon fixation in photosynthetic organisms</text>
+<rect x="300" y="330" width="71.4285714285714" height="8" style="fill:green;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="336.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="336.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Brassinosteroid biosynthesis</text>
+<rect x="300" y="340" width="142.857142857143" height="8" style="fill:green;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="346.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="346.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Carotenoid biosynthesis</text>
+<rect x="300" y="350" width="71.4285714285714" height="8" style="fill:green;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="356.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="356.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Drug metabolism - cytochrome P450</text>
+<line x1="710" y1="280" x2="710" y2="360" style="stroke:green;stroke-width:2"/>
+<text x="700" y="325" font-size="10" font-family="Arial" style="text-anchor:end">Metabolism</text>
+<rect x="300" y="360" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="366.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="366.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Adrenergic signaling in cardiomyocytes</text>
+<rect x="300" y="370" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="376.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="376.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Axon guidance</text>
+<rect x="300" y="380" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="386.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="386.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Bile secretion</text>
+<rect x="300" y="390" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="396.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="396.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Gastric acid secretion</text>
+<rect x="300" y="400" width="71.4285714285714" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="406.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="406.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Aldosterone synthesis and secretion</text>
+<rect x="300" y="410" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="416.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="416.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Estrogen signaling pathway</text>
+<rect x="300" y="420" width="71.4285714285714" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="426.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="426.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Glucagon signaling pathway</text>
+<rect x="300" y="430" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="436.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="436.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Melanogenesis</text>
+<rect x="300" y="440" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="446.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="446.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Oxytocin signaling pathway</text>
+<rect x="300" y="450" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="456.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="456.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">PPAR signaling pathway</text>
+<rect x="300" y="460" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="466.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="466.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Renin secretion</text>
+<rect x="300" y="470" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="476.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="476.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Circadian entrainment</text>
+<rect x="300" y="480" width="71.4285714285714" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="486.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="486.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Chemokine signaling pathway</text>
+<rect x="300" y="490" width="71.4285714285714" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="381.428571428571" y="496.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">1</text>
+<text x="280" y="496.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Cholinergic synapse</text>
+<rect x="300" y="500" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="506.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="506.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Dopaminergic synapse</text>
+<rect x="300" y="510" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="516.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="516.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">GABAergic synapse</text>
+<rect x="300" y="520" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="526.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="526.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Glutamatergic synapse</text>
+<rect x="300" y="530" width="142.857142857143" height="8" style="fill:blue;stroke-width:1;stroke:black"/>
+<text x="452.857142857143" y="536.666666666667" font-size="9" font-family="Arial" style="text-anchor:start">2</text>
+<text x="280" y="536.666666666667" font-size="9" font-family="Arial" style="text-anchor:end">Neurotrophin signaling pathway</text>
+<line x1="710" y1="360" x2="710" y2="540" style="stroke:blue;stroke-width:2"/>
+<text x="700" y="455" font-size="10" font-family="Arial" style="text-anchor:end">Organismal Systems</text>
+<line x1="300" y1="540" x2="700" y2="540" style="stroke:black;stroke-width:2"/>
+<line x1="300" y1="540" x2="300" y2="545" style="stroke:black;stroke-width:1"/>
+<text x="300" y="555" font-size="10" font-family="Arial" style="text-anchor:middle" >0%</text>
+<line x1="400" y1="540" x2="400" y2="545" style="stroke:black;stroke-width:1"/>
+<text x="400" y="555" font-size="10" font-family="Arial" style="text-anchor:middle" >5%</text>
+<line x1="500" y1="540" x2="500" y2="545" style="stroke:black;stroke-width:1"/>
+<text x="500" y="555" font-size="10" font-family="Arial" style="text-anchor:middle" >10%</text>
+<line x1="600" y1="540" x2="600" y2="545" style="stroke:black;stroke-width:1"/>
+<text x="600" y="555" font-size="10" font-family="Arial" style="text-anchor:middle" >15%</text>
+<line x1="700" y1="540" x2="700" y2="545" style="stroke:black;stroke-width:1"/>
+<text x="700" y="555" font-size="10" font-family="Arial" style="text-anchor:middle" >20%</text>
+<text x="500" y="570" font-size="10" font-family="Arial" style="text-anchor:middle" >Annotated Genes</text>
+</svg>

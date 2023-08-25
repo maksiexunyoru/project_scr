@@ -1,0 +1,43 @@
+#Gene_ID	Pfam_IDs	Pfam_Description
+Seita.1G002600.v2.2	PF00503.20	G-protein alpha subunit
+Seita.2G277800.v2.2	PF04081.13	DNA polymerase delta, subunit 4
+Seita.3G049600.v2.2	PF00642.24;PF18044.1	Zinc finger C-x8-C-x5-C-x3-H type (and similar);; CCCH-type zinc finger
+Seita.3G235800.v2.2	PF07651.16	ANTH domain
+Seita.3G345900.v2.2	PF03126.18	Plus-3 domain
+Seita.4G056900.v2.2	PF05691.12	Raffinose synthase or seed imbibition protein Sip1
+Seita.4G206300.v2.2	PF07714.17;PF00069.25;PF14531.6	Protein tyrosine kinase;; Protein kinase domain;; Kinase-like
+Seita.4G216100.v2.2	PF07944.12	Beta-L-arabinofuranosidase, GH127
+Seita.4G280000.v2.2	PF08387.10;PF12937.7	FBD;; F-box-like
+Seita.5G020700.v2.2	PF01266.24;PF01593.24	FAD dependent oxidoreductase;; Flavin containing amine oxidoreductase
+Seita.5G075000.v2.2	PF05699.14;PF14372.6	hAT family C-terminal dimerisation region;; Domain of unknown function (DUF4413)
+Seita.5G079100.v2.2	PF00069.25;PF07714.17	Protein kinase domain;; Protein tyrosine kinase
+Seita.5G123900.v2.2	PF00067.22	Cytochrome P450
+Seita.5G146600.v2.2	PF12222.8	Peptide N-acetyl-beta-D-glucosaminyl asparaginase amidase A
+Seita.5G244600.v2.2	PF04658.13	TAFII55 protein conserved region
+Seita.5G255900.v2.2	PF00850.19	Histone deacetylase domain
+Seita.5G259600.v2.2	PF08387.10	FBD
+Seita.5G274000.v2.2	PF01554.18	MatE
+Seita.5G274100.v2.2	PF01554.18	MatE
+Seita.5G283700.v2.2	PF00664.23;PF00005.27;PF02463.19;PF13555.6;PF13401.6;PF09818.9;PF13191.6;PF06414.12	ABC transporter transmembrane region;; ABC transporter;; RecF/RecN/SMC N terminal domain;; P-loop containing region of AAA domain;; AAA domain;; Predicted ATPase of the ABC class;; AAA ATPase domain;; Zeta toxin
+Seita.5G317500.v2.2	PF07714.17;PF00069.25;PF12796.7;PF13857.6;PF00023.30;PF13606.6;PF13637.6	Protein tyrosine kinase;; Protein kinase domain;; Ankyrin repeats (3 copies);; Ankyrin repeats (many copies);; Ankyrin repeat;; Ankyrin repeat;; Ankyrin repeats (many copies)
+Seita.1G190900.v2.2	PF00664.23;PF00005.27;PF02463.19;PF13555.6;PF13401.6;PF06414.12	ABC transporter transmembrane region;; ABC transporter;; RecF/RecN/SMC N terminal domain;; P-loop containing region of AAA domain;; AAA domain;; Zeta toxin
+Seita.1G191000.v2.2	PF00664.23;PF00005.27;PF02463.19;PF13191.6;PF06414.12;PF13555.6;PF13401.6;PF01935.17;PF09818.9	ABC transporter transmembrane region;; ABC transporter;; RecF/RecN/SMC N terminal domain;; AAA ATPase domain;; Zeta toxin;; P-loop containing region of AAA domain;; AAA domain;; Helicase HerA, central domain;; Predicted ATPase of the ABC class
+Seita.6G217200.v2.2	PF04526.13	Protein of unknown function (DUF568)
+Seita.6G239900.v2.2	PF01301.19;PF17834.1;PF02140.18	Glycosyl hydrolases family 35;; Beta-sandwich domain in beta galactosidase;; Galactose binding lectin domain
+Seita.7G011800.v2.2	PF01747.17;PF14306.6	ATP-sulfurylase;; PUA-like domain
+Seita.7G116800.v2.2	PF01494.19;PF00498.26	FAD binding domain;; FHA domain
+Seita.7G140300.v2.2	PF00664.23;PF00005.27;PF02463.19;PF13304.6;PF13555.6;PF06414.12;PF09818.9;PF01583.20;PF07728.14	ABC transporter transmembrane region;; ABC transporter;; RecF/RecN/SMC N terminal domain;; AAA domain, putative AbiEii toxin, Type IV TA system;; P-loop containing region of AAA domain;; Zeta toxin;; Predicted ATPase of the ABC class;; Adenylylsulphate kinase;; AAA domain (dynein-related subfamily)
+Seita.7G237800.v2.2	PF00069.25;PF07714.17;PF11721.8;PF13855.6	Protein kinase domain;; Protein tyrosine kinase;; Malectin domain;; Leucine rich repeat
+Seita.8G083400.v2.2	PF00534.20;PF13692.6;PF05116.13;PF13579.6;PF00862.19;PF13439.6	Glycosyl transferases group 1;; Glycosyl transferases group 1;; Sucrose-6F-phosphate phosphohydrolase;; Glycosyl transferase 4-like domain;; Sucrose synthase;; Glycosyltransferase Family 4
+Seita.1G254200.v2.2	PF03169.15	OPT oligopeptide transporter protein
+Seita.8G180200.v2.2	PF07714.17;PF00069.25;PF13947.6;PF07645.15;PF00008.27	Protein tyrosine kinase;; Protein kinase domain;; Wall-associated receptor kinase galacturonan-binding;; Calcium-binding EGF domain;; EGF-like domain
+Seita.9G131300.v2.2	PF00201.18	UDP-glucoronosyl and UDP-glucosyl transferase
+Seita.9G138600.v2.2	PF00657.22	GDSL-like Lipase/Acylhydrolase
+Seita.9G238000.v2.2	PF00022.19	Actin
+Seita.9G276300.v2.2	PF01529.20	DHHC palmitoyltransferase
+Seita.9G330700.v2.2	PF01619.18	Proline dehydrogenase
+Seita.9G339900.v2.2	PF00240.23;PF11976.8	Ubiquitin family;; Ubiquitin-2 like Rad60 SUMO-like
+Seita.9G345200.v2.2	PF00170.21;PF07716.15	bZIP transcription factor;; Basic region leucine zipper
+Seita.9G485600.v2.2	PF00120.24;PF03951.19	Glutamine synthetase, catalytic domain;; Glutamine synthetase, beta-Grasp domain
+Seita.9G496200.v2.2	PF01529.20	DHHC palmitoyltransferase
+Seita.9G501700.v2.2	PF00160.21	Cyclophilin type peptidyl-prolyl cis-trans isomerase/CLD

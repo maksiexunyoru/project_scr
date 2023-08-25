@@ -1,0 +1,31 @@
+#SwissprotGeneID	Database_ID	E_value	Identity	Score	Annotation
+Seita.2G006900.v2.2	sp|Q7XA42|RGA1_SOLBU	1.7133e-09	55/222(24.77)	64	Putative disease resistance protein RGA1 OS=Solanum bulbocastanum OX=147425 GN=RGA1 PE=2 SV=2
+Seita.2G007800.v2.2	sp|Q7XA40|RGA3_SOLBU	2.43962e-11	56/222(25.23)	70	Putative disease resistance protein RGA3 OS=Solanum bulbocastanum OX=147425 GN=RGA3 PE=2 SV=2
+Seita.2G007900.v2.2	sp|Q7XA40|RGA3_SOLBU	5.86914e-11	57/222(25.68)	68	Putative disease resistance protein RGA3 OS=Solanum bulbocastanum OX=147425 GN=RGA3 PE=2 SV=2
+Seita.2G031200.v2.2	sp|F4IIU4|AIR9_ARATH	0	971/1663(58.39)	1883	187-kDa microtubule-associated protein AIR9 OS=Arabidopsis thaliana OX=3702 GN=AIR9 PE=1 SV=1
+Seita.2G241800.v2.2	sp|Q9SI52|P4KG7_ARATH	0	412/682(60.41)	740	Phosphatidylinositol 4-kinase gamma 7 OS=Arabidopsis thaliana OX=3702 GN=PI4KG7 PE=1 SV=2
+Seita.2G247800.v2.2	sp|Q69QR8|BURPF_ORYSJ	4.07994e-25	111/232(47.84)	106	BURP domain-containing protein 15 OS=Oryza sativa subsp. japonica OX=39947 GN=BURP15 PE=2 SV=1
+Seita.3G357400.v2.2	sp|Q94JV5|NILP2_ARATH	2.23554e-146	192/266(72.18)	422	Nitrilase-like protein 2 OS=Arabidopsis thaliana OX=3702 GN=NLP2 PE=2 SV=1
+Seita.3G383600.v2.2	sp|O64530|STR1_ARATH	3.49785e-175	229/319(71.79)	501	Thiosulfate/3-mercaptopyruvate sulfurtransferase 1, mitochondrial OS=Arabidopsis thaliana OX=3702 GN=STR1 PE=1 SV=1
+Seita.3G384900.v2.2	sp|Q10CH5|PIL13_ORYSJ	1.32764e-34	126/334(37.72)	137	Transcription factor PHYTOCHROME INTERACTING FACTOR-LIKE 13 OS=Oryza sativa subsp. japonica OX=39947 GN=PIL13 PE=1 SV=1
+Seita.3G395000.v2.2	sp|Q2QM96|HOX33_ORYSJ	0	738/857(86.11)	1506	Homeobox-leucine zipper protein HOX33 OS=Oryza sativa subsp. japonica OX=39947 GN=HOX33 PE=2 SV=1
+Seita.3G400100.v2.2	sp|Q7XBQ9|RGA2_SOLBU	8.84886e-70	158/458(34.50)	251	Disease resistance protein RGA2 OS=Solanum bulbocastanum OX=147425 GN=RGA2 PE=1 SV=1
+Seita.4G099000.v2.2	sp|O04590|PPR88_ARATH	0	264/557(47.40)	541	Pentatricopeptide repeat-containing protein At1g62260, mitochondrial OS=Arabidopsis thaliana OX=3702 GN=PCMP-E10 PE=2 SV=1
+Seita.4G194200.v2.2	sp|Q84N34|HHP2_ARATH	1.64152e-77	156/330(47.27)	250	Heptahelical transmembrane protein 2 OS=Arabidopsis thaliana OX=3702 GN=HHP2 PE=2 SV=1
+Seita.5G141300.v2.2	sp|A2WLR5|HOX29_ORYSI	0	718/866(82.91)	1395	Homeobox-leucine zipper protein HOX29 OS=Oryza sativa subsp. indica OX=39946 GN=HOX29 PE=2 SV=2
+Seita.5G313100.v2.2	sp|Q9SGP2|HSL1_ARATH	1.35541e-93	221/669(33.03)	253	Receptor-like protein kinase HSL1 OS=Arabidopsis thaliana OX=3702 GN=HSL1 PE=2 SV=1
+Seita.5G377800.v2.2	sp|Q5N9X2|LAC4_ORYSJ	0	436/555(78.56)	872	Laccase-4 OS=Oryza sativa subsp. japonica OX=39947 GN=LAC4 PE=2 SV=1
+Seita.5G426300.v2.2	sp|Q5N806|CYT4_ORYSJ	1.62587e-25	73/101(72.28)	100	Cysteine proteinase inhibitor 4 OS=Oryza sativa subsp. japonica OX=39947 GN=Os01g0915200 PE=2 SV=1
+Seita.7G044400.v2.2	sp|Q9LYS2|AB10C_ARATH	0	731/1381(52.93)	1305	ABC transporter C family member 10 OS=Arabidopsis thaliana OX=3702 GN=ABCC10 PE=2 SV=2
+Seita.7G057500.v2.2	sp|P92948|CDC5L_ARATH	0	590/818(72.13)	1079	Cell division cycle 5-like protein OS=Arabidopsis thaliana OX=3702 GN=CDC5 PE=1 SV=2
+Seita.1G185000.v2.2	sp|C0LGP4|Y3475_ARATH	0	414/1003(41.28)	671	Probable LRR receptor-like serine/threonine-protein kinase At3g47570 OS=Arabidopsis thaliana OX=3702 GN=At3g47570 PE=2 SV=1
+Seita.8G225800.v2.2	sp|O65468|CRK8_ARATH	2.35012e-48	110/285(38.60)	180	Cysteine-rich receptor-like protein kinase 8 OS=Arabidopsis thaliana OX=3702 GN=CRK8 PE=3 SV=2
+Seita.9G158800.v2.2	sp|A2XK30|HOX32_ORYSI	0	811/835(97.13)	1641	Homeobox-leucine zipper protein HOX32 OS=Oryza sativa subsp. indica OX=39946 GN=HOX32 PE=2 SV=1
+Seita.9G219700.v2.2	sp|A2Z8L4|HOX9_ORYSI	0	745/841(88.59)	1513	Homeobox-leucine zipper protein HOX9 OS=Oryza sativa subsp. indica OX=39946 GN=HOX9 PE=2 SV=2
+Seita.9G263300.v2.2	sp|Q5XEP9|KCS2_ARATH	0	255/426(59.86)	540	3-ketoacyl-CoA synthase 2 OS=Arabidopsis thaliana OX=3702 GN=KCS2 PE=2 SV=2
+Seita.1G270500.v2.2	sp|Q4PSF4|DTX52_ARATH	5.84868e-141	262/460(56.96)	425	Protein DETOXIFICATION 52 OS=Arabidopsis thaliana OX=3702 GN=DTX52 PE=2 SV=1
+Seita.9G399600.v2.2	sp|Q9SFB8|PI5K6_ARATH	0	434/713(60.87)	811	Phosphatidylinositol 4-phosphate 5-kinase 6 OS=Arabidopsis thaliana OX=3702 GN=PIP5K6 PE=2 SV=1
+Seita.9G470100.v2.2	sp|Q9LZX8|BIG2_ARATH	0	1229/1803(68.16)	2249	Brefeldin A-inhibited guanine nucleotide-exchange protein 2 OS=Arabidopsis thaliana OX=3702 GN=BIG2 PE=2 SV=1
+Seita.9G538800.v2.2	sp|Q9LSW9|ATL16_ARATH	2.22494e-30	64/169(37.87)	122	RING-H2 finger protein ATL16 OS=Arabidopsis thaliana OX=3702 GN=ATL16 PE=2 SV=1
+Seita.9G572600.v2.2	sp|A2XBL9|HOX10_ORYSI	0	769/840(91.55)	1519	Homeobox-leucine zipper protein HOX10 OS=Oryza sativa subsp. indica OX=39946 GN=HOX10 PE=2 SV=2
+Seita.1G323100.v2.2	sp|Q55CU8|PITC_DICDI	4.31013e-30	74/244(30.33)	122	Phosphatidylinositol transfer protein 3 OS=Dictyostelium discoideum OX=44689 GN=pitC PE=2 SV=1

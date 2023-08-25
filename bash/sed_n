@@ -1,0 +1,30 @@
+sn() {
+    if [ "$#" -eq 1 ]; then
+        # one argument - print this line from input
+        if [[ "$1" =~ ^[0-9]+$ ]]; then
+            sed -n "${1}p" "${2:-}"
+        else
+            echo "Usage: sn <line> [<end>] [file]"
+            return 1
+        fi
+    elif [ "$#" -eq 2 ]; then
+        # two arguments - print range from input
+        if [[ "$1" =~ ^[0-9]+$ ]] && [[ "$2" =~ ^[0-9]+$ ]]; then
+            sed -n "${1},${2}p" "${3:-}"
+        else
+            echo "Usage: sn <line> [<end>] [file]"
+            return 1
+        fi
+    elif [ "$#" -eq 3 ]; then
+        # three arguments - print range from specific file
+        if [[ "$1" =~ ^[0-9]+$ ]] && [[ "$2" =~ ^[0-9]+$ ]] && [ -f "$3" ]; then
+            sed -n "${1},${2}p" "$3"
+        else
+            echo "Usage: sn <line> [<end>] [file]"
+            return 1
+        fi
+    else
+        echo "Usage: sn <line> [<end>] [file]"
+        return 1
+    fi
+}

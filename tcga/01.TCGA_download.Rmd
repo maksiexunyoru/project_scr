@@ -1,0 +1,351 @@
+---
+title: "TCGA数据库介绍与下载"
+author: "Omicsgene"
+output:
+  html_document:
+    toc: true
+    theme: united
+date: '`r format(Sys.time(),"%d %B, %Y")`'
+---
+
+
+
+![image](https://note.youdao.com/yws/api/group/92990402/noteresource/D0C43D04435648A4A5A9B36556716345/version/421?method=get-resource&shareToken=76A1AE2F0EB444EB93D783F84996259D&entryId=444757277) | ![image](https://note.youdao.com/yws/api/group/92990402/noteresource/8FE8F607E39A44B69A1ADDA56370D048/version/422?method=get-resource&shareToken=76A1AE2F0EB444EB93D783F84996259D&entryId=444757277)| 
+---|---|---
+问答社区：http://www.omicsclass.com/ | 组学大讲堂公众号| 
+
+
+---
+
+![image](http://note.youdao.com/yws/public/resource/85d47c122bfcc6a031dafe9aa8ec2be2/xmlnote/WEBRESOURCEe658c49370ee8d61c5f961a962d94674/2328)|![image](http://note.youdao.com/yws/public/resource/85d47c122bfcc6a031dafe9aa8ec2be2/xmlnote/WEBRESOURCEf51813692a388309959dd51d757e6508/2330)|![image](http://note.youdao.com/yws/public/resource/85d47c122bfcc6a031dafe9aa8ec2be2/xmlnote/WEBRESOURCEefa1f09e4a82df5b07364beba13cc8b0/2320)
+---|---|---
+课程推荐1：[R语言入门与基础绘图](https://study.163.com/course/introduction/1209073807.htm?share=1&shareId=1030291076)|课程推荐2：[R语言绘图（ggplot）](https://study.163.com/course/introduction/1006149012.htm?share=1&shareId=1030291076)|所有生信课程:[点击](http://m.study.163.com/provider/400000000234009/index.htm?share=1&shareId=1030291076)
+
+
+---
+
+
+
+
+
+# 1. TCGA数据库介绍：
+
+### 1.1 TCGA全称如下： The Cancer Genome Atlas
+
+- TCGA简介，全称：The Cancer Genome Atlas：是由National Cancer Institute ( NCI, 美国国家癌症研究所) 和 National Human Genome Research Institute (NHGRI, 国家人类基因组研究所)于2006年合作建立的癌症研究项目。
+- 目标：利用大规模测序位置的基因组分析技术，通过广泛的合作，理解癌症的分子机制，最终完成一套完整的与所有癌症基因组改变相关的图谱，以提高人们对癌症发病分组机制的科学认识及诊断、治疗、预防的能力。
+- 目前共收录了33种癌症类型来源于约11000名患者，超过了2.5PB的数据，其中包括10种罕见肿瘤。
+
+>TCGA数据库网址：[TCGA](https://www.cancer.gov/about-nci/organization/ccg/research/structural-genomics/tcga)
+
+[image](https://note.youdao.com/yws/api/group/92990402/noteresource/5AD79AE8018340429E04C90A06DC096C/version/2068?method=get-resource&shareToken=C893B09AF38646C9BCC0DDA3B708EFB2&entryId=448677731)
+
+更多TCGA数据库介绍：https://www.omicsclass.com/article/1451
+
+
+#2 数据下载 GDC (Genomic Data Commons Datga Portal)
+
+
+#### 数据下载入口：
+- GDC Data Portal：https://portal.gdc.cancer.gov/    最新数据网站(hg38)
+- Legacy Archive Portal：https://portal.gdc.cancer.gov/legacy-archive  旧版数据入口（hg19）
+
+#### 数据下载方法：
+1. 手动下载：网页浏览下载manifest，然后用gdc-client工具下载，数据需要自行写脚本整理；笔记参考：https://www.omicsclass.com/article/1083
+1. R包TCGAbiolinks下载：自动下载，自动整理数据（推荐） ：笔记参考 https://www.omicsclass.com/article/1060
+
+#### R包TCGAbiolinks数据下载及整理
+
+
+1. 数据如何下载整理
+1. 区分数据中基因ID，可将编码蛋白基因与lncRNA基因分开
+1. 下载miRNA表达数据(选修)
+1. 临床数据下载： https://www.omicsclass.com/article/1125
+
+Project与癌种之间的对应关系：https://www.omicsclass.com/article/1061 
+
+
+## 2.1 加载需要的包
+
+```{r, warning=FALSE}
+# 1 安装CRAN来源常用包
+#设置镜像，
+ local({r <- getOption("repos")  
+ r["CRAN"] <- "http://mirrors.tuna.tsinghua.edu.cn/CRAN/"   
+options(repos=r)}) 
+
+# 依赖包列表：
+package_list <- c("ggplot2","tidyverse","DT")
+
+
+# 判断R包加载是否成功如果加载不成功自动安装
+for(p in package_list){
+  if(!suppressWarnings(suppressMessages(require(p, character.only = TRUE, quietly = TRUE, warn.conflicts = FALSE)))){
+    install.packages(p,  warn.conflicts = FALSE)
+    suppressWarnings(suppressMessages(library(p, character.only = TRUE, quietly = TRUE, warn.conflicts = FALSE)))
+  }
+}
+
+#2 安装bioconductor常用包
+options(BioC_mirror="https://mirrors.tuna.tsinghua.edu.cn/bioconductor")
+
+package_list <- c("SummarizedExperiment","maftools","TCGAbiolinks","ensembldb","EnsDb.Hsapiens.v86")
+
+for(p in package_list){
+  if(!suppressWarnings(suppressMessages(require(p, character.only = TRUE, quietly = TRUE, warn.conflicts = FALSE)))){
+  if (!requireNamespace("BiocManager", quietly = TRUE))
+      install.packages("BiocManager")
+  BiocManager::install(p)
+    suppressWarnings(suppressMessages(library(p, character.only = TRUE, quietly = TRUE, warn.conflicts = FALSE)))
+  }
+}
+```
+
+
+## 2.2 数据下载代码
+
+```{r, warning = FALSE, message = FALSE}
+
+# # 设置环境参数
+# workdir <- "D:/GEO_TCGA_analysis/TCGA/1.dataDownload"
+# 
+# #如果workdir文件夹不存在则创建
+# if( !file.exists(workdir) ){
+#   if( !dir.create(workdir, showWarnings = FALSE, recursive = TRUE) ){
+#     stop(paste("dir.create failed: workdir=",workdir,sep=""))
+#   }
+# }
+# #设置工作路径
+# setwd(workdir)
+
+
+#######################################################################
+#clinical  临床数据下载 及注意事项笔记： https://www.omicsclass.com/article/1125
+#######################################################################
+
+# 查询可以下载的数据,详情可参考：
+clinical <- GDCquery_clinic(project = "TCGA-STAD", type = "clinical")
+dim(clinical)
+###########################################
+#根据临床信息，筛选一下样品
+##########################################
+#具有完整的临床信息进行筛选
+#1.年龄，性别，病理分期
+#2.TNM分期，生存状态，生存时间
+
+clinical.selected<-subset(clinical,!is.na(ajcc_pathologic_stage) &tumor_stage!="not reported" & !is.na(year_of_birth) & (gender=="male"|gender=="female") &(vital_status=="Alive"|vital_status=="Dead"))
+dim(clinical.selected)
+
+# 临床数据输出表格
+write.table(clinical.selected, file = 'TCGA-STAD_clinical_index.tsv', sep="\t",row.names =F,quote = F)
+
+################################原始XML文件 最全的临床数据########################
+query <- GDCquery(project = "TCGA-STAD", 
+                  data.category = "Clinical", 
+                  file.type = "xml")
+GDCdownload(query,directory = "TCGA-STAD",files.per.chunk=10, method='api')
+
+##整理所有的数据并保存
+clinical.info<-c("drug","follow_up","radiation","patient","stage_event","new_tumor_event","admin")
+for(i in clinical.info){
+  clinical <- GDCprepare_clinic(query, clinical.info = i,directory = "TCGA-STAD")
+  write.table(clinical, file = paste0('TCGA-STAD_clinical_xml_',i,'.tsv'), sep="\t", row.names =F,quote = F)
+}
+
+
+
+
+```
+
+## 2.3 下载RNA-seq表达数据
+```{r, warning = FALSE, message = FALSE}
+################################################################
+
+##################################################################
+##############################下载HTSeq - Counts标准化表达数据#######################
+# 查询可以下载的数据,详情可参考：https://www.omicsclass.com/article/1060
+
+
+query <- GDCquery(project = "TCGA-STAD",
+                  data.category = "Transcriptome Profiling",
+                  data.type = "Gene Expression Quantification", 
+                  workflow.type = "HTSeq - Counts",  # HTSeq - Counts，HTSeq - FPKM，HTSeq - FPKM-UQ 不同数据解释：https://www.omicsclass.com/article/1059
+                  #sample.type = sample_type,
+                  legacy = FALSE)
+#query是一个list对象，可查看里面的数据，例如查看该癌症总样品数量：query$results[[1]]$cases
+#也可以通过getResults函数获得
+files <- getResults(query,cols=c("cases"))
+cat("Total files to download:", length(files))
+
+# TP 样本数量   肿瘤样本
+dataSmTP <- TCGAquery_SampleTypes(barcode = files, typesample = "TP")
+cat("Total TP samples to down:", length(dataSmTP))
+
+# NT 样本数量   正常组织样本
+dataSmNT <- TCGAquery_SampleTypes(barcode = files,typesample = "NT")
+cat("Total NT samples to down:", length(dataSmNT))
+
+
+
+# 下载数据, 数据比较大，耐心等待
+GDCdownload(query = query,directory = "TCGA-STAD",files.per.chunk=10, method='api')
+
+# 保存整理下载数据结果
+
+gene.data <- GDCprepare(query = query, 
+                        save = TRUE, 
+                        directory =  "TCGA-STAD",
+                        save.filename = "TCGA-STAD_gene_expression_Counts.rda")
+
+#方便后面使用,后续可直接用，load("TCGA-STAD_gene_expression_Counts.rda")  得到gene.data数据
+#load("TCGA-STAD_gene_expression_Counts.rda")
+#gene.data<-data
+
+# 表达量提取
+data_expr <- assay(gene.data)
+
+#显示数据前几行
+datatable(data_expr[1:50,], filter = 'top',
+              options = list(scrollX = TRUE, keys = TRUE, pageLength = 5), 
+              rownames = FALSE)
+
+#用临床信息，筛选样品,踢掉临床信息不完整的样品
+
+sample.barcode<-colnames(data_expr)
+
+#样本ID 截短，得到病人ID  
+patient.id<-substr(sample.barcode,1,12)
+
+data_expr<-data_expr[,patient.id%in%clinical.selected$submitter_id]
+write.csv(data_expr, file = 'TCGA-STAD_gene_expression_Counts.csv', row.names =T, quote = F)
+
+
+# 样本信息 提取  
+sample.info.list=colData(gene.data)
+sample.info=as.data.frame(sample.info.list@listData[1:10])
+
+#显示数据前几行
+datatable(sample.info[1:50,], filter = 'top',
+              options = list(scrollX = TRUE, keys = TRUE, pageLength = 5), 
+              rownames = FALSE)
+
+write.csv(sample.info, file = 'TCGA-STAD_sample_info.csv', row.names =T, quote = F)
+
+# 基因信息提取  基因在基因组位置，name信息等
+gene.info=as.data.frame(rowRanges(gene.data))
+#显示数据前几行
+datatable(gene.info[1:50,], filter = 'top',
+              options = list(scrollX = TRUE, keys = TRUE, pageLength = 5), 
+              rownames = T)
+
+write.csv(gene.info, file = 'TCGA-STAD_gene_info.csv', row.names =T, quote = F)
+
+##############################下载FPKM标准化表达数据#######################
+query <- GDCquery(project = "TCGA-STAD",
+                  data.category = "Transcriptome Profiling",
+                  data.type = "Gene Expression Quantification", 
+                  workflow.type = "HTSeq - FPKM",  # HTSeq - Counts，HTSeq - FPKM，HTSeq - FPKM-UQ 不同数据解释：https://www.omicsclass.com/article/1059
+                  #sample.type = sample_type,
+                  legacy = FALSE)
+
+#query是一个list对象，可查看里面的数据，例如查看该癌症总样品数量，检查下载数量是否正确：query$results[[1]]$cases
+#也可以通过getResults函数获得
+files <- getResults(query,cols=c("cases"))
+cat("Total files to download:", length(files))
+
+# TP 样品数量
+dataSmTP <- TCGAquery_SampleTypes(barcode = files, typesample = "TP")
+cat("Total TP samples to down:", length(dataSmTP))
+
+# NT 样本数量
+dataSmNT <- TCGAquery_SampleTypes(barcode = files,typesample = "NT")
+cat("Total NT samples to down:", length(dataSmNT))
+
+
+
+# 下载数据, 数据比较大，耐心等待
+GDCdownload(query = query,directory = "TCGA-STAD",files.per.chunk=10, method='api')
+
+# 保存整理下载数据结果
+
+gene.data <- GDCprepare(query = query, 
+                        save = TRUE, 
+                        directory =  "TCGA-STAD",
+                        save.filename = "TCGA-STAD_gene_expression_FPKM.rda")
+
+#方便后面使用,后续可直接用，load("TCGA-STAD_gene_expression_FPKM.rda")  得到gene.data数据
+#load("TCGA-STAD_gene_expression_FPKM.rda")
+#gene.data<-data
+
+# 表达量提取
+data_expr_fpkm <- assay(gene.data)
+dim(data_expr_fpkm)
+
+#显示数据前几行
+datatable(data_expr_fpkm[1:50,], filter = 'top',
+              options = list(scrollX = TRUE, keys = TRUE, pageLength = 5), 
+              rownames = FALSE)
+
+#筛选样品,踢掉临床信息不完整的样品
+
+sample.barcode<-colnames(data_expr_fpkm)
+
+sample.id<-substr(sample.barcode,1,12)
+
+data_expr_fpkm<-data_expr_fpkm[,sample.id%in%clinical.selected$submitter_id]
+write.csv(data_expr_fpkm, file = 'TCGA-STAD_gene_expression_FPKM.csv', row.names =T, quote = F)
+
+```
+
+## 2.4 基因筛选,protein_coding or  lncRNA
+```{r, warning = FALSE, message = FALSE}
+
+#library(ensembldb)   #提供一些方法函数对数据库EnsDb.Hsapiens.v86进行筛选
+#library(EnsDb.Hsapiens.v86)   #ensembl 人基因组注释信息包
+
+edb <- EnsDb.Hsapiens.v86  #改个名字方便后续使用
+
+GENES <- genes(edb,
+               #filter = ~ gene_biotype == "protein_coding",  #筛选编码蛋白的基因
+               columns = c("gene_id","gene_name","symbol", "entrezid", "gene_biotype","seq_name","gene_seq_start","gene_seq_end","seq_strand"),
+               return.type = "DataFrame")
+write.table(GENES,file = "all_gene_info.tsv", sep="\t",row.names = F,quote = F)
+
+#筛选出编码蛋白基因和lncRNA基因 ID列表
+protein_coding_gene<-genes(edb, filter = ~ gene_biotype == "protein_coding")
+lncRNA_gene<-genes(edb, filter = ~ gene_biotype == "lincRNA")
+
+#筛选数据counts
+data_expr_protein_coding<-data_expr[row.names(data_expr)%in%protein_coding_gene$gene_id,]
+data_expr_lncRNA<-data_expr[row.names(data_expr)%in%lncRNA_gene$gene_id,]
+
+#显示数据前几行
+datatable(data_expr_protein_coding[1:50,],filter = 'top',
+              options = list(scrollX = TRUE, keys = TRUE, pageLength = 5), 
+              rownames = FALSE)
+datatable(data_expr_lncRNA[1:50,], filter = 'top',
+              options = list(scrollX = TRUE, keys = TRUE, pageLength = 5), 
+              rownames = FALSE)
+
+write.csv(data_expr_protein_coding, file = 'TCGA-STAD_gene_expression_Counts_protein_coding.csv', row.names =T, quote = F)
+write.csv(data_expr_lncRNA, file = 'TCGA-STAD_gene_expression_Counts_lncRNA.csv', row.names =T, quote = F)
+
+
+#筛选数据 FPKM
+data_expr_fpkm_protein_coding<-data_expr_fpkm[row.names(data_expr_fpkm)%in%protein_coding_gene$gene_id,]
+data_expr_fpkm_lncRNA<-data_expr_fpkm[row.names(data_expr_fpkm)%in%lncRNA_gene$gene_id,]
+
+#显示数据前几行
+datatable(data_expr_fpkm_protein_coding[1:50,], filter = 'top',
+              options = list(scrollX = TRUE, keys = TRUE, pageLength = 5), 
+              rownames = FALSE)
+datatable(data_expr_fpkm_lncRNA[1:50,], filter = 'top',
+              options = list(scrollX = TRUE, keys = TRUE, pageLength = 5), 
+              rownames = FALSE)
+
+write.csv(data_expr_fpkm_protein_coding, file = 'TCGA-STAD_gene_expression_fpkm_protein_coding.csv', row.names =T, quote = F)
+write.csv(data_expr_fpkm_lncRNA, file = 'TCGA-STAD_gene_expression_fpkm_lncRNA.csv', row.names =T, quote = F)
+
+```
+
+更多数据下载：https://www.bioconductor.org/packages/release/bioc/vignettes/TCGAbiolinks/inst/doc/download_prepare.html

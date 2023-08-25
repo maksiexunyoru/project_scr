@@ -1,0 +1,23 @@
+#Gene name	Portein name in COG	E_value	Identity	Score	Organism	COG id	COG class defination	Function code	Functional categories	Function class defination
+Seita.3G217700.v2.2	YMR058w	3e-39	143/525(27.24)	154	Sce	COG2132	Putative multicopper oxidases	[Q]	METABOLISM	Secondary metabolites biosynthesis, transport and catabolism 
+Seita.3G345900.v2.2	SPBC651.09c	8e-17	63/220(28.64)	86.3	Spo	COG5296	Transcription factor involved in TATA site selection and in elongation by RNA polymerase II	[K]	INFORMATION STORAGE AND PROCESSING	Transcription 
+Seita.3G383600.v2.2	SMc01172	2e-91	137/294(46.60)	283	Sme	COG2897	Rhodanese-related sulfurtransferase	[P]	METABOLISM	Inorganic ion transport and metabolism 
+Seita.3G400100.v2.2	PA3200	3e-17	40/82(48.78)	85.5	Pae	COG0613	Predicted metal-dependent phosphoesterases (PHP family)	[R]	POORLY CHARACTERIZED	General function prediction only 
+Seita.5G020700.v2.2	YPO2448	9e-28	118/400(29.50)	115	Ype	COG0665	Glycine/D-amino acid oxidases (deaminating)	[E]	METABOLISM	Amino acid transport and metabolism 
+Seita.5G123900.v2.2	AGc2890	1e-36	122/417(29.26)	144	Atu	COG2124	Cytochrome P450	[Q]	METABOLISM	Secondary metabolites biosynthesis, transport and catabolism 
+Seita.5G283700.v2.2	SPCC663.03	0.0	465/1292(35.99)	745	Spo	COG1132	ABC-type multidrug transport system, ATPase and permease components	[V]	CELLULAR PROCESSES AND SIGNALING	Defense mechanisms 
+Seita.5G317500.v2.2	SPAC1F5.09c	9e-24	66/216(30.56)	106	Spo	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.7G057500.v2.2	SPAC644.12	1e-120	279/585(47.69)	391	Spo	COG5147	Myb superfamily proteins, including transcription factors and mRNA splicing factors	[KAD]	--	--
+Seita.7G116800.v2.2	PA3328	4e-28	82/244(33.61)	119	Pae	COG0654	2-polyprenyl-6-methoxyphenol hydroxylase and related FAD-dependent oxidoreductases	[HC]	--	--
+Seita.7G140300.v2.2	SPCC663.03	1e-93	224/598(37.46)	332	Spo	COG1132	ABC-type multidrug transport system, ATPase and permease components	[V]	CELLULAR PROCESSES AND SIGNALING	Defense mechanisms 
+Seita.7G237800.v2.2	SPCC320.12c	1e-22	69/215(32.09)	103	Spo	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+Seita.8G083400.v2.2	sll0045_1	4e-126	231/510(45.29)	396	Syn	COG0438	Glycosyltransferase	[M]	CELLULAR PROCESSES AND SIGNALING	Cell wall/membrane/envelope biogenesis 
+Seita.9G040200.v2.2	SPAC3A12.14	5e-12	34/65(52.31)	63.2	Spo	COG5126	Ca2+-binding protein (EF-Hand superfamily)	[TZDR]	--	--
+Seita.9G276300.v2.2	SPBC13G1.07	2e-13	31/73(42.47)	73.9	Spo	COG5273	Uncharacterized protein containing DHHC-type Zn finger	[R]	POORLY CHARACTERIZED	General function prediction only 
+Seita.1G254200.v2.2	YGL114w	1e-11	104/425(24.47)	70.1	Sce	COG1297	Predicted membrane protein	[S]	POORLY CHARACTERIZED	Function unknown 
+Seita.9G330700.v2.2	SPCC70.03c	1e-18	73/254(28.74)	90.9	Spo	COG0506	Proline dehydrogenase	[E]	METABOLISM	Amino acid transport and metabolism 
+Seita.9G339900.v2.2	ECU02g1080	1e-07	28/66(42.42)	53.9	Ecu	COG5272	Ubiquitin	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+Seita.9G346800.v2.2	mlr1135	2e-12	58/193(30.05)	65.5	Mlo	COG0625	Glutathione S-transferase	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+Seita.9G470100.v2.2	SPAC4D7.01c	0.0	388/1228(31.60)	603	Spo	COG5307	SEC7 domain proteins	[R]	POORLY CHARACTERIZED	General function prediction only 
+Seita.9G485600.v2.2	YPR035w	7e-133	206/341(60.41)	390	Sce	COG0174	Glutamine synthetase	[E]	METABOLISM	Amino acid transport and metabolism 
+Seita.9G496200.v2.2	SPBC3H7.09	8e-14	46/160(28.75)	75.1	Spo	COG5273	Uncharacterized protein containing DHHC-type Zn finger	[R]	POORLY CHARACTERIZED	General function prediction only 

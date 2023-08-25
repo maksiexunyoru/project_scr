@@ -1,0 +1,9 @@
+#SwissprotGeneID	Database_ID	E_value	Identity	Score	Annotation
+Seita.2G359800.v2.2	sp|P80728|MAVI_CUCPE	7.93339e-19	34/65(52.31)	80	Mavicyanin OS=Cucurbita pepo OX=3663 PE=1 SV=1
+Seita.3G217700.v2.2	sp|P0DKK6|LAC13_ORYSJ	0	450/545(82.57)	952	Laccase-13 OS=Oryza sativa subsp. japonica OX=39947 GN=LAC13 PE=2 SV=1
+Seita.5G313100.v2.2	sp|Q9SGP2|HSL1_ARATH	1.35541e-93	221/669(33.03)	253	Receptor-like protein kinase HSL1 OS=Arabidopsis thaliana OX=3702 GN=HSL1 PE=2 SV=1
+Seita.7G044400.v2.2	sp|Q9LYS2|AB10C_ARATH	0	731/1381(52.93)	1305	ABC transporter C family member 10 OS=Arabidopsis thaliana OX=3702 GN=ABCC10 PE=2 SV=2
+Seita.1G185000.v2.2	sp|C0LGP4|Y3475_ARATH	0	414/1003(41.28)	671	Probable LRR receptor-like serine/threonine-protein kinase At3g47570 OS=Arabidopsis thaliana OX=3702 GN=At3g47570 PE=2 SV=1
+Seita.8G049800.v2.2	sp|C0LGP4|Y3475_ARATH	2.23606e-139	300/827(36.28)	442	Probable LRR receptor-like serine/threonine-protein kinase At3g47570 OS=Arabidopsis thaliana OX=3702 GN=At3g47570 PE=2 SV=1
+Seita.8G225800.v2.2	sp|O65468|CRK8_ARATH	2.35012e-48	110/285(38.60)	180	Cysteine-rich receptor-like protein kinase 8 OS=Arabidopsis thaliana OX=3702 GN=CRK8 PE=3 SV=2
+Seita.9G346800.v2.2	sp|Q06398|GSTU6_ORYSJ	3.65514e-77	126/216(58.33)	239	Probable glutathione S-transferase GSTU6 OS=Oryza sativa subsp. japonica OX=39947 GN=GSTU6 PE=2 SV=2

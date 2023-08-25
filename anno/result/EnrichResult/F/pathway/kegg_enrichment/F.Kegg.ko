@@ -1,0 +1,41 @@
+#Gene_id	KO|e_value|Database_Genes|Anno
+Seita.2G277800.v2.2	K03505|3.23754e-77|sita:101773431|(RefSeq) DNA polymerase delta subunit 4 isoform X2; K03505 DNA polymerase delta subunit 4
+Seita.1G002600.v2.2	K04630|2.21136e-162|dosa:Os10t0117800-01|(RAP-DB) Guanine nucleotide binding protein (G-protein), alpha subunit family protein.; K04630 guanine nucleotide-binding protein G(i) subunit alpha
+Seita.3G049600.v2.2	K07560|2.46446e-32|apro:F751_1912|(RefSeq) D-tyrosyl-tRNA(Tyr) deacylase; K07560 D-aminoacyl-tRNA deacylase [EC:3.1.1.96]
+Seita.3G235800.v2.2	K20043|6.34712e-139|mus:104000054|(RefSeq) putative clathrin assembly protein At1g03050; K20043 clathrin coat assembly protein AP180
+Seita.3G345900.v2.2	K15178|0|sita:101769588|(RefSeq) protein RTF1 homolog; K15178 RNA polymerase-associated protein RTF1
+Seita.4G056900.v2.2	K06617|0|sita:101771733|(RefSeq) probable galactinol--sucrose galactosyltransferase 6; K06617 raffinose synthase [EC:2.4.1.82]
+Seita.4G206300.v2.2	K17535|4.63027e-75|mdm:103444978|(RefSeq) serine/threonine-protein kinase STY46; K17535 serine/threonine-protein kinase TNNI3K [EC:2.7.11.1]
+Seita.4G216100.v2.2	K09955|0|sita:101776480|(RefSeq) uncharacterized protein LOC101776480; K09955 uncharacterized protein
+Seita.5G020700.v2.2	K00306|0|sita:101775690|(RefSeq) probable sarcosine oxidase; K00306 sarcosine oxidase / L-pipecolate oxidase [EC:1.5.3.7]
+Seita.5G075000.v2.2	K10398|3.31629e-09|eus:EUTSA_v10016147mg|(RefSeq) hypothetical protein; K10398 kinesin family member 11
+Seita.5G079100.v2.2	K04730|0|zma:100193171|(RefSeq) putative protein kinase superfamily protein precursor
+Seita.5G123900.v2.2	K15639|0|sita:101781904|(RefSeq) cytochrome P450 734A6; K15639 PHYB activation tagged suppressor 1 [EC:1.14.-.-]
+Seita.5G146600.v2.2	K01599|1.3966e-96|eus:EUTSA_v10022319mg|(RefSeq) hypothetical protein; K01599 uroporphyrinogen decarboxylase [EC:4.1.1.37]
+Seita.5G244600.v2.2	K03132|5.15656e-95|sita:101758136|(RefSeq) transcription initiation factor TFIID subunit 7; K03132 transcription initiation factor TFIID subunit 7
+Seita.5G255900.v2.2	K06067|3.47275e-151|bdi:100839528|(RefSeq) histone deacetylase 19; K06067 histone deacetylase 1/2 [EC:3.5.1.98]
+Seita.5G274000.v2.2	K03327|0|sita:101757321|(RefSeq) protein DETOXIFICATION 14; K03327 multidrug resistance protein, MATE family
+Seita.5G274100.v2.2	K03327|0|sita:101762203|(RefSeq) protein DETOXIFICATION 12; K03327 multidrug resistance protein, MATE family
+Seita.5G283700.v2.2	K05658|0|sita:101786476|(RefSeq) ABC transporter B family member 4; K05658 ATP-binding cassette, subfamily B (MDR/TAP), member 1 [EC:7.6.2.2]
+Seita.5G317500.v2.2	K06272|7.97031e-62|rcu:8265009|(RefSeq) integrin-linked protein kinase 1 isoform X2; K06272 integrin-linked kinase [EC:2.7.11.1]
+Seita.6G239900.v2.2	K12309|0|aly:ARALYDRAFT_485655|(RefSeq) AT3g52840/F8J2_10; K12309 beta-galactosidase [EC:3.2.1.23]
+Seita.7G011800.v2.2	K13811|0|sita:101785436|(RefSeq) ATP sulfurylase 2; K13811 3'-phosphoadenosine 5'-phosphosulfate synthase [EC:2.7.1.25]
+Seita.1G190900.v2.2	K05658|0|sita:101773838|(RefSeq) putative multidrug resistance protein; K05658 ATP-binding cassette, subfamily B (MDR/TAP), member 1 [EC:7.6.2.2]
+Seita.1G191000.v2.2	K05658|0|sita:101783809|(RefSeq) putative multidrug resistance protein isoform X1; K05658 ATP-binding cassette, subfamily B (MDR/TAP), member 1 [EC:7.6.2.2]
+Seita.7G116800.v2.2	K09838|0|sita:101781949|(RefSeq) zeaxanthin epoxidase, chloroplastic; K09838 zeaxanthin epoxidase [EC:1.14.15.21]
+Seita.7G140300.v2.2	K05658|0|sita:101782907|(RefSeq) putative multidrug resistance protein; K05658 ATP-binding cassette, subfamily B (MDR/TAP), member 1 [EC:7.6.2.2]
+Seita.7G237800.v2.2	K04733|3.86889e-172|nnu:104609519|(RefSeq) probable LRR receptor-like serine/threonine-protein kinase At1g56140
+Seita.8G083400.v2.2	K00696|0|sita:101752535|(RefSeq) probable sucrose-phosphate synthase 5; K00696 sucrose-phosphate synthase [EC:2.4.1.14]
+Seita.8G180200.v2.2	K04733|0|sita:101774032|(RefSeq) wall-associated receptor kinase 2-like
+Seita.9G131300.v2.2	K13692|0|sita:101783925|(RefSeq) indole-3-acetate beta-glucosyltransferase; K13692 UDP-glucose:(indol-3-yl)acetate beta-D-glucosyltransferase [EC:2.4.1.121]
+Seita.9G138600.v2.2	K00679|2.61e-130|cic:CICLE_v10027727mg|(RefSeq) hypothetical protein; K00679 phospholipid:diacylglycerol acyltransferase [EC:2.3.1.158]
+Seita.9G238000.v2.2	K16615|0|sita:101778513|(RefSeq) actin-related protein 7; K16615 actin-related protein 7, plant
+Seita.9G276300.v2.2	K20027|0|sita:101756612|(RefSeq) probable protein S-acyltransferase 22; K20027 palmitoyltransferase ZDHHC1/11 [EC:2.3.1.225]
+Seita.1G254200.v2.2	K01807|1.44348e-13|nnu:104595031|(RefSeq) probable ribose-5-phosphate isomerase 2; K01807 ribose 5-phosphate isomerase A [EC:5.3.1.6]
+Seita.9G330700.v2.2	K00318|0|sita:101775799|(RefSeq) proline dehydrogenase 2, mitochondrial; K00318 proline dehydrogenase [EC:1.5.5.2]
+Seita.9G339900.v2.2	K08770|1.05057e-17|aly:ARALYDRAFT_478302|(RefSeq) hypothetical protein; K08770 ubiquitin C
+Seita.9G345200.v2.2	K20557|3.46597e-36|bvg:104895660|(RefSeq) transcription factor VIP1; K20557 transcription factor VIP1
+Seita.9G402400.v2.2	K09838|8.50561e-41|sita:101781949|(RefSeq) zeaxanthin epoxidase, chloroplastic; K09838 zeaxanthin epoxidase [EC:1.14.15.21]
+Seita.9G485600.v2.2	K01915|0|sita:101757176|(RefSeq) glutamine synthetase root isozyme 5; K01915 glutamine synthetase [EC:6.3.1.2]
+Seita.9G496200.v2.2	K20027|0|sita:101761615|(RefSeq) probable protein S-acyltransferase 22; K20027 palmitoyltransferase ZDHHC1/11 [EC:2.3.1.225]
+Seita.9G501700.v2.2	K10598|0|sita:101781744|(RefSeq) peptidyl-prolyl cis-trans isomerase CYP65; K10598 peptidyl-prolyl cis-trans isomerase-like 2 [EC:5.2.1.8]

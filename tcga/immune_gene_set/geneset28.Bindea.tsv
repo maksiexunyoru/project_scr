@@ -1,0 +1,680 @@
+CellType	Symbol
+B cells	MS4A1
+B cells	TCL1A
+B cells	MS4A1
+B cells	TCL1A
+B cells	HLA-DOB
+B cells	PNOC
+B cells	KIAA0125
+B cells	CD19
+B cells	CR2
+B cells	IGHG1
+B cells	FCRL2
+B cells	BLK
+B cells	IGHG1
+B cells	COCH
+B cells	OSBPL10
+B cells	IGHA1
+B cells	TNFRSF17
+B cells	ABCB4
+B cells	BLNK
+B cells	GLDC
+B cells	MEF2C
+B cells	MEF2C
+B cells	IGHM
+B cells	FAM30A
+B cells	SPIB
+B cells	BCL11A
+B cells	GNG7
+B cells	IGKC
+B cells	CD72
+B cells	MICAL3
+B cells	BCL11A
+B cells	BACH2
+B cells	IGL
+B cells	CCR9
+B cells	QRSL1
+B cells	DTNB
+B cells	HLA-DQA1
+B cells	SCN3A
+B cells	QRSL1
+B cells	SLC15A2
+T cells	PRKCQ
+T cells	CD3D
+T cells	CD3G
+T cells	CD28
+T cells	LCK
+T cells	TRAT1
+T cells	PRKCQ
+T cells	BCL11B
+T cells	CD2
+T cells	LCK
+T cells	TRBC1
+T cells	TRBC1
+T cells	TRAC
+T cells	ITM2A
+T cells	SH2D1A
+T cells	CD6
+T cells	CD96
+T cells	NCALD
+T cells	GIMAP5
+T cells	TRA
+T cells	CD3E
+T cells	SKAP1
+T helper cells	ICOS
+T helper cells	LRBA
+T helper cells	ITM2A
+T helper cells	FAM111A
+T helper cells	PHF10
+T helper cells	NUP107
+T helper cells	SEC24C
+T helper cells	NAP1L4
+T helper cells	BATF
+T helper cells	ASF1A
+T helper cells	FRYL
+T helper cells	FUSIP1
+T helper cells	YME1L1
+T helper cells	TRA
+T helper cells	RPA1
+T helper cells	UBE2L3
+T helper cells	ANP32B
+T helper cells	DDX50
+T helper cells	C13orf34
+T helper cells	PPP2R5C
+T helper cells	SLC25A12
+T helper cells	ATF2
+T helper cells	CD28
+T helper cells	GOLGA8A
+Tcm	CDC14A
+Tcm	ATM
+Tcm	USP9Y
+Tcm	PCNX
+Tcm	ATM
+Tcm	FOXP1
+Tcm	KLF12
+Tcm	ST3GAL1
+Tcm	INPP4B
+Tcm	CASP8
+Tcm	MLL
+Tcm	PCM1
+Tcm	RP11-74E24.2
+Tcm	PHC3
+Tcm	NFATC3
+Tcm	LOC202134
+Tcm	TIMM8A
+Tcm	ATF7IP
+Tcm	REPS1
+Tcm	PSPC1
+Tcm	RPP38
+Tcm	HNRPH1
+Tcm	STX16
+Tcm	CYLD
+Tcm	SNRPN
+Tcm	TRAF3IP3
+Tcm	NEFL
+Tcm	POLR2J2
+Tcm	AQP3
+Tcm	CG030
+Tcm	PDXDC2
+Tcm	CLUAP1
+Tcm	DOCK9
+Tcm	CYorf15B
+Tcm	CREBZF
+Tcm	CEP68
+Tcm	TXK
+Tcm	SLC7A6
+Tcm	FYB
+Tcm	MAP3K1
+Tem	TRA
+Tem	PRKY
+Tem	VIL2
+Tem	GDPD5
+Tem	CCR2
+Tem	MEFV
+Tem	C7orf54
+Tem	FLI1
+Tem	TBC1D5
+Tem	DDX17
+Tem	AKT3
+Tem	EWSR1
+Tem	TBCD
+Tem	CCR2
+Tem	NFATC4
+Tem	LTK
+Th1 cells	IFNG
+Th1 cells	LTA
+Th1 cells	APBB2
+Th1 cells	DOK5
+Th1 cells	IL12RB2
+Th1 cells	APBB2
+Th1 cells	APOD
+Th1 cells	ZBTB32
+Th1 cells	CD38
+Th1 cells	CSF2
+Th1 cells	CTLA4
+Th1 cells	CD70
+Th1 cells	DPP4
+Th1 cells	EGFL6
+Th1 cells	BST2
+Th1 cells	DUSP5
+Th1 cells	LRP8
+Th1 cells	IL22
+Th1 cells	DGKI
+Th1 cells	CCL4
+Th1 cells	DPP4
+Th1 cells	GGT1
+Th1 cells	LRRN3
+Th1 cells	SYNGR3
+Th1 cells	ATP9A
+Th1 cells	BTG3
+Th1 cells	CMAH
+Th1 cells	HBEGF
+Th1 cells	SGCB
+Th2 cells	PMCH
+Th2 cells	AHI1
+Th2 cells	PTGIS
+Th2 cells	AHI1
+Th2 cells	CXCR6
+Th2 cells	EVI5
+Th2 cells	AHI1
+Th2 cells	IL26
+Th2 cells	MB
+Th2 cells	NEIL3
+Th2 cells	GSTA4
+Th2 cells	PHEX
+Th2 cells	SMAD2
+Th2 cells	CENPF
+Th2 cells	ANK1
+Th2 cells	ADCY1
+Th2 cells	AI582773
+Th2 cells	LAIR2
+Th2 cells	SNRPD1
+Th2 cells	CXCR6
+Th2 cells	MICAL2
+Th2 cells	DHFR
+Th2 cells	SMAD2
+Th2 cells	WDHD1
+Th2 cells	BIRC5
+Th2 cells	DHFR
+Th2 cells	SLC39A14
+Th2 cells	HELLS
+Th2 cells	LIMA1
+Th2 cells	CDC25C
+Th2 cells	CDC7
+Th2 cells	GATA3
+TFH	CHI3L2
+TFH	CXCL13
+TFH	MYO7A
+TFH	CHGB
+TFH	MYO7A
+TFH	ICA1
+TFH	HEY1
+TFH	CDK5R1
+TFH	ST8SIA1
+TFH	PDCD1
+TFH	BLR1
+TFH	KIAA1324
+TFH	PVALB
+TFH	ICA1
+TFH	TSHR
+TFH	C18orf1
+TFH	HEY1
+TFH	TOX
+TFH	BLR1
+TFH	SLC7A10
+TFH	SMAD1
+TFH	POMT1
+TFH	PASK
+TFH	MKL2
+TFH	PTPN13
+TFH	PASK
+TFH	KCNK5
+TFH	C18orf1
+TFH	ZNF764
+TFH	MAF
+TFH	MYO6
+TFH	SIRPG
+TFH	THADA
+TFH	THADA
+TFH	MAGEH1
+TFH	B3GAT1
+TFH	MAF
+TFH	SH3TC1
+TFH	HIST1H4K
+TFH	STK39
+Th17 cells	IL17A
+Th17 cells	IL17A
+Th17 cells	IL17RA
+Th17 cells	RORC
+TReg	FOXP3
+TReg	FOXP3
+CD8 T cells	CD8B
+CD8 T cells	CD8A
+CD8 T cells	CD8B
+CD8 T cells	PF4
+CD8 T cells	PRR5
+CD8 T cells	SF1
+CD8 T cells	LIME1
+CD8 T cells	DNAJB1
+CD8 T cells	ARHGAP8
+CD8 T cells	GZMM
+CD8 T cells	SLC16A7
+CD8 T cells	SFRS7
+CD8 T cells	APBA2
+CD8 T cells	C4orf15
+CD8 T cells	LEPROTL1
+CD8 T cells	ZFP36L2
+CD8 T cells	GADD45A
+CD8 T cells	ZFP36L2
+CD8 T cells	MYST3
+CD8 T cells	ZEB1
+CD8 T cells	ZNF609
+CD8 T cells	C12orf47
+CD8 T cells	THUMPD1
+CD8 T cells	VAMP2
+CD8 T cells	ZNF91
+CD8 T cells	ZNF22
+CD8 T cells	TMC6
+CD8 T cells	DNAJB1
+CD8 T cells	FLT3LG
+CD8 T cells	CDKN2AIP
+CD8 T cells	TSC22D3
+CD8 T cells	TBCC
+CD8 T cells	RBM3
+CD8 T cells	ABT1
+CD8 T cells	C19orf6
+CD8 T cells	CAMLG
+CD8 T cells	PPP1R2
+CD8 T cells	AES
+CD8 T cells	KLF9
+CD8 T cells	PRF1
+Tgd	TRD
+Tgd	TARP
+Tgd	C1orf61
+Tgd	TRGV9
+Tgd	CD160
+Tgd	TARP
+Tgd	FEZ1
+Cytotoxic cells	KLRD1
+Cytotoxic cells	KLRF1
+Cytotoxic cells	GNLY
+Cytotoxic cells	GNLY
+Cytotoxic cells	CTSW
+Cytotoxic cells	KLRB1
+Cytotoxic cells	KLRD1
+Cytotoxic cells	KLRK1
+Cytotoxic cells	NKG7
+Cytotoxic cells	GZMH
+Cytotoxic cells	KLRD1
+Cytotoxic cells	SIGIRR
+Cytotoxic cells	ZBTB16
+Cytotoxic cells	RUNX3
+Cytotoxic cells	APOL3
+Cytotoxic cells	RORA
+Cytotoxic cells	APBA2
+Cytotoxic cells	SIGIRR
+Cytotoxic cells	WHDC1L1
+Cytotoxic cells	DUSP2
+Cytotoxic cells	GZMA
+NK cells	LOC643313
+NK cells	GAGE2
+NK cells	ZNF747
+NK cells	XCL1
+NK cells	XCL2
+NK cells	AF107846
+NK cells	SLC30A5
+NK cells	NM_014114
+NK cells	MCM3AP
+NK cells	TBXA2R
+NK cells	CDC5L
+NK cells	LOC730096
+NK cells	FUT5
+NK cells	FGF18
+NK cells	MRC2
+NK cells	RP5-886K2.1
+NK cells	SPN
+NK cells	PSMD4
+NK cells	PRX
+NK cells	FZR1
+NK cells	ZNF205
+NK cells	AL080130
+NK cells	ZNF528
+NK cells	MAPRE3
+NK cells	BCL2
+NK cells	NM_017616
+NK cells	ARL6IP2
+NK cells	SPN
+NK cells	FZR1
+NK cells	PDLIM4
+NK cells	NM_014274
+NK cells	LDB3
+NK cells	ADARB1
+NK cells	SMEK1
+NK cells	TCTN2
+NK cells	TINAGL1
+NK cells	IGFBP5
+NK cells	ALDH1B1
+NK cells	NCR1
+NK cells	NCR1
+NK cells	NCR1
+NK CD56dim cells	KIR3DL2
+NK CD56dim cells	KIR3DL2
+NK CD56dim cells	SPON2
+NK CD56dim cells	KIR2DL3
+NK CD56dim cells	GZMB
+NK CD56dim cells	KIR3DS1
+NK CD56dim cells	KIR3DL1
+NK CD56dim cells	FLJ20699
+NK CD56dim cells	TMEPAI
+NK CD56dim cells	KIR3DL2
+NK CD56dim cells	IL21R
+NK CD56dim cells	KIR3DL2
+NK CD56dim cells	KIR3DL3
+NK CD56dim cells	KIR2DS5
+NK CD56dim cells	KIR2DS2
+NK CD56dim cells	GTF3C1
+NK CD56dim cells	KIR2DS1
+NK CD56dim cells	EDG8
+NK CD56bright cells	DUSP4
+NK CD56bright cells	RRAD
+NK CD56bright cells	XCL1
+NK CD56bright cells	PLA2G6
+NK CD56bright cells	PLA2G6
+NK CD56bright cells	NIBP
+NK CD56bright cells	FOXJ1
+NK CD56bright cells	MARCH6
+NK CD56bright cells	DUSP4
+NK CD56bright cells	PLA2G6
+NK CD56bright cells	MADD
+NK CD56bright cells	BG255923
+NK CD56bright cells	MPPED1
+NK CD56bright cells	MUC3B
+DC	CD209
+DC	CCL17
+DC	HSD11B1
+DC	CCL13
+DC	CCL22
+DC	PPFIBP2
+DC	NPR1
+iDC	CD1B
+iDC	VASH1
+iDC	F13A1
+iDC	CD1E
+iDC	MMP12
+iDC	FABP4
+iDC	CLEC10A
+iDC	SYT17
+iDC	MS4A6A
+iDC	CTNS
+iDC	GUCA1A
+iDC	CARD9
+iDC	CD1E
+iDC	ABCG2
+iDC	CD1A
+iDC	PPARG
+iDC	RAP1GAP
+iDC	SLC7A8
+iDC	GSTT1
+iDC	NM_021941
+iDC	FZD2
+iDC	CSF1R
+iDC	HS3ST2
+iDC	CH25H
+iDC	LMAN2L
+iDC	SLC26A6
+iDC	BLVRB
+iDC	NUDT9
+iDC	PREP
+iDC	TM7SF4
+iDC	TACSTD2
+iDC	CD1C
+aDC	CCL1
+aDC	EBI3
+aDC	INDO
+aDC	LAMP3
+aDC	OAS3
+pDC	IL3RA
+Eosinophils	IL5RA
+Eosinophils	KCNH2
+Eosinophils	TKTL1
+Eosinophils	IL5RA
+Eosinophils	EMR1
+Eosinophils	KCNH2
+Eosinophils	CCR3
+Eosinophils	ACACB
+Eosinophils	THBS1
+Eosinophils	GALC
+Eosinophils	TKTL1
+Eosinophils	RNU2
+Eosinophils	CLC
+Eosinophils	THBS1
+Eosinophils	HIST1H1C
+Eosinophils	CYSLTR2
+Eosinophils	HRH4
+Eosinophils	RNASE2
+Eosinophils	CAT
+Eosinophils	LRP5L
+Eosinophils	SYNJ1
+Eosinophils	SYNJ1
+Eosinophils	THBS4
+Eosinophils	GPR44
+Eosinophils	KBTBD11
+Eosinophils	HES1
+Eosinophils	ABHD2
+Eosinophils	TIPARP
+Eosinophils	SMPD3
+Eosinophils	MYO15B
+Eosinophils	TGIF1
+Eosinophils	RRP12
+Eosinophils	ACACB
+Eosinophils	IGSF2
+Eosinophils	HES1
+Eosinophils	RCOR3
+Eosinophils	EPN2
+Eosinophils	C9orf156
+Eosinophils	SIAH1
+Eosinophils	ACACB
+Macrophages	MARCO
+Macrophages	CXCL5
+Macrophages	SCG5
+Macrophages	SULT1C2
+Macrophages	SULT1C2
+Macrophages	MSR1
+Macrophages	CTSK
+Macrophages	PTGDS
+Macrophages	COLEC12
+Macrophages	GPC4
+Macrophages	MSR1
+Macrophages	PCOLCE2
+Macrophages	CHIT1
+Macrophages	PTGDS
+Macrophages	KAL1
+Macrophages	CLEC5A
+Macrophages	GPC4
+Macrophages	ME1
+Macrophages	DNASE2B
+Macrophages	CCL7
+Macrophages	FN1
+Macrophages	CD163
+Macrophages	GM2A
+Macrophages	SCARB2
+Macrophages	BCAT1
+Macrophages	BCAT1
+Macrophages	RAI14
+Macrophages	MSR1
+Macrophages	COL8A2
+Macrophages	CD163
+Macrophages	APOE
+Macrophages	CHI3L1
+Macrophages	ATG7
+Macrophages	CD84
+Macrophages	FDX1
+Macrophages	MS4A4A
+Macrophages	SGMS1
+Macrophages	EMP1
+Macrophages	CYBB
+Macrophages	CD68
+Mast cells	PRG2
+Mast cells	CTSG
+Mast cells	TPSAB1
+Mast cells	SLC18A2
+Mast cells	TPSAB1
+Mast cells	MS4A2
+Mast cells	CPA3
+Mast cells	TPSB2
+Mast cells	TPSAB1
+Mast cells	NM_003293
+Mast cells	TPSAB1
+Mast cells	MS4A2
+Mast cells	TPSAB1
+Mast cells	GATA2
+Mast cells	HDC
+Mast cells	LOH11CR2A
+Mast cells	SIGLEC6
+Mast cells	ELA2
+Mast cells	LOH11CR2A
+Mast cells	CMA1
+Mast cells	SIGLEC6
+Mast cells	PGDS
+Mast cells	MLPH
+Mast cells	ADCYAP1
+Mast cells	SIGLEC6
+Mast cells	SLC24A3
+Mast cells	CALB2
+Mast cells	SLC24A3
+Mast cells	KIT
+Mast cells	TAL1
+Mast cells	ABCC4
+Mast cells	PPM1H
+Mast cells	MAOB
+Mast cells	HPGD
+Mast cells	SCG2
+Mast cells	PTGS1
+Mast cells	CEACAM8
+Mast cells	MPO
+Mast cells	NR0B1
+Mast cells	LOC339524
+Neutrophils	CSF3R
+Neutrophils	CYP4F3
+Neutrophils	VNN3
+Neutrophils	FPRL1
+Neutrophils	KCNJ15
+Neutrophils	MME
+Neutrophils	IL8RA
+Neutrophils	IL8RB
+Neutrophils	MME
+Neutrophils	FCGR3B
+Neutrophils	DYSF
+Neutrophils	KCNJ15
+Neutrophils	FCAR
+Neutrophils	FCAR
+Neutrophils	CEACAM3
+Neutrophils	FPRL1
+Neutrophils	HIST1H2BC
+Neutrophils	HPSE
+Neutrophils	FLJ11151
+Neutrophils	CREB5
+Neutrophils	S100A12
+Neutrophils	FCGR3B
+Neutrophils	TNFRSF10C
+Neutrophils	SLC22A4
+Neutrophils	KIAA0329
+Neutrophils	SLC25A37
+Neutrophils	BST1
+Neutrophils	FCAR
+Neutrophils	CEACAM3
+Neutrophils	CRISPLD2
+Neutrophils	TNFRSF10C
+Neutrophils	G0S2
+Neutrophils	SIGLEC5
+Neutrophils	CD93
+Neutrophils	MGAM
+Neutrophils	ALPL
+Neutrophils	FPR1
+Neutrophils	CD93
+Neutrophils	PDE4B
+Neutrophils	LILRB2
+SW480 cancer cells	KRT5
+SW480 cancer cells	RBP1
+SW480 cancer cells	TRIM29
+SW480 cancer cells	DEFA5
+SW480 cancer cells	BMP4
+SW480 cancer cells	EEF1A2
+SW480 cancer cells	VSNL1
+SW480 cancer cells	ASPSCR1
+SW480 cancer cells	IGF2
+SW480 cancer cells	MFAP2
+SW480 cancer cells	FGF3
+SW480 cancer cells	S100A2
+SW480 cancer cells	INHBB
+SW480 cancer cells	JAG2
+SW480 cancer cells	LOC89944
+SW480 cancer cells	BAMBI
+SW480 cancer cells	JAG2
+SW480 cancer cells	BMP7
+SW480 cancer cells	RPP25
+SW480 cancer cells	RHOD
+SW480 cancer cells	DHRS2
+SW480 cancer cells	ITGB4
+SW480 cancer cells	NTSR1
+SW480 cancer cells	STRA6
+SW480 cancer cells	SLC1A5
+SW480 cancer cells	VSNL1
+SW480 cancer cells	FKBP4
+SW480 cancer cells	S100A3
+SW480 cancer cells	TEAD4
+SW480 cancer cells	KLK6
+SW480 cancer cells	CCND1
+SW480 cancer cells	SLC27A5
+SW480 cancer cells	HOXA9
+SW480 cancer cells	F12
+SW480 cancer cells	LRFN4
+SW480 cancer cells	NM_024609
+SW480 cancer cells	SLC6A8
+SW480 cancer cells	PCTK1
+SW480 cancer cells	SLC6A8
+SW480 cancer cells	KRT13
+Normal mucosa	TSPAN8
+Normal mucosa	LGALS4
+Normal mucosa	DCN
+Normal mucosa	COL3A1
+Normal mucosa	COL3A1
+Normal mucosa	CEACAM5
+Normal mucosa	TAGLN
+Normal mucosa	KRT20
+Normal mucosa	DCN
+Normal mucosa	MYH11
+Normal mucosa	FXYD3
+Normal mucosa	ACTG2
+Normal mucosa	MYLK
+Normal mucosa	TPM1
+Normal mucosa	CDH17
+Normal mucosa	NFIB
+Normal mucosa	MGP
+Normal mucosa	SPARCL1
+Normal mucosa	RGS5
+Normal mucosa	MYH11
+Normal mucosa	PPAP2B
+Normal mucosa	COL3A1
+Normal mucosa	IGFBP7
+Normal mucosa	PPAP2B
+Normal mucosa	CALD1
+Normal mucosa	C1R
+Normal mucosa	CALD1
+Normal mucosa	AGR2
+Normal mucosa	GNA11
+Normal mucosa	HEPH
+Normal mucosa	GNA11
+Normal mucosa	GNG12
+Normal mucosa	ADH1B
+Normal mucosa	TPM1
+Normal mucosa	CRIM1
+Normal mucosa	FBLN1
+Normal mucosa	IGFBP5
+Normal mucosa	LAMA4
+Normal mucosa	CAV1
+Normal mucosa	WASL
+Blood vessels	CDH5
+Lymph vessels	PDPN
+Lymph vessels	VEGFC
+Lymph vessels	FIGF
