@@ -1,0 +1,506 @@
+GO.ID	Term	Annotated	Significant	Expected	KS
+GO:0005829	cytosol	1386	7	18.76	< 1e-30
+GO:0000329	fungal-type vacuole membrane	115	0	1.56	1.2e-06
+GO:0032153	cell division site	132	0	1.79	3.6e-06
+GO:0140513	nuclear protein-containing complex	565	0	7.65	6.3e-06
+GO:0044732	mitotic spindle pole body	69	0	0.93	9.9e-06
+GO:0140535	intracellular protein-containing complex	510	0	6.9	0.00019
+GO:0005739	mitochondrion	893	6	12.09	0.00023
+GO:0005682	U5 snRNP	25	0	0.34	0.00027
+GO:0030686	90S preribosome	52	0	0.7	0.00035
+GO:0005634	nucleus	2468	14	33.4	0.00042
+GO:0005730	nucleolus	243	1	3.29	0.00057
+GO:0005654	nucleoplasm	200	0	2.71	0.00060
+GO:0000228	nuclear chromosome	67	0	0.91	0.00104
+GO:0070013	intracellular organelle lumen	663	1	8.97	0.00131
+GO:0005635	nuclear envelope	120	0	1.62	0.00156
+GO:0030479	actin cortical patch	29	0	0.39	0.00179
+GO:0005618	cell wall	109	5	1.48	0.00284
+GO:0043332	mating projection tip	44	0	0.6	0.00397
+GO:0030286	dynein complex	16	0	0.22	0.00423
+GO:0042645	mitochondrial nucleoid	15	0	0.2	0.00440
+GO:0051286	cell tip	108	0	1.46	0.00441
+GO:0034399	nuclear periphery	34	0	0.46	0.00480
+GO:0005740	mitochondrial envelope	331	2	4.48	0.00488
+GO:0031300	intrinsic component of organelle membrane	112	0	1.52	0.00499
+GO:0015935	small ribosomal subunit	196	4	2.65	0.00543
+GO:0072686	mitotic spindle	30	0	0.41	0.00584
+GO:0000775	chromosome, centromeric region	52	0	0.7	0.00610
+GO:1990234	transferase complex	330	0	4.47	0.00658
+GO:0005694	chromosome	294	1	3.98	0.00970
+GO:0031304	intrinsic component of mitochondrial inner membrane	19	0	0.26	0.01115
+GO:0061695	transferase complex, transferring phosph...	117	0	1.58	0.01215
+GO:0031301	integral component of organelle membrane	108	0	1.46	0.01219
+GO:0044232	organelle membrane contact site	12	0	0.16	0.01258
+GO:0000313	organellar ribosome	40	0	0.54	0.01279
+GO:0005761	mitochondrial ribosome	40	0	0.54	0.01279
+GO:0098573	intrinsic component of mitochondrial membrane	44	0	0.6	0.01303
+GO:1902494	catalytic complex	773	0	10.46	0.01340
+GO:0005967	mitochondrial pyruvate dehydrogenase complex	8	0	0.11	0.01342
+GO:0045254	pyruvate dehydrogenase complex	13	0	0.18	0.01468
+GO:0005681	spliceosomal complex	88	0	1.19	0.01529
+GO:1902555	endoribonuclease complex	12	0	0.16	0.01593
+GO:0098798	mitochondrial protein-containing complex	151	0	2.04	0.01598
+GO:0005643	nuclear pore	52	0	0.7	0.01602
+GO:0005847	mRNA cleavage and polyadenylation specificity factor complex	18	0	0.24	0.01610
+GO:0005759	mitochondrial matrix	120	0	1.62	0.01611
+GO:0071004	U2-type prespliceosome	14	0	0.19	0.01625
+GO:0031305	integral component of mitochondrial inner membrane	18	0	0.24	0.01632
+GO:0000314	organellar small ribosomal subunit	24	0	0.32	0.01677
+GO:0005763	mitochondrial small ribosomal subunit	24	0	0.32	0.01677
+GO:0032592	integral component of mitochondrial membrane	43	0	0.58	0.01757
+GO:0098590	plasma membrane region	24	0	0.32	0.01829
+GO:0031966	mitochondrial membrane	302	2	4.09	0.01866
+GO:0071944	cell periphery	606	14	8.2	0.01899
+GO:0005657	replication fork	15	0	0.2	0.01909
+GO:0005874	microtubule	99	4	1.34	0.01914
+GO:0005684	U2-type spliceosomal complex	35	0	0.47	0.01981
+GO:0000407	pre-autophagosomal structure	14	0	0.19	0.02053
+GO:0022627	cytosolic small ribosomal subunit	105	4	1.42	0.02252
+GO:0000323	lytic vacuole	151	0	2.04	0.02453
+GO:0080008	Cul4-RING E3 ubiquitin ligase complex	9	0	0.12	0.02673
+GO:0070938	contractile ring	12	0	0.16	0.02700
+GO:0016020	membrane	6767	122	91.58	0.02825
+GO:0071010	prespliceosome	19	0	0.26	0.02848
+GO:0000781	chromosome, telomeric region	40	0	0.54	0.02927
+GO:0031226	intrinsic component of plasma membrane	54	2	0.73	0.02954
+GO:0031970	organelle envelope lumen	30	0	0.41	0.02957
+GO:0016459	myosin complex	35	0	0.47	0.03052
+GO:0140534	endoplasmic reticulum protein-containing...	72	0	0.97	0.03062
+GO:0030014	CCR4-NOT complex	18	0	0.24	0.03073
+GO:1905961	protein-cysteine S-palmitoyltransferase ...	7	0	0.09	0.03441
+GO:0002178	palmitoyltransferase complex	7	0	0.09	0.03441
+GO:0031211	endoplasmic reticulum palmitoyltransferase complex	7	0	0.09	0.03441
+GO:0005737	cytoplasm	4635	41	62.73	0.03514
+GO:0043596	nuclear replication fork	10	0	0.14	0.03551
+GO:0000785	chromatin	141	0	1.91	0.03582
+GO:0005816	spindle pole body	90	0	1.22	0.03617
+GO:0097526	spliceosomal tri-snRNP complex	36	0	0.49	0.03645
+GO:0005826	actomyosin contractile ring	11	0	0.15	0.03649
+GO:0022626	cytosolic ribosome	235	6	3.18	0.03770
+GO:0042763	intracellular immature spore	18	0	0.24	0.03858
+GO:0042764	ascospore-type prospore	18	0	0.24	0.03858
+GO:1905369	endopeptidase complex	168	0	2.27	0.03961
+GO:0032991	macromolecular complex	2552	12	34.54	0.04021
+GO:0000502	proteasome complex	159	0	2.15	0.04122
+GO:0000118	histone deacetylase complex	18	0	0.24	0.04150
+GO:0030427	site of polarized growth	88	0	1.19	0.04208
+GO:0000815	ESCRT III complex	10	0	0.14	0.04252
+GO:0005758	mitochondrial intermembrane space	28	0	0.38	0.04529
+GO:0042170	plastid membrane	93	3	1.26	0.04803
+GO:0098687	chromosomal region	86	0	1.16	0.05087
+GO:0005628	prospore membrane	17	0	0.23	0.05277
+GO:0031097	medial cortex	10	0	0.14	0.05356
+GO:0099513	polymeric cytoskeletal fiber	106	4	1.43	0.05416
+GO:0031224	intrinsic component of membrane	5019	102	67.93	0.05495
+GO:0019866	organelle inner membrane	233	2	3.15	0.05536
+GO:0017059	serine C-palmitoyltransferase complex	6	0	0.08	0.05570
+GO:0070545	PeBoW complex	6	0	0.08	0.05711
+GO:0005743	mitochondrial inner membrane	223	2	3.02	0.05711
+GO:0030428	cell septum	19	0	0.26	0.05790
+GO:0005887	integral component of plasma membrane	44	1	0.6	0.05839
+GO:1905368	peptidase complex	187	0	2.53	0.06107
+GO:0099081	supramolecular polymer	107	4	1.45	0.06168
+GO:0099512	supramolecular fiber	107	4	1.45	0.06168
+GO:0000322	storage vacuole	139	0	1.88	0.06195
+GO:0019898	extrinsic component of membrane	77	0	1.04	0.06208
+GO:0005935	cellular bud neck	45	0	0.61	0.06332
+GO:0030665	clathrin-coated vesicle membrane	23	0	0.31	0.06443
+GO:0032432	actin filament bundle	9	0	0.12	0.06505
+GO:0044615	nuclear pore nuclear basket	7	0	0.09	0.06797
+GO:0005934	cellular bud tip	19	0	0.26	0.06894
+GO:0000935	barrier septum	15	0	0.2	0.06923
+GO:0005672	transcription factor TFIIA complex	7	0	0.09	0.06946
+GO:0005686	U2 snRNP	13	0	0.18	0.06966
+GO:0005886	plasma membrane	391	10	5.29	0.07024
+GO:0044815	DNA packaging complex	98	0	1.33	0.07087
+GO:0032040	small-subunit processome	48	1	0.65	0.07092
+GO:0016021	integral component of membrane	5007	101	67.76	0.07323
+GO:0005637	nuclear inner membrane	7	0	0.09	0.07381
+GO:0005849	mRNA cleavage factor complex	23	0	0.31	0.07573
+GO:0097708	intracellular vesicle	219	0	2.96	0.07634
+GO:0031982	vesicle	219	0	2.96	0.07634
+GO:0031410	cytoplasmic vesicle	219	0	2.96	0.07634
+GO:0070603	SWI/SNF superfamily-type complex	33	0	0.45	0.07690
+GO:1904949	ATPase complex	33	0	0.45	0.07690
+GO:0015629	actin cytoskeleton	106	0	1.43	0.07691
+GO:0005741	mitochondrial outer membrane	68	0	0.92	0.07717
+GO:0000324	fungal-type vacuole	138	0	1.87	0.07838
+GO:0038201	TOR complex	11	0	0.15	0.07872
+GO:0046540	U4/U6 x U5 tri-snRNP complex	30	0	0.41	0.07942
+GO:0101031	chaperone complex	23	0	0.31	0.07988
+GO:0005933	cellular bud	56	0	0.76	0.08078
+GO:0000131	incipient cellular bud site	23	0	0.31	0.08123
+GO:0005881	cytoplasmic microtubule	7	0	0.09	0.08187
+GO:0000786	nucleosome	74	0	1	0.08211
+GO:0071013	catalytic step 2 spliceosome	20	0	0.27	0.08285
+GO:0031520	plasma membrane of cell tip	6	0	0.08	0.08319
+GO:0005622	intracellular	7503	58	101.54	0.08336
+GO:0032865	ERMES complex	8	0	0.11	0.08558
+GO:0044233	ER-mitochondrion membrane contact site	8	0	0.11	0.08558
+GO:0005838	proteasome regulatory particle	44	0	0.6	0.08607
+GO:0022624	proteasome accessory complex	44	0	0.6	0.08607
+GO:0000112	nucleotide-excision repair factor 3 complex	6	0	0.08	0.08734
+GO:0042575	DNA polymerase complex	9	0	0.12	0.08757
+GO:0009277	fungal-type cell wall	15	1	0.2	0.08831
+GO:0005856	cytoskeleton	364	4	4.93	0.08890
+GO:0061617	MICOS complex	6	0	0.08	0.08892
+GO:0030125	clathrin vesicle coat	22	0	0.3	0.08941
+GO:1990391	DNA repair complex	17	0	0.23	0.08988
+GO:0008540	proteasome regulatory particle, base subcomplex	26	0	0.35	0.09226
+GO:0036452	ESCRT complex	12	0	0.16	0.09381
+GO:0005885	Arp2/3 protein complex	20	0	0.27	0.09427
+GO:0044611	nuclear pore inner ring	7	0	0.09	0.09438
+GO:0000109	nucleotide-excision repair complex	8	0	0.11	0.09474
+GO:0030659	cytoplasmic vesicle membrane	120	0	1.62	0.09617
+GO:0012506	vesicle membrane	120	0	1.62	0.09617
+GO:0031298	replication fork protection complex	7	0	0.09	0.09671
+GO:0034457	Mpp10 complex	6	0	0.08	0.09744
+GO:0010008	endosome membrane	36	0	0.49	0.10058
+GO:0031501	mannosyltransferase complex	7	0	0.09	0.10268
+GO:0031312	extrinsic component of organelle membrane	25	0	0.34	0.10448
+GO:0030133	transport vesicle	46	0	0.62	0.10657
+GO:0000306	extrinsic component of vacuolar membrane	8	0	0.11	0.10866
+GO:0034506	chromosome, centromeric core domain	9	0	0.12	0.10902
+GO:1990023	mitotic spindle midzone	6	0	0.08	0.11204
+GO:0051233	spindle midzone	6	0	0.08	0.11204
+GO:0032993	protein-DNA complex	87	0	1.18	0.11217
+GO:0033178	proton-transporting two-sector ATPase complex, catalytic domain	68	0	0.92	0.11286
+GO:0030880	RNA polymerase complex	85	0	1.15	0.11331
+GO:0031968	organelle outer membrane	79	1	1.07	0.11416
+GO:0070461	SAGA-type complex	14	0	0.19	0.11455
+GO:0000793	condensed chromosome	29	0	0.39	0.11659
+GO:0048471	perinuclear region of cytoplasm	8	0	0.11	0.11825
+GO:0099080	supramolecular complex	174	4	2.35	0.12009
+GO:0000243	commitment complex	8	0	0.11	0.12258
+GO:0030140	trans-Golgi network transport vesicle	21	0	0.28	0.12290
+GO:0009527	plastid outer membrane	11	1	0.15	0.12457
+GO:0009707	chloroplast outer membrane	11	1	0.15	0.12457
+GO:0005764	lysosome	12	0	0.16	0.12532
+GO:0000275	mitochondrial proton-transporting ATP synthase complex, catalytic core F(1)	14	0	0.19	0.12914
+GO:0005791	rough endoplasmic reticulum	12	0	0.16	0.12975
+GO:0030867	rough endoplasmic reticulum membrane	12	0	0.16	0.12975
+GO:0031225	anchored component of membrane	19	1	0.26	0.13081
+GO:0031976	plastid thylakoid	84	1	1.14	0.13113
+GO:0009534	chloroplast thylakoid	84	1	1.14	0.13113
+GO:0000428	DNA-directed RNA polymerase complex	84	0	1.14	0.13193
+GO:0055029	nuclear DNA-directed RNA polymerase complex	84	0	1.14	0.13193
+GO:0000214	tRNA-intron endonuclease complex	7	0	0.09	0.13314
+GO:0031514	motile cilium	9	0	0.12	0.13803
+GO:0031965	nuclear membrane	28	0	0.38	0.13848
+GO:0009526	plastid envelope	133	4	1.8	0.14192
+GO:0000137	Golgi cis cisterna	6	0	0.08	0.14216
+GO:0005768	endosome	113	0	1.53	0.14288
+GO:0009341	beta-galactosidase complex	7	0	0.09	0.14556
+GO:0030015	CCR4-NOT core complex	12	0	0.16	0.14599
+GO:0030136	clathrin-coated vesicle	26	0	0.35	0.14620
+GO:0036464	cytoplasmic ribonucleoprotein granule	52	0	0.7	0.14665
+GO:0035770	ribonucleoprotein granule	52	0	0.7	0.14665
+GO:0000974	Prp19 complex	7	0	0.09	0.14790
+GO:0035838	growing cell tip	21	0	0.28	0.14857
+GO:0032806	carboxy-terminal domain protein kinase complex	10	0	0.14	0.14878
+GO:0005675	holo TFIIH complex	10	0	0.14	0.14878
+GO:0030173	integral component of Golgi membrane	14	0	0.19	0.14980
+GO:0031228	intrinsic component of Golgi membrane	14	0	0.19	0.14980
+GO:0035097	histone methyltransferase complex	9	0	0.12	0.14994
+GO:0009507	chloroplast	427	7	5.78	0.15034
+GO:0055035	plastid thylakoid membrane	74	1	1	0.15212
+GO:0009535	chloroplast thylakoid membrane	74	1	1	0.15212
+GO:0097038	perinuclear endoplasmic reticulum	7	0	0.09	0.15444
+GO:0045261	proton-transporting ATP synthase complex, catalytic core F(1)	37	0	0.5	0.15545
+GO:0005884	actin filament	7	0	0.09	0.15569
+GO:0000124	SAGA complex	13	0	0.18	0.15631
+GO:0071256	translocon complex	7	0	0.09	0.15791
+GO:0005784	Sec61 translocon complex	7	0	0.09	0.15791
+GO:0000123	histone acetyltransferase complex	52	0	0.7	0.16023
+GO:1902911	protein kinase complex	21	0	0.28	0.16117
+GO:0031932	TORC2 complex	6	0	0.08	0.16170
+GO:0061638	CENP-A containing chromatin	8	0	0.11	0.16252
+GO:0099568	cytoplasmic region	28	0	0.38	0.16256
+GO:0030864	cortical actin cytoskeleton	37	0	0.5	0.16483
+GO:0012510	trans-Golgi network transport vesicle membrane	20	0	0.27	0.16710
+GO:0030130	clathrin coat of trans-Golgi network vesicle	20	0	0.27	0.16710
+GO:0030687	preribosome, large subunit precursor	59	0	0.8	0.16825
+GO:0098796	membrane protein complex	593	4	8.03	0.16976
+GO:0030445	yeast-form cell wall	6	1	0.08	0.16988
+GO:0000776	kinetochore	17	0	0.23	0.17428
+GO:0000779	condensed chromosome, centromeric region	17	0	0.23	0.17428
+GO:0098800	inner mitochondrial membrane protein com...	76	0	1.03	0.17541
+GO:0071541	eukaryotic translation initiation factor 3 complex, eIF3m	18	0	0.24	0.17912
+GO:0045259	proton-transporting ATP synthase complex	69	1	0.93	0.18327
+GO:0005911	cell-cell junction	52	4	0.7	0.18387
+GO:0055044	symplast	52	4	0.7	0.18387
+GO:0009506	plasmodesma	52	4	0.7	0.18387
+GO:0031967	organelle envelope	581	6	7.86	0.18517
+GO:0000153	cytoplasmic ubiquitin ligase complex	6	0	0.08	0.18657
+GO:0016469	proton-transporting two-sector ATPase complex	145	3	1.96	0.18660
+GO:0016586	RSC complex	9	0	0.12	0.18987
+GO:0098799	outer mitochondrial membrane protein com...	21	0	0.28	0.19150
+GO:0031969	chloroplast membrane	20	2	0.27	0.19181
+GO:0000176	nuclear exosome (RNase complex)	7	0	0.09	0.19421
+GO:0000151	ubiquitin ligase complex	67	0	0.91	0.19431
+GO:0031975	envelope	582	6	7.88	0.19556
+GO:0005832	chaperonin-containing T-complex	20	0	0.27	0.19637
+GO:1902493	acetyltransferase complex	60	0	0.81	0.20412
+GO:0031248	protein acetyltransferase complex	60	0	0.81	0.20412
+GO:1902554	serine/threonine protein kinase complex	20	0	0.27	0.20538
+GO:0031391	Elg1 RFC-like complex	6	0	0.08	0.20548
+GO:0071540	eukaryotic translation initiation factor 3 complex, eIF3e	15	0	0.2	0.20552
+GO:0046658	anchored component of plasma membrane	10	1	0.14	0.20714
+GO:0030054	cell junction	53	4	0.72	0.20754
+GO:0070161	anchoring junction	53	4	0.72	0.20754
+GO:0031981	nuclear lumen	495	1	6.7	0.21290
+GO:0015630	microtubule cytoskeleton	239	4	3.23	0.21589
+GO:0018444	translation release factor complex	9	0	0.12	0.21798
+GO:0098797	plasma membrane protein complex	61	0	0.83	0.21861
+GO:0016591	DNA-directed RNA polymerase II, holoenzyme	63	0	0.85	0.21946
+GO:0042555	MCM complex	7	0	0.09	0.22578
+GO:0035861	site of double-strand break	9	0	0.12	0.22728
+GO:0090734	site of DNA damage	9	0	0.12	0.22728
+GO:0009536	plastid	505	8	6.83	0.22897
+GO:0005929	cilium	17	0	0.23	0.23125
+GO:0005905	coated pit	16	0	0.22	0.23630
+GO:0099738	cell cortex region	26	0	0.35	0.23718
+GO:0031306	intrinsic component of mitochondrial outer membrane	19	0	0.26	0.23763
+GO:0031307	integral component of mitochondrial outer membrane	19	0	0.26	0.23763
+GO:0035839	non-growing cell tip	10	0	0.14	0.23780
+GO:0008180	COP9 signalosome	6	0	0.08	0.23793
+GO:0043614	multi-eIF complex	17	0	0.23	0.24168
+GO:0005798	Golgi-associated vesicle	65	0	0.88	0.24403
+GO:0005744	mitochondrial inner membrane presequence translocase complex	7	0	0.09	0.24522
+GO:0120025	plasma membrane bounded cell projection	72	0	0.97	0.24967
+GO:0005938	cell cortex	125	0	1.69	0.25007
+GO:1990429	peroxisomal importomer complex	6	0	0.08	0.25381
+GO:0005811	lipid particle	6	1	0.08	0.25400
+GO:0034708	methyltransferase complex	13	0	0.18	0.25772
+GO:0048046	apoplast	33	2	0.45	0.25917
+GO:0005815	microtubule organizing center	102	0	1.38	0.26151
+GO:0019867	outer membrane	84	1	1.14	0.26450
+GO:0005688	U6 snRNP	9	0	0.12	0.26971
+GO:0009570	chloroplast stroma	89	0	1.2	0.27055
+GO:0005795	Golgi stack	28	0	0.38	0.27530
+GO:0009898	cytoplasmic side of plasma membrane	21	1	0.28	0.27624
+GO:0005876	spindle microtubule	14	0	0.19	0.27729
+GO:0030658	transport vesicle membrane	39	0	0.53	0.27789
+GO:0005615	extracellular space	11	1	0.15	0.28105
+GO:0005753	mitochondrial proton-transporting ATP synthase complex	29	0	0.39	0.28439
+GO:0008541	proteasome regulatory particle, lid subcomplex	14	0	0.19	0.28445
+GO:0070993	translation preinitiation complex	71	0	0.96	0.28474
+GO:0005942	phosphatidylinositol 3-kinase complex	9	0	0.12	0.28694
+GO:0035032	phosphatidylinositol 3-kinase complex, class III	9	0	0.12	0.28694
+GO:0019774	proteasome core complex, beta-subunit complex	6	0	0.08	0.28796
+GO:0098588	bounding membrane of organelle	492	6	6.66	0.28829
+GO:0016604	nuclear body	18	0	0.24	0.28986
+GO:0098562	cytoplasmic side of membrane	26	1	0.35	0.29476
+GO:0022625	cytosolic large ribosomal subunit	120	2	1.62	0.30161
+GO:0098552	side of membrane	28	1	0.38	0.30792
+GO:0033177	proton-transporting two-sector ATPase complex, proton-transporting domain	73	3	0.99	0.31142
+GO:0030132	clathrin coat of coated pit	15	0	0.2	0.31719
+GO:0030863	cortical cytoskeleton	38	0	0.51	0.31790
+GO:0046695	SLIK (SAGA-like) complex	7	0	0.09	0.31948
+GO:0034515	proteasome storage granule	33	0	0.45	0.32035
+GO:0030121	AP-1 adaptor complex	6	0	0.08	0.32154
+GO:0110165	cellular anatomical entity	12537	171	169.67	0.32262
+GO:0042579	microbody	85	1	1.15	0.32602
+GO:0005777	peroxisome	85	1	1.15	0.32602
+GO:0042651	thylakoid membrane	91	1	1.23	0.32766
+GO:0033290	eukaryotic 48S preinitiation complex	60	0	0.81	0.33350
+GO:0009532	plastid stroma	91	0	1.23	0.33491
+GO:0070772	PAS complex	8	0	0.11	0.33491
+GO:0032300	mismatch repair complex	9	0	0.12	0.33828
+GO:0009941	chloroplast envelope	79	3	1.07	0.34003
+GO:0019005	SCF ubiquitin ligase complex	11	0	0.15	0.34173
+GO:0005801	cis-Golgi network	11	0	0.15	0.34369
+GO:0000932	cytoplasmic mRNA processing body	30	0	0.41	0.34501
+GO:0009986	cell surface	9	1	0.12	0.34983
+GO:0035267	NuA4 histone acetyltransferase complex	12	0	0.16	0.35362
+GO:0030446	hyphal cell wall	6	1	0.08	0.35487
+GO:0042995	cell projection	73	0	0.99	0.35978
+GO:0005747	mitochondrial respiratory chain complex I	10	0	0.14	0.35989
+GO:0030964	NADH dehydrogenase complex	10	0	0.14	0.35989
+GO:0045271	respiratory chain complex I	10	0	0.14	0.35989
+GO:0070469	respiratory chain	72	0	0.97	0.36120
+GO:1905360	GTPase complex	16	0	0.22	0.36204
+GO:0005834	heterotrimeric G-protein complex	16	0	0.22	0.36204
+GO:0031234	extrinsic component of cytoplasmic side of plasma membrane	16	0	0.22	0.36204
+GO:0070652	HAUS complex	7	0	0.09	0.36349
+GO:0016514	SWI/SNF complex	6	0	0.08	0.36709
+GO:0030117	membrane coat	128	0	1.73	0.37449
+GO:0048475	coated membrane	128	0	1.73	0.37449
+GO:0031461	cullin-RING ubiquitin ligase complex	46	0	0.62	0.37545
+GO:0034357	photosynthetic membrane	119	1	1.61	0.39118
+GO:0019897	extrinsic component of plasma membrane	17	0	0.23	0.39465
+GO:0031090	organelle membrane	1000	10	13.53	0.39551
+GO:0031428	box C/D snoRNP complex	10	0	0.14	0.39758
+GO:0031907	microbody lumen	7	0	0.09	0.40349
+GO:0005782	peroxisomal matrix	7	0	0.09	0.40349
+GO:0005576	extracellular region	158	8	2.14	0.40486
+GO:0030660	Golgi-associated vesicle membrane	62	0	0.84	0.41042
+GO:0005774	vacuolar membrane	189	3	2.56	0.41608
+GO:0030662	coated vesicle membrane	80	0	1.08	0.41702
+GO:0048188	Set1C/COMPASS complex	6	0	0.08	0.41945
+GO:0005956	protein kinase CK2 complex	7	0	0.09	0.42205
+GO:0000794	condensed nuclear chromosome	7	0	0.09	0.42515
+GO:0019773	proteasome core complex, alpha-subunit complex	43	0	0.58	0.42768
+GO:0005685	U1 snRNP	22	0	0.3	0.43029
+GO:0030897	HOPS complex	8	0	0.11	0.43360
+GO:0012505	endomembrane system	992	9	13.43	0.44118
+GO:0044391	ribosomal subunit	382	7	5.17	0.44456
+GO:0030127	COPII vesicle coat	14	0	0.19	0.44728
+GO:0015934	large ribosomal subunit	186	3	2.52	0.45000
+GO:0045252	oxoglutarate dehydrogenase complex	11	0	0.15	0.45935
+GO:0045240	dihydrolipoyl dehydrogenase complex	11	0	0.15	0.45935
+GO:0008023	transcription elongation factor complex	20	0	0.27	0.46065
+GO:0045239	tricarboxylic acid cycle enzyme complex	13	0	0.18	0.46213
+GO:0005783	endoplasmic reticulum	484	6	6.55	0.46680
+GO:0031011	Ino80 complex	17	0	0.23	0.46785
+GO:0097346	INO80-type complex	17	0	0.23	0.46785
+GO:0033180	proton-transporting V-type ATPase, V1 domain	28	0	0.38	0.47391
+GO:0031314	extrinsic component of mitochondrial inner membrane	17	0	0.23	0.47675
+GO:1905354	exoribonuclease complex	12	0	0.16	0.47766
+GO:0000178	exosome (RNase complex)	12	0	0.16	0.47766
+GO:0010494	cytoplasmic stress granule	30	0	0.41	0.48633
+GO:0030139	endocytic vesicle	8	0	0.11	0.48737
+GO:0009522	photosystem I	43	0	0.58	0.49892
+GO:0009337	sulfite reductase complex (NADPH)	7	0	0.09	0.49897
+GO:0005875	microtubule associated complex	34	0	0.46	0.50132
+GO:0005835	fatty acid synthase complex	10	0	0.14	0.50230
+GO:0019008	molybdopterin synthase complex	12	0	0.16	0.50618
+GO:0043189	H4/H2A histone acetyltransferase complex	13	0	0.18	0.51048
+GO:1902562	H4 histone acetyltransferase complex	13	0	0.18	0.51048
+GO:0098852	lytic vacuole membrane	119	0	1.61	0.51257
+GO:0030135	coated vesicle	91	0	1.23	0.52668
+GO:0000221	vacuolar proton-transporting V-type ATPase, V1 domain	8	0	0.11	0.53721
+GO:0031985	Golgi cisterna	16	0	0.22	0.54294
+GO:0030904	retromer complex	14	0	0.19	0.54581
+GO:0000148	1,3-beta-D-glucan synthase complex	24	0	0.32	0.54989
+GO:0016282	eukaryotic 43S preinitiation complex	58	0	0.78	0.55238
+GO:0005839	proteasome core complex	64	0	0.87	0.55627
+GO:0005852	eukaryotic translation initiation factor 3 complex	57	0	0.77	0.55809
+GO:0009579	thylakoid	149	1	2.02	0.56189
+GO:0098791	Golgi apparatus subcompartment	60	0	0.81	0.56268
+GO:0042175	nuclear outer membrane-endoplasmic reticulum membrane network	213	2	2.88	0.56409
+GO:1990351	transporter complex	40	0	0.54	0.56930
+GO:0009505	plant-type cell wall	16	0	0.22	0.57487
+GO:0010287	plastoglobule	18	0	0.24	0.58562
+GO:0000220	vacuolar proton-transporting V-type ATPase, V0 domain	13	2	0.18	0.58632
+GO:0005940	septin ring	9	0	0.12	0.59195
+GO:0005667	transcription factor complex	50	0	0.68	0.59211
+GO:0000315	organellar large ribosomal subunit	13	0	0.18	0.59879
+GO:0005762	mitochondrial large ribosomal subunit	13	0	0.18	0.59879
+GO:0030120	vesicle coat	72	0	0.97	0.59939
+GO:0033588	Elongator holoenzyme complex	8	0	0.11	0.59946
+GO:0005746	mitochondrial respiratory chain	35	0	0.47	0.61096
+GO:0098803	respiratory chain complex	35	0	0.47	0.61096
+GO:0005789	endoplasmic reticulum membrane	211	2	2.86	0.61220
+GO:0031201	SNARE complex	16	0	0.22	0.61245
+GO:0048500	signal recognition particle	12	0	0.16	0.61698
+GO:0000325	plant-type vacuole	8	0	0.11	0.61924
+GO:0045263	proton-transporting ATP synthase complex, coupling factor F(o)	31	1	0.42	0.61999
+GO:0016602	CCAAT-binding factor complex	6	0	0.08	0.62062
+GO:0008287	protein serine/threonine phosphatase complex	33	0	0.45	0.62201
+GO:1903293	phosphatase complex	33	0	0.45	0.62201
+GO:0033179	proton-transporting V-type ATPase, V0 domain	39	2	0.53	0.62930
+GO:0000922	spindle pole	6	0	0.08	0.62993
+GO:0012507	ER to Golgi transport vesicle membrane	19	0	0.26	0.63246
+GO:0009538	photosystem I reaction center	11	0	0.15	0.63471
+GO:0031903	microbody membrane	26	0	0.35	0.63887
+GO:0005778	peroxisomal membrane	26	0	0.35	0.63887
+GO:0030684	preribosome	136	1	1.84	0.63897
+GO:0017119	Golgi transport complex	13	0	0.18	0.64060
+GO:0051285	cell cortex of cell tip	19	0	0.26	0.64574
+GO:1990204	oxidoreductase complex	85	0	1.15	0.64783
+GO:0005773	vacuole	263	4	3.56	0.64870
+GO:0090575	RNA polymerase II transcription factor complex	43	0	0.58	0.65907
+GO:0005770	late endosome	16	0	0.22	0.67410
+GO:0016593	Cdc73/Paf1 complex	11	0	0.15	0.67721
+GO:0009331	glycerol-3-phosphate dehydrogenase complex	12	0	0.16	0.68009
+GO:0030118	clathrin coat	56	0	0.76	0.68970
+GO:0005844	polysome	10	0	0.14	0.69225
+GO:0033176	proton-transporting V-type ATPase complex	70	2	0.95	0.69277
+GO:0098827	endoplasmic reticulum subcompartment	218	2	2.95	0.69342
+GO:1902716	cell cortex of growing cell tip	8	0	0.11	0.69682
+GO:0030137	COPI-coated vesicle	40	0	0.54	0.69783
+GO:0030134	ER to Golgi transport vesicle	25	0	0.34	0.70398
+GO:0016272	prefoldin complex	10	0	0.14	0.70492
+GO:0071011	precatalytic spliceosome	7	0	0.09	0.71170
+GO:1990904	ribonucleoprotein complex	719	7	9.73	0.73429
+GO:0005853	eukaryotic translation elongation factor 1 complex	6	0	0.08	0.74494
+GO:0005960	glycine cleavage complex	7	0	0.09	0.74699
+GO:0000276	mitochondrial proton-transporting ATP synthase complex, coupling factor F(o)	14	0	0.19	0.74914
+GO:1902495	transmembrane transporter complex	33	0	0.45	0.75219
+GO:0008303	caspase complex	9	0	0.12	0.75687
+GO:0042765	GPI-anchor transamidase complex	9	0	0.12	0.75687
+GO:0043228	non-membrane-bounded organelle	1887	14	25.54	0.76010
+GO:0043232	intracellular non-membrane-bounded organelle	1887	14	25.54	0.76010
+GO:0005802	trans-Golgi network	34	0	0.46	0.76174
+GO:0032156	septin cytoskeleton	11	0	0.15	0.76608
+GO:0072588	box H/ACA RNP complex	7	0	0.09	0.76814
+GO:0031429	box H/ACA snoRNP complex	7	0	0.09	0.76814
+GO:0005665	DNA-directed RNA polymerase II, core complex	27	0	0.37	0.76974
+GO:0000152	nuclear ubiquitin ligase complex	19	0	0.26	0.77040
+GO:0005871	kinesin complex	7	0	0.09	0.77393
+GO:0008250	oligosaccharyltransferase complex	12	0	0.16	0.77473
+GO:0016471	vacuolar proton-transporting V-type ATPase complex	24	2	0.32	0.77550
+GO:0005742	mitochondrial outer membrane translocase complex	12	0	0.16	0.78573
+GO:0001400	mating projection base	6	0	0.08	0.78643
+GO:0009523	photosystem II	30	0	0.41	0.79175
+GO:0030176	integral component of endoplasmic reticulum membrane	36	0	0.49	0.79534
+GO:0031227	intrinsic component of endoplasmic reticulum membrane	36	0	0.49	0.79534
+GO:0005736	DNA-directed RNA polymerase I complex	15	0	0.2	0.79556
+GO:0120114	Sm-like protein family complex	63	0	0.85	0.80738
+GO:0030532	small nuclear ribonucleoprotein complex	63	0	0.85	0.80738
+GO:0097525	spliceosomal snRNP complex	61	0	0.83	0.81655
+GO:0005794	Golgi apparatus	374	5	5.06	0.81692
+GO:0031012	extracellular matrix	6	0	0.08	0.82373
+GO:0000145	exocyst	32	0	0.43	0.82956
+GO:0031231	intrinsic component of peroxisomal membrane	13	0	0.18	0.82970
+GO:0005779	integral component of peroxisomal membrane	13	0	0.18	0.82970
+GO:0009521	photosystem	72	0	0.97	0.82980
+GO:0005788	endoplasmic reticulum lumen	13	0	0.18	0.83797
+GO:0031984	organelle subcompartment	358	3	4.85	0.84076
+GO:0005786	signal recognition particle, endoplasmic reticulum targeting	7	0	0.09	0.84564
+GO:0005666	DNA-directed RNA polymerase III complex	18	0	0.24	0.84569
+GO:0005750	mitochondrial respiratory chain complex III	13	0	0.18	0.84638
+GO:0030688	preribosome, small subunit precursor	14	0	0.19	0.84857
+GO:0030312	external encapsulating structure	112	5	1.52	0.85166
+GO:0045275	respiratory chain complex III	18	0	0.24	0.86473
+GO:0030663	COPI-coated vesicle membrane	38	0	0.51	0.86698
+GO:0008290	F-actin capping protein complex	8	0	0.11	0.87169
+GO:0005963	magnesium-dependent protein serine/threonine phosphatase complex	27	0	0.37	0.87326
+GO:0043226	organelle	5860	48	79.31	0.88003
+GO:0000159	protein phosphatase type 2A complex	25	0	0.34	0.88209
+GO:0043229	intracellular organelle	5848	48	79.15	0.88374
+GO:0000139	Golgi membrane	120	1	1.62	0.89641
+GO:0005937	mating projection	54	0	0.73	0.91272
+GO:0000307	cyclin-dependent protein kinase holoenzyme complex	9	0	0.12	0.92576
+GO:0043231	intracellular membrane-bounded organelle	4708	36	63.72	0.92683
+GO:0043227	membrane-bounded organelle	4733	36	64.06	0.92957
+GO:0000439	core TFIIH complex	11	0	0.15	0.93395
+GO:0000346	transcription export complex	6	0	0.08	0.93659
+GO:0016592	mediator complex	27	0	0.37	0.93705
+GO:0030126	COPI vesicle coat	36	0	0.49	0.93877
+GO:0005819	spindle	52	0	0.7	0.94062
+GO:0030119	AP-type membrane coat adaptor complex	46	0	0.62	0.94113
+GO:0005840	ribosome	963	8	13.03	0.94279
+GO:0000015	phosphopyruvate hydratase complex	9	0	0.12	0.94428
+GO:0099023	vesicle tethering complex	61	0	0.83	0.95381
+GO:0070069	cytochrome complex	24	0	0.32	0.95899
+GO:0044423	virion part	44	0	0.6	0.96468
+GO:0031977	thylakoid lumen	6	0	0.08	0.96814
+GO:0000792	heterochromatin	6	0	0.08	0.97266
+GO:0009295	nucleoid	23	0	0.31	0.97897
+GO:0009501	amyloplast	8	0	0.11	0.97978
+GO:0030131	clathrin adaptor complex	40	0	0.54	0.98350
+GO:0019028	viral capsid	40	0	0.54	0.98577
+GO:0009654	photosystem II oxygen evolving complex	14	0	0.19	0.98639
+GO:0071782	endoplasmic reticulum tubular network	8	0	0.11	0.98745
+GO:0032541	cortical endoplasmic reticulum	8	0	0.11	0.98745
+GO:0019013	viral nucleocapsid	39	0	0.53	0.98981
+GO:0005732	small nucleolar ribonucleoprotein complex	34	0	0.46	0.99404
+GO:0005680	anaphase-promoting complex	11	0	0.15	0.99990
+GO:0005575	cellular_component	12709	172	172	1.00000
+GO:0061645	endocytic patch	29	0	0.39	1.00000
+GO:0031974	membrane-enclosed lumen	663	1	8.97	1.00000
+GO:0060187	cell pole	108	0	1.46	1.00000
+GO:0043233	organelle lumen	663	1	8.97	1.00000

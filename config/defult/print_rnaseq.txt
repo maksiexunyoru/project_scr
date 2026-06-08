@@ -1,0 +1,4 @@
+append at 20240111
+
+在fore.txt文件中增加一个datatype,指定你的数据类型(clean or raw)
+Add a datatype to the fore.txt file to specify your data type(clean or raw)

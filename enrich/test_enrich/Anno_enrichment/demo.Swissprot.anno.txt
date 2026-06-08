@@ -1,0 +1,460 @@
+#SwissprotGeneID	Database_ID	E_value	Identity	Score	Annotation
+TRINITY_DN21807_c0_g2	sp|Q9VN93|CPR1_DROME	6.85e-117	179/310(57.74)	377	Putative cysteine proteinase CG12163 OS=Drosophila melanogaster OX=7227 GN=CG12163 PE=2 SV=2
+TRINITY_DN2194_c0_g2	sp|Q84TH6|DIR23_ARATH	2.14e-32	63/143(44.06)	121	Dirigent protein 23 OS=Arabidopsis thaliana OX=3702 GN=DIR23 PE=2 SV=1
+TRINITY_DN2221_c0_g1	sp|Q9ZTX8|ARFF_ARATH	0.0	547/865(63.24)	961	Auxin response factor 6 OS=Arabidopsis thaliana OX=3702 GN=ARF6 PE=1 SV=2
+TRINITY_DN11689_c0_g1	sp|Q9SN11|CCD33_ARATH	1.21e-91	174/366(47.54)	293	Cyclin-D3-3 OS=Arabidopsis thaliana OX=3702 GN=CYCD3-3 PE=2 SV=1
+TRINITY_DN11705_c0_g1	sp|Q6L4D2|PM19L_ORYSJ	6.20e-62	101/156(64.74)	199	Membrane protein PM19L OS=Oryza sativa subsp. japonica OX=39947 GN=PM19L PE=2 SV=1
+TRINITY_DN11731_c0_g1	sp|Q9SHY2|YSL7_ARATH	1.10e-110	176/212(83.02)	334	Probable metal-nicotianamine transporter YSL7 OS=Arabidopsis thaliana OX=3702 GN=YSL7 PE=2 SV=1
+TRINITY_DN117853_c0_g1	sp|P0DO21|GIP2_NICBE	1.21e-80	168/416(40.38)	260	Probable aspartic proteinase GIP2 OS=Nicotiana benthamiana OX=4100 GN=GIP2 PE=1 SV=1
+TRINITY_DN2227_c0_g1	sp|O80452|AMPD_ARATH	1.79e-115	177/205(86.34)	380	AMP deaminase OS=Arabidopsis thaliana OX=3702 GN=AMPD PE=1 SV=2
+TRINITY_DN2233_c0_g2	sp|Q9SDZ9|PPAF2_IPOBA	1.77e-159	222/290(76.55)	469	Purple acid phosphatase 2 OS=Ipomoea batatas OX=4120 GN=PAP2 PE=1 SV=1
+TRINITY_DN2244_c0_g2	sp|Q5XEM9|ALFL5_ARATH	4.63e-135	190/260(73.08)	392	PHD finger protein ALFIN-LIKE 5 OS=Arabidopsis thaliana OX=3702 GN=AL5 PE=2 SV=1
+TRINITY_DN2248_c0_g1	sp|O22265|SR43C_ARATH	8.01e-101	163/292(55.82)	325	Signal recognition particle 43 kDa protein, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=CAO PE=1 SV=2
+TRINITY_DN2281_c0_g1	sp|Q6V4H0|10HGO_CATRO	3.87e-196	294/503(58.45)	556	8-hydroxygeraniol dehydrogenase OS=Catharanthus roseus OX=4058 GN=10HGO PE=1 SV=1
+TRINITY_DN11799_c0_g2	sp|P20374|COX1_APILI	2.37e-203	295/401(73.57)	577	Cytochrome c oxidase subunit 1 OS=Apis mellifera ligustica OX=7469 GN=COI PE=3 SV=1
+TRINITY_DN11841_c0_g2	sp|Q84KJ6|AMT31_ORYSJ	4.74e-179	261/321(81.31)	532	Ammonium transporter 3 member 1 OS=Oryza sativa subsp. japonica OX=39947 GN=AMT3-1 PE=2 SV=1
+TRINITY_DN118598_c1_g2	sp|Q9NG56|TPM_BLAGE	7.83e-10	25/27(92.59)	57	Tropomyosin OS=Blattella germanica OX=6973 PE=2 SV=1
+TRINITY_DN11894_c0_g1	sp|Q5MAU8|PPA27_ARATH	4.34e-273	367/487(75.36)	787	Probable inactive purple acid phosphatase 27 OS=Arabidopsis thaliana OX=3702 GN=PAP27 PE=2 SV=1
+TRINITY_DN11927_c0_g1	sp|Q9SJI7|PLA20_ARATH	6.61e-157	228/405(56.30)	456	Phospholipase A1-IIdelta OS=Arabidopsis thaliana OX=3702 GN=At2g42690 PE=1 SV=1
+TRINITY_DN2299_c0_g1	sp|P22241|DRPD_CRAPL	1.85e-65	102/148(68.92)	217	Desiccation-related protein PCC27-45 OS=Craterostigma plantagineum OX=4153 PE=2 SV=1
+TRINITY_DN23174_c0_g1	sp|P04464|CALM_WHEAT	7.74e-43	73/75(97.33)	141	Calmodulin OS=Triticum aestivum OX=4565 PE=1 SV=3
+TRINITY_DN23438_c0_g3	sp|Q9ZVJ6|ANXD4_ARATH	7.85e-77	127/242(52.48)	246	Annexin D4 OS=Arabidopsis thaliana OX=3702 GN=ANN4 PE=1 SV=1
+TRINITY_DN2352_c0_g1	sp|Q8W4S5|Y5371_ARATH	1.37e-224	412/589(69.95)	654	Probable LRR receptor-like serine/threonine-protein kinase At5g63710 OS=Arabidopsis thaliana OX=3702 GN=At5g63710 PE=1 SV=1
+TRINITY_DN23561_c0_g1	sp|Q9LTA2|AHL17_ARATH	3.32e-50	89/196(45.41)	172	AT-hook motif nuclear-localized protein 17 OS=Arabidopsis thaliana OX=3702 GN=AHL17 PE=2 SV=1
+TRINITY_DN2356_c0_g1	sp|P09189|HSP7C_PETHY	3.86e-306	436/610(71.48)	852	Heat shock cognate 70 kDa protein OS=Petunia hybrida OX=4102 GN=HSP70 PE=2 SV=1
+TRINITY_DN23616_c0_g1	sp|J7HCX7|MLC1_PROCL	1.88e-66	101/147(68.71)	206	Myosin light chain 1 OS=Procambarus clarkii OX=6728 GN=MLC1 PE=1 SV=1
+TRINITY_DN2373_c0_g1	sp|Q0WW55|ZEUS1_ARATH	4.13e-97	156/242(64.46)	313	Thymidylate kinase OS=Arabidopsis thaliana OX=3702 GN=ZEU1 PE=2 SV=1
+TRINITY_DN23839_c0_g1	sp|O80582|FBK46_ARATH	1.59e-40	93/271(34.32)	154	F-box/kelch-repeat protein At2g44130 OS=Arabidopsis thaliana OX=3702 GN=At2g44130 PE=2 SV=2
+TRINITY_DN24031_c0_g1	sp|Q9STW3|DMP3_ARATH	3.55e-75	116/178(65.17)	233	Protein DMP3 OS=Arabidopsis thaliana OX=3702 GN=DMP3 PE=2 SV=1
+TRINITY_DN2403_c0_g1	sp|Q8RXE9|SYWM_ARATH	3.65e-93	146/202(72.28)	306	Tryptophan--tRNA ligase, chloroplastic/mitochondrial OS=Arabidopsis thaliana OX=3702 GN=OVA4 PE=1 SV=1
+TRINITY_DN2411_c0_g1	sp|Q8L7A0|TAUE3_ARATH	9.50e-86	235/648(36.27)	284	Sulfite exporter TauE/SafE family protein 3 OS=Arabidopsis thaliana OX=3702 GN=At2g25737 PE=2 SV=1
+TRINITY_DN24140_c0_g1	sp|P82147|L2EFL_DROME	1.35e-66	107/174(61.49)	209	Protein lethal(2)essential for life OS=Drosophila melanogaster OX=7227 GN=l(2)efl PE=1 SV=1
+TRINITY_DN24159_c0_g1	sp|Q9FIR9|LSU2_ARATH	9.94e-09	33/73(45.21)	55	Protein RESPONSE TO LOW SULFUR 2 OS=Arabidopsis thaliana OX=3702 GN=LSU2 PE=1 SV=1
+TRINITY_DN24327_c0_g1	sp|Q4TTV7|GPL_GLOAU	1.62e-43	94/251(37.45)	154	Lectizyme OS=Glossina austeni OX=7395 GN=Gpl PE=2 SV=1
+TRINITY_DN2435_c0_g1	sp|Q9M331|PTR45_ARATH	1.09e-251	348/580(60.00)	709	Protein NRT1/ PTR FAMILY 5.7 OS=Arabidopsis thaliana OX=3702 GN=NPF5.7 PE=2 SV=2
+TRINITY_DN2435_c1_g1	sp|Q9M331|PTR45_ARATH	2.46e-39	68/104(65.38)	146	Protein NRT1/ PTR FAMILY 5.7 OS=Arabidopsis thaliana OX=3702 GN=NPF5.7 PE=2 SV=2
+TRINITY_DN24576_c0_g1	sp|A2Z3C4|6PGL4_ORYSI	5.78e-103	154/249(61.85)	311	Probable 6-phosphogluconolactonase 4, chloroplastic OS=Oryza sativa subsp. indica OX=39946 GN=OsI_031067 PE=3 SV=2
+TRINITY_DN2457_c0_g1	sp|Q9M3B0|PME34_ARATH	7.32e-261	362/522(69.35)	738	Probable pectinesterase/pectinesterase inhibitor 34 OS=Arabidopsis thaliana OX=3702 GN=PME34 PE=2 SV=1
+TRINITY_DN2459_c0_g2	sp|Q38897|BEL1_ARATH	9.24e-94	175/357(49.02)	298	Homeobox protein BEL1 homolog OS=Arabidopsis thaliana OX=3702 GN=BEL1 PE=1 SV=2
+TRINITY_DN24644_c0_g1	sp|Q9LV60|CRR55_ARATH	9.43e-79	129/250(51.60)	245	Cysteine-rich repeat secretory protein 55 OS=Arabidopsis thaliana OX=3702 GN=CRRSP55 PE=2 SV=1
+TRINITY_DN24704_c0_g1	sp|P36188|TNNI_DROME	1.88e-70	148/171(86.55)	221	Troponin I OS=Drosophila melanogaster OX=7227 GN=wupA PE=2 SV=3
+TRINITY_DN2472_c0_g1	sp|Q9LHF1|LRX4_ARATH	3.90e-74	273/372(73.39)	258	Leucine-rich repeat extensin-like protein 4 OS=Arabidopsis thaliana OX=3702 GN=LRX4 PE=1 SV=1
+TRINITY_DN12022_c0_g1	sp|F4HZQ7|WTR5_ARATH	2.39e-140	204/331(61.63)	410	WAT1-related protein At1g21890 OS=Arabidopsis thaliana OX=3702 GN=At1g21890 PE=2 SV=1
+TRINITY_DN12054_c0_g1	sp|E7CIP7|PME_SITOR	4.03e-176	264/383(68.93)	500	Pectinesterase OS=Sitophilus oryzae OX=7048 GN=CE8-1 PE=1 SV=1
+TRINITY_DN12102_c1_g1	sp|Q964T2|CP9E2_BLAGE	6.39e-126	208/525(39.62)	385	Cytochrome P450 9e2 OS=Blattella germanica OX=6973 GN=CYP9E2 PE=2 SV=1
+TRINITY_DN2479_c0_g1	sp|O24133|CHLD_TOBAC	9.90e-279	493/595(82.86)	810	Magnesium-chelatase subunit ChlD, chloroplastic OS=Nicotiana tabacum OX=4097 GN=CHLD PE=2 SV=1
+TRINITY_DN2521_c0_g1	sp|Q8H0Y1|OP24B_ARATH	9.65e-104	152/212(71.70)	309	Outer envelope pore protein 24B, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=OEP24B PE=2 SV=1
+TRINITY_DN2583_c0_g1	sp|P46604|HAT22_ARATH	5.94e-35	74/103(71.84)	137	Homeobox-leucine zipper protein HAT22 OS=Arabidopsis thaliana OX=3702 GN=HAT22 PE=1 SV=1
+TRINITY_DN26231_c0_g2	sp|Q9C9N6|PMI2_ARATH	2.19e-56	171/459(37.25)	204	Protein PLASTID MOVEMENT IMPAIRED 2 OS=Arabidopsis thaliana OX=3702 GN=PMI2 PE=1 SV=1
+TRINITY_DN26782_c0_g1	sp|P05661|MYSA_DROME	0.0	1635/1964(83.25)	1718	Myosin heavy chain, muscle OS=Drosophila melanogaster OX=7227 GN=Mhc PE=1 SV=4
+TRINITY_DN26849_c0_g1	sp|Q9LVZ8|LOR12_ARATH	2.34e-81	117/195(60.00)	247	Protein LURP-one-related 12 OS=Arabidopsis thaliana OX=3702 GN=At3g15810 PE=2 SV=1
+TRINITY_DN26978_c0_g1	sp|Q8L9S3|GRXC6_ARATH	2.46e-42	84/135(62.22)	145	Glutaredoxin-C6 OS=Arabidopsis thaliana OX=3702 GN=GRXC6 PE=2 SV=2
+TRINITY_DN2724_c0_g1	sp|Q6NQB7|B3GT7_ARATH	2.72e-162	231/320(72.19)	476	Beta-1,3-galactosyltransferase 7 OS=Arabidopsis thaliana OX=3702 GN=B3GALT7 PE=2 SV=1
+TRINITY_DN27396_c0_g1	sp|Q682S0|RPT2_ARATH	2.78e-107	167/269(62.08)	328	Root phototropism protein 2 OS=Arabidopsis thaliana OX=3702 GN=RPT2 PE=1 SV=2
+TRINITY_DN27396_c0_g2	sp|Q682S0|RPT2_ARATH	1.14e-130	220/392(56.12)	394	Root phototropism protein 2 OS=Arabidopsis thaliana OX=3702 GN=RPT2 PE=1 SV=2
+TRINITY_DN2746_c0_g1	sp|F4JCY2|CSCL8_ARATH	5.10e-131	228/402(56.72)	413	CSC1-like protein At3g54510 OS=Arabidopsis thaliana OX=3702 GN=At3g54510 PE=3 SV=1
+TRINITY_DN27707_c0_g1	sp|Q58FS3|RAD_ANTMA	1.05e-39	63/90(70.00)	134	Transcription factor RADIALIS OS=Antirrhinum majus OX=4151 GN=RAD PE=1 SV=1
+TRINITY_DN27719_c0_g2	sp|A0A0A6ZFY4|UGT29_PANGI	6.56e-131	214/445(48.09)	392	UDP-glucosyltransferase 29 OS=Panax ginseng OX=4054 GN=UGT29 PE=1 SV=1
+TRINITY_DN2774_c0_g1	sp|Q9SUW2|APT3_ARATH	2.79e-85	127/159(79.87)	261	Adenine phosphoribosyltransferase 3 OS=Arabidopsis thaliana OX=3702 GN=APT3 PE=1 SV=1
+TRINITY_DN2775_c1_g1	sp|Q9SCV9|BGAL3_ARATH	0.0	471/896(52.57)	932	Beta-galactosidase 3 OS=Arabidopsis thaliana OX=3702 GN=BGAL3 PE=2 SV=1
+TRINITY_DN2788_c0_g1	sp|O65388|PLY2_ARATH	3.28e-43	102/253(40.32)	160	Putative pectate lyase 2 OS=Arabidopsis thaliana OX=3702 GN=At1g11920 PE=3 SV=2
+TRINITY_DN27904_c0_g1	sp|Q42485|ZFP1_ARATH	2.89e-29	90/218(41.28)	119	Zinc finger protein 1 OS=Arabidopsis thaliana OX=3702 GN=ZFP1 PE=2 SV=1
+TRINITY_DN279_c1_g1	sp|Q658G7|SIK1_ORYSJ	1.21e-205	317/443(71.56)	627	LRR receptor-like serine/threonine-protein kinase SIK1 OS=Oryza sativa subsp. japonica OX=39947 GN=SIK1 PE=1 SV=1
+TRINITY_DN2804_c0_g1	sp|Q9SDT1|POR_DAUCA	9.27e-222	322/400(80.50)	627	Protochlorophyllide reductase, chloroplastic OS=Daucus carota OX=4039 GN=POR1 PE=2 SV=1
+TRINITY_DN2806_c0_g1	sp|Q96262|PCAP1_ARATH	1.23e-44	83/133(62.41)	154	Plasma membrane-associated cation-binding protein 1 OS=Arabidopsis thaliana OX=3702 GN=PCAP1 PE=1 SV=1
+TRINITY_DN28070_c0_g1	sp|P15479|ACEA_RICCO	0.0	453/535(84.67)	951	Isocitrate lyase OS=Ricinus communis OX=3988 PE=2 SV=1
+TRINITY_DN2843_c0_g1	sp|Q8LPR5|TCP4_ARATH	1.12e-64	158/355(44.51)	221	Transcription factor TCP4 OS=Arabidopsis thaliana OX=3702 GN=TCP4 PE=1 SV=1
+TRINITY_DN2860_c0_g1	sp|Q6L4S3|HIRL1_ORYSJ	2.60e-180	259/280(92.50)	506	Hypersensitive-induced response protein-like protein 1 OS=Oryza sativa subsp. japonica OX=39947 GN=HIRL1 PE=2 SV=1
+TRINITY_DN28900_c0_g1	sp|Q9FID8|Y5900_ARATH	6.62e-139	291/748(38.90)	456	Putative receptor-like protein kinase At5g39000 OS=Arabidopsis thaliana OX=3702 GN=At5g39000 PE=3 SV=1
+TRINITY_DN2922_c0_g1	sp|Q9C5D3|HIP7_ARATH	8.06e-59	148/295(50.17)	200	Heavy metal-associated isoprenylated plant protein 7 OS=Arabidopsis thaliana OX=3702 GN=HIPP07 PE=1 SV=1
+TRINITY_DN29509_c0_g1	sp|Q7X9B9|NLP2_ARATH	1.44e-84	184/419(43.91)	281	Protein NLP2 OS=Arabidopsis thaliana OX=3702 GN=NLP2 PE=2 SV=3
+TRINITY_DN29554_c0_g1	sp|Q1HPS0|MLR_BOMMO	2.03e-77	123/165(74.55)	236	Myosin regulatory light chain 2 OS=Bombyx mori OX=7091 PE=1 SV=1
+TRINITY_DN29626_c0_g1	sp|O48716|JGB_ARATH	6.68e-41	122/340(35.88)	155	Protein JINGUBANG OS=Arabidopsis thaliana OX=3702 GN=JGB PE=1 SV=1
+TRINITY_DN2966_c0_g1	sp|Q9FE06|EXOL2_ARATH	4.97e-135	190/280(67.86)	392	Protein EXORDIUM-like 2 OS=Arabidopsis thaliana OX=3702 GN=EXL2 PE=2 SV=1
+TRINITY_DN29713_c0_g1	sp|P35415|MYSP1_DROME	1.86e-248	607/874(69.45)	726	Paramyosin, long form OS=Drosophila melanogaster OX=7227 GN=Prm PE=1 SV=1
+TRINITY_DN29727_c0_g1	sp|Q7XPY2|PMA1_ORYSJ	8.99e-173	247/278(88.85)	504	Plasma membrane ATPase OS=Oryza sativa subsp. japonica OX=39947 GN=Os04g0656100 PE=2 SV=1
+TRINITY_DN29734_c0_g1	sp|P27061|PPA1_SOLLC	6.06e-121	168/262(64.12)	356	Acid phosphatase 1 OS=Solanum lycopersicum OX=4081 GN=APS1 PE=2 SV=1
+TRINITY_DN29877_c0_g1	sp|P29520|EF1A_BOMMO	0.0	429/463(92.66)	879	Elongation factor 1-alpha OS=Bombyx mori OX=7091 PE=2 SV=1
+TRINITY_DN29877_c0_g2	sp|P19039|EF1A_APIME	1.20e-314	428/461(92.84)	869	Elongation factor 1-alpha OS=Apis mellifera OX=7460 PE=3 SV=1
+TRINITY_DN29877_c0_g3	sp|P08736|EF1A1_DROME	9.19e-298	402/462(87.01)	817	Elongation factor 1-alpha 1 OS=Drosophila melanogaster OX=7227 GN=eEF1alpha1 PE=1 SV=2
+TRINITY_DN3017_c0_g2	sp|Q9TIR9|MATK_KIGAF	6.82e-282	426/508(83.86)	830	Maturase K OS=Kigelia africana OX=70070 GN=matK PE=3 SV=1
+TRINITY_DN30338_c0_g1	sp|F4IC29|HIP28_ARATH	4.54e-37	68/161(42.24)	129	Heavy metal-associated isoprenylated plant protein 28 OS=Arabidopsis thaliana OX=3702 GN=HIPP28 PE=3 SV=1
+TRINITY_DN30469_c0_g1	sp|Q6R3K4|YSL8_ARATH	8.40e-55	84/115(73.04)	187	Probable metal-nicotianamine transporter YSL8 OS=Arabidopsis thaliana OX=3702 GN=YSL8 PE=1 SV=2
+TRINITY_DN30553_c0_g1	sp|Q9XGI7|NAS_SOLLC	2.30e-131	195/321(60.75)	381	Nicotianamine synthase OS=Solanum lycopersicum OX=4081 GN=CHLN PE=2 SV=1
+TRINITY_DN30584_c0_g1	sp|D2WKD9|SDR1_AEDAE	2.30e-56	110/252(43.65)	185	Farnesol dehydrogenase OS=Aedes aegypti OX=7159 GN=SDR-1 PE=1 SV=2
+TRINITY_DN30746_c0_g1	sp|Q9LU68|CIA2_ARATH	1.64e-50	172/438(39.27)	186	Protein CHLOROPLAST IMPORT APPARATUS 2 OS=Arabidopsis thaliana OX=3702 GN=CIA2 PE=1 SV=1
+TRINITY_DN30808_c0_g1	sp|P0CI03|PTR28_ARATH	6.70e-104	144/206(69.90)	317	Protein NRT1/ PTR FAMILY 5.6 OS=Arabidopsis thaliana OX=3702 GN=NPF5.6 PE=2 SV=1
+TRINITY_DN308_c0_g1	sp|Q0WMZ5|OP162_ARATH	2.70e-23	55/94(58.51)	98	Outer envelope pore protein 16-2, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=OEP162 PE=2 SV=1
+TRINITY_DN31629_c0_g2	sp|P06603|TBA1_DROME	0.0	442/446(99.10)	905	Tubulin alpha-1 chain OS=Drosophila melanogaster OX=7227 GN=alphaTub84B PE=1 SV=1
+TRINITY_DN31629_c1_g1	sp|P06603|TBA1_DROME	0.0	448/450(99.56)	915	Tubulin alpha-1 chain OS=Drosophila melanogaster OX=7227 GN=alphaTub84B PE=1 SV=1
+TRINITY_DN31674_c0_g1	sp|Q13231|CHIT1_HUMAN	1.86e-100	146/369(39.57)	310	Chitotriosidase-1 OS=Homo sapiens OX=9606 GN=CHIT1 PE=1 SV=1
+TRINITY_DN32247_c0_g1	sp|T1RRJ6|GEAS_LAVVI	1.28e-185	259/426(60.80)	539	Germacrene A synthase OS=Lavandula viridis OX=1343918 GN=GEAS PE=1 SV=1
+TRINITY_DN3230_c0_g1	sp|Q9SH30|HMA5_ARATH	0.0	657/938(70.04)	1285	Probable copper-transporting ATPase HMA5 OS=Arabidopsis thaliana OX=3702 GN=HMA5 PE=1 SV=2
+TRINITY_DN3230_c0_g2	sp|Q9SH30|HMA5_ARATH	0.0	733/993(73.82)	1406	Probable copper-transporting ATPase HMA5 OS=Arabidopsis thaliana OX=3702 GN=HMA5 PE=1 SV=2
+TRINITY_DN3256_c0_g1	sp|A2ZVI7|CDPK1_ORYSJ	4.02e-178	249/311(80.06)	522	Calcium-dependent protein kinase 1 OS=Oryza sativa subsp. japonica OX=39947 GN=CPK1 PE=2 SV=1
+TRINITY_DN32714_c0_g1	sp|P08509|NIA2_TOBAC	0.0	721/916(78.71)	1502	Nitrate reductase [NADH] 2 OS=Nicotiana tabacum OX=4097 GN=NIA2 PE=2 SV=2
+TRINITY_DN3272_c0_g1	sp|Q9SEE4|PIRL_SOLLC	1.37e-65	102/159(64.15)	226	Pirin-like protein OS=Solanum lycopersicum OX=4081 PE=2 SV=1
+TRINITY_DN32761_c0_g1	sp|Q8R0W5|EST4A_MOUSE	2.02e-55	178/578(30.80)	201	Carboxylesterase 4A OS=Mus musculus OX=10090 GN=Ces4a PE=2 SV=2
+TRINITY_DN3282_c0_g1	sp|Q9C6L8|ALMT4_ARATH	1.88e-190	323/555(58.20)	585	Aluminum-activated malate transporter 4 OS=Arabidopsis thaliana OX=3702 GN=ALMT4 PE=3 SV=1
+TRINITY_DN12144_c0_g1	sp|Q9C9T2|SARD1_ARATH	8.50e-109	194/402(48.26)	335	Protein SAR DEFICIENT 1 OS=Arabidopsis thaliana OX=3702 GN=SARD1 PE=1 SV=1
+TRINITY_DN12212_c0_g1	sp|Q8S9J6|ASPA_ARATH	3.17e-157	238/450(52.89)	461	Aspartyl protease family protein At5g10770 OS=Arabidopsis thaliana OX=3702 GN=At5g10770 PE=2 SV=1
+TRINITY_DN12216_c0_g1	sp|Q40784|AAPC_CENCI	1.78e-141	198/300(66.00)	422	Putative glucose-6-phosphate 1-epimerase OS=Cenchrus ciliaris OX=35872 PE=2 SV=1
+TRINITY_DN12335_c0_g1	sp|Q3BAI2|YCX91_PHAAO	6.18e-18	40/67(59.70)	78	Uncharacterized protein ORF91 OS=Phalaenopsis aphrodite subsp. formosana OX=308872 PE=4 SV=1
+TRINITY_DN33542_c0_g2	sp|Q9Y226|S22AD_HUMAN	4.42e-24	115/466(24.68)	110	Solute carrier family 22 member 13 OS=Homo sapiens OX=9606 GN=SLC22A13 PE=2 SV=2
+TRINITY_DN3358_c0_g1	sp|Q9FNI1|GIR1_ARATH	2.91e-37	71/105(67.62)	131	Protein GL2-INTERACTING REPRESSOR 1 OS=Arabidopsis thaliana OX=3702 GN=GIR1 PE=1 SV=1
+TRINITY_DN34207_c0_g2	sp|P15357|RS27A_DROME	2.59e-101	146/156(93.59)	292	Ubiquitin-40S ribosomal protein S27a OS=Drosophila melanogaster OX=7227 GN=RpS27A PE=1 SV=2
+TRINITY_DN3436_c0_g1	sp|Q6K3R5|NCL2_ORYSJ	5.48e-22	62/160(38.75)	105	Sodium/calcium exchanger NCL2 OS=Oryza sativa subsp. japonica OX=39947 GN=NCL2 PE=2 SV=2
+TRINITY_DN34484_c0_g1	sp|Q9FLV0|DMR6_ARATH	2.01e-164	220/338(65.09)	469	Protein DOWNY MILDEW RESISTANCE 6 OS=Arabidopsis thaliana OX=3702 GN=DMR6 PE=1 SV=1
+TRINITY_DN3464_c0_g2	sp|Q84WB7|GINT1_ARATH	0.0	453/692(65.46)	945	Glucosamine inositolphosphorylceramide transferase 1 OS=Arabidopsis thaliana OX=3702 GN=GINT1 PE=1 SV=1
+TRINITY_DN35107_c0_g1	sp|O16098|MAL1_DROVI	1.75e-148	239/557(42.91)	447	Maltase 1 OS=Drosophila virilis OX=7244 GN=Mal-B1 PE=3 SV=2
+TRINITY_DN35157_c0_g1	sp|Q06GJ0|HEXC_OSTFU	6.39e-187	265/590(44.92)	544	Chitooligosaccharidolytic beta-N-acetylglucosaminidase OS=Ostrinia furnacalis OX=93504 PE=1 SV=1
+TRINITY_DN35195_c0_g1	sp|P12261|EF1G_ARTSA	7.77e-203	280/433(64.67)	570	Elongation factor 1-gamma OS=Artemia salina OX=85549 PE=1 SV=3
+TRINITY_DN3542_c0_g1	sp|Q9FKS8|LHT1_ARATH	6.17e-221	312/373(83.65)	627	Lysine histidine transporter 1 OS=Arabidopsis thaliana OX=3702 GN=LHT1 PE=1 SV=1
+TRINITY_DN35519_c0_g2	sp|M1BJF6|JOKA2_SOLTU	3.04e-09	30/46(65.22)	62	Protein JOKA2 OS=Solanum tuberosum OX=4113 GN=JOKA2 PE=1 SV=1
+TRINITY_DN3566_c0_g2	sp|Q8VYV9|APF1_ARATH	1.86e-175	259/457(56.67)	511	Aspartyl protease family protein 1 OS=Arabidopsis thaliana OX=3702 GN=APF1 PE=2 SV=1
+TRINITY_DN35766_c0_g2	sp|P31237|ACCO_ACTDE	3.45e-25	47/55(85.45)	99	1-aminocyclopropane-1-carboxylate oxidase OS=Actinidia deliciosa OX=3627 GN=ACO PE=2 SV=1
+TRINITY_DN359_c0_g2	sp|Q9CAB7|PXG4_ARATH	1.29e-88	118/172(68.60)	263	Probable peroxygenase 4 OS=Arabidopsis thaliana OX=3702 GN=PXG4 PE=1 SV=1
+TRINITY_DN3603_c0_g1	sp|Q9C5L3|GLPT1_ARATH	1.50e-244	370/525(70.48)	689	Putative glycerol-3-phosphate transporter 1 OS=Arabidopsis thaliana OX=3702 GN=At3g47420 PE=2 SV=1
+TRINITY_DN3605_c0_g2	sp|Q49KT9|YCF68_EUCGG	2.46e-32	64/70(91.43)	125	Uncharacterized protein ycf68 OS=Eucalyptus globulus subsp. globulus OX=71271 GN=ycf68-1 PE=3 SV=1
+TRINITY_DN36352_c0_g1	sp|Q9LQL2|PTR14_ARATH	0.0	438/600(73.00)	888	Protein NRT1/ PTR FAMILY 7.3 OS=Arabidopsis thaliana OX=3702 GN=NPF7.3 PE=1 SV=2
+TRINITY_DN3669_c0_g1	sp|P49039|SUS2_SOLTU	0.0	724/799(90.61)	1457	Sucrose synthase OS=Solanum tuberosum OX=4113 PE=3 SV=1
+TRINITY_DN366_c1_g1	sp|Q9SWS1|ACFR2_ARATH	5.96e-54	91/132(68.94)	185	Transmembrane ascorbate ferrireductase 2 OS=Arabidopsis thaliana OX=3702 GN=CYB561B PE=1 SV=1
+TRINITY_DN3725_c0_g2	sp|Q8GXF0|RA51C_ARATH	1.45e-143	222/312(71.15)	432	DNA repair protein RAD51 homolog 3 OS=Arabidopsis thaliana OX=3702 GN=RAD51C PE=1 SV=2
+TRINITY_DN37323_c0_g1	sp|A0A061DM17|MTR3_THECC	8.13e-146	215/348(61.78)	426	Probable methyltransferase TCM_000336 OS=Theobroma cacao OX=3641 GN=TCM_000336 PE=3 SV=1
+TRINITY_DN37795_c0_g1	sp|Q9I7U4|TITIN_DROME	0.0	735/1925(38.18)	1163	Titin OS=Drosophila melanogaster OX=7227 GN=sls PE=1 SV=3
+TRINITY_DN38002_c0_g2	sp|P19109|DDX17_DROME	2.85e-217	309/446(69.28)	627	ATP-dependent RNA helicase p62 OS=Drosophila melanogaster OX=7227 GN=Rm62 PE=1 SV=3
+TRINITY_DN3820_c0_g1	sp|Q9LU68|CIA2_ARATH	2.09e-49	166/445(37.30)	185	Protein CHLOROPLAST IMPORT APPARATUS 2 OS=Arabidopsis thaliana OX=3702 GN=CIA2 PE=1 SV=1
+TRINITY_DN3840_c0_g1	sp|P49046|LEGU_CANEN	2.59e-119	250/723(34.58)	374	Legumain OS=Canavalia ensiformis OX=3823 PE=1 SV=1
+TRINITY_DN3917_c1_g1	sp|Q8GY54|GCT21_ARATH	4.15e-109	149/213(69.95)	322	Gamma-glutamylcyclotransferase 2-1 OS=Arabidopsis thaliana OX=3702 GN=GGCT2;1 PE=1 SV=1
+TRINITY_DN3949_c0_g1	sp|Q8VZ80|PLT5_ARATH	2.95e-223	319/491(64.97)	634	Polyol transporter 5 OS=Arabidopsis thaliana OX=3702 GN=PLT5 PE=1 SV=2
+TRINITY_DN3966_c0_g1	sp|F4JMV6|IQD25_ARATH	8.75e-36	187/501(37.33)	142	Protein IQ-DOMAIN 25 OS=Arabidopsis thaliana OX=3702 GN=IQD25 PE=1 SV=1
+TRINITY_DN39920_c0_g1	sp|Q54K00|AATR2_DICDI	1.37e-114	181/436(41.51)	350	Aromatic amino acid aminotransferase DDB_G0287711 OS=Dictyostelium discoideum OX=44689 GN=DDB_G0287711 PE=3 SV=1
+TRINITY_DN4031_c0_g1	sp|Q8GVE8|CAPP4_ARATH	0.0	529/943(56.10)	968	Phosphoenolpyruvate carboxylase 4 OS=Arabidopsis thaliana OX=3702 GN=PPC4 PE=2 SV=1
+TRINITY_DN40464_c0_g1	sp|Q9FG13|CXE15_ARATH	2.12e-119	184/335(54.93)	353	Probable carboxylesterase 15 OS=Arabidopsis thaliana OX=3702 GN=CXE15 PE=2 SV=1
+TRINITY_DN4047_c0_g1	sp|Q42538|SAT5_ARATH	1.56e-149	243/310(78.39)	429	Serine acetyltransferase 5 OS=Arabidopsis thaliana OX=3702 GN=SAT5 PE=1 SV=1
+TRINITY_DN4122_c0_g1	sp|Q6Z2T3|NIP21_ORYSJ	8.80e-106	157/248(63.31)	319	Aquaporin NIP2-1 OS=Oryza sativa subsp. japonica OX=39947 GN=NIP2-1 PE=1 SV=1
+TRINITY_DN4177_c0_g1	sp|Q9FIA1|GDL87_ARATH	3.97e-75	129/272(47.43)	239	GDSL esterase/lipase At5g55050 OS=Arabidopsis thaliana OX=3702 GN=At5g55050 PE=2 SV=1
+TRINITY_DN42018_c0_g1	sp|Q9FS10|PSK_ASPOF	3.97e-09	31/75(41.33)	56	Phytosulfokines OS=Asparagus officinalis OX=4686 GN=PSK PE=1 SV=1
+TRINITY_DN12371_c0_g1	sp|P19351|TNNT_DROME	6.47e-96	234/305(76.72)	300	Troponin T, skeletal muscle OS=Drosophila melanogaster OX=7227 GN=up PE=1 SV=3
+TRINITY_DN12388_c0_g1	sp|A0MFS9|CACLC_ARATH	5.81e-279	400/663(60.33)	788	Anoctamin-like protein At1g73020 OS=Arabidopsis thaliana OX=3702 GN=At1g73020 PE=1 SV=1
+TRINITY_DN12389_c0_g1	sp|P07146|TRY2_MOUSE	1.31e-44	93/230(40.43)	158	Anionic trypsin-2 OS=Mus musculus OX=10090 GN=Prss2 PE=1 SV=1
+TRINITY_DN12496_c0_g2	sp|Q9FNL7|PTR3_ARATH	1.79e-279	405/581(69.71)	791	Protein NRT1/ PTR FAMILY 5.2 OS=Arabidopsis thaliana OX=3702 GN=NPF5.2 PE=2 SV=1
+TRINITY_DN12496_c1_g1	sp|P23380|VATL_DROME	5.04e-71	140/152(92.11)	237	V-type proton ATPase 16 kDa proteolipid subunit c OS=Drosophila melanogaster OX=7227 GN=Vha16-1 PE=2 SV=1
+TRINITY_DN42081_c1_g1	sp|Q9U505|AT5G_MANSE	1.35e-51	103/140(73.57)	169	ATP synthase lipid-binding protein, mitochondrial OS=Manduca sexta OX=7130 PE=2 SV=1
+TRINITY_DN4256_c0_g2	sp|O03982|HIP39_ARATH	3.45e-28	53/79(67.09)	107	Heavy metal-associated isoprenylated plant protein 39 OS=Arabidopsis thaliana OX=3702 GN=HIPP39 PE=2 SV=1
+TRINITY_DN4258_c0_g1	sp|Q43316|HEM3_ARATH	3.02e-193	289/382(75.65)	546	Porphobilinogen deaminase, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=HEMC PE=1 SV=1
+TRINITY_DN4327_c0_g1	sp|Q9C6X2|SCAM4_ARATH	1.59e-107	163/223(73.09)	333	Secretory carrier-associated membrane protein 4 OS=Arabidopsis thaliana OX=3702 GN=SCAMP4 PE=1 SV=1
+TRINITY_DN432_c0_g2	sp|P31816|TPM_LOCMI	2.67e-52	260/283(91.87)	179	Tropomyosin OS=Locusta migratoria OX=7004 PE=3 SV=1
+TRINITY_DN432_c0_g3	sp|Q1HPU0|TPM1_BOMMO	1.66e-08	28/28(100.00)	58	Tropomyosin-1 OS=Bombyx mori OX=7091 PE=1 SV=1
+TRINITY_DN43384_c0_g1	sp|O46040|MSTAA_DROME	1.70e-33	103/328(31.40)	136	SET domain-containing protein SmydA-8, isoform A OS=Drosophila melanogaster OX=7227 GN=SmydA-8 PE=2 SV=3
+TRINITY_DN4413_c1_g1	sp|Q9SLN8|DBR_TOBAC	2.47e-61	99/126(78.57)	214	2-alkenal reductase (NADP(+)-dependent) OS=Nicotiana tabacum OX=4097 GN=DBR PE=1 SV=1
+TRINITY_DN44144_c0_g1	sp|F4K956|A70_ARATH	5.43e-14	69/175(39.43)	75	Pathogen-associated molecular patterns-induced protein A70 OS=Arabidopsis thaliana OX=3702 GN=A70 PE=1 SV=1
+TRINITY_DN4447_c0_g1	sp|Q940U6|FLU_ARATH	7.92e-101	165/226(73.01)	308	Protein FLUORESCENT IN BLUE LIGHT, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=FLU PE=1 SV=1
+TRINITY_DN4460_c0_g1	sp|A0A067XRK9|XTH6_DIOKA	4.20e-179	227/291(78.01)	507	Xyloglucan endotransglucosylase protein 6 OS=Diospyros kaki OX=35925 GN=XTH6 PE=1 SV=1
+TRINITY_DN4471_c0_g2	sp|P27495|CB24_TOBAC	8.51e-45	78/92(84.78)	148	Chlorophyll a-b binding protein 40, chloroplastic OS=Nicotiana tabacum OX=4097 GN=CAB40 PE=2 SV=1
+TRINITY_DN45009_c0_g1	sp|O18598|GST1_BLAGE	1.82e-79	119/200(59.50)	242	Glutathione S-transferase OS=Blattella germanica OX=6973 PE=1 SV=3
+TRINITY_DN45234_c0_g3	sp|Q6RYS3|RL8_MAMBR	1.30e-175	234/256(91.41)	487	60S ribosomal protein L8 OS=Mamestra brassicae OX=55057 GN=RpL8 PE=2 SV=1
+TRINITY_DN4531_c0_g1	sp|P29449|TRXH1_TOBAC	2.31e-16	36/43(83.72)	79	Thioredoxin H-type 1 OS=Nicotiana tabacum OX=4097 PE=2 SV=1
+TRINITY_DN45340_c0_g1	sp|Q9LVK2|BIG1A_ARATH	2.93e-27	135/351(38.46)	115	Protein BIG GRAIN 1-like A OS=Arabidopsis thaliana OX=3702 GN=At3g13980 PE=3 SV=1
+TRINITY_DN4535_c0_g1	sp|Q03194|PMA4_NICPL	0.0	836/945(88.47)	1672	Plasma membrane ATPase 4 OS=Nicotiana plumbaginifolia OX=4092 GN=PMA4 PE=2 SV=1
+TRINITY_DN4548_c0_g2	sp|Q9SEU6|TRXM4_ARATH	2.55e-55	101/187(54.01)	180	Thioredoxin M4, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=At3g15360 PE=2 SV=2
+TRINITY_DN4556_c0_g1	sp|Q94BN0|BT2_ARATH	1.80e-135	200/326(61.35)	399	BTB/POZ and TAZ domain-containing protein 2 OS=Arabidopsis thaliana OX=3702 GN=BT2 PE=1 SV=1
+TRINITY_DN45578_c0_g1	sp|O22149|PME17_ARATH	6.34e-106	229/602(38.04)	337	Probable pectinesterase/pectinesterase inhibitor 17 OS=Arabidopsis thaliana OX=3702 GN=PME17 PE=2 SV=2
+TRINITY_DN4564_c1_g1	sp|P33629|TBA_PRUDU	1.58e-269	367/383(95.82)	739	Tubulin alpha chain OS=Prunus dulcis OX=3755 GN=TUBA PE=2 SV=1
+TRINITY_DN4570_c0_g1	sp|Q9LJX1|PRE5_ARATH	2.05e-18	45/88(51.14)	79	Transcription factor PRE5 OS=Arabidopsis thaliana OX=3702 GN=PRE5 PE=1 SV=1
+TRINITY_DN4590_c0_g1	sp|Q84TE6|NAC22_ARATH	4.85e-82	158/336(47.02)	258	NAC domain-containing protein 21/22 OS=Arabidopsis thaliana OX=3702 GN=NAC021 PE=1 SV=2
+TRINITY_DN4600_c0_g1	sp|Q86A24|EFM5_DICDI	1.27e-32	82/208(39.42)	124	Protein-lysine N-methyltransferase DDB_G0272708 OS=Dictyostelium discoideum OX=44689 GN=DDB_G0272708 PE=3 SV=1
+TRINITY_DN461_c0_g1	sp|Q5QNI2|NCL1_ORYSJ	4.38e-40	105/327(32.11)	160	Sodium/calcium exchanger NCL1 OS=Oryza sativa subsp. japonica OX=39947 GN=NCL1 PE=2 SV=1
+TRINITY_DN4643_c1_g1	sp|Q4G2J6|DER11_MAIZE	9.02e-89	128/242(52.89)	270	Derlin-1.1 OS=Zea mays OX=4577 GN=DER1.1 PE=2 SV=2
+TRINITY_DN47188_c0_g1	sp|C0LGJ1|Y1743_ARATH	4.46e-282	676/1095(61.74)	830	Probable LRR receptor-like serine/threonine-protein kinase At1g74360 OS=Arabidopsis thaliana OX=3702 GN=At1g74360 PE=1 SV=1
+TRINITY_DN4753_c0_g1	sp|P43390|MT2_ACTDE	1.77e-30	66/80(82.50)	115	Metallothionein-like protein type 2 OS=Actinidia deliciosa OX=3627 GN=pKIWI504 PE=2 SV=1
+TRINITY_DN4784_c0_g2	sp|Q03194|PMA4_NICPL	2.22e-159	229/267(85.77)	474	Plasma membrane ATPase 4 OS=Nicotiana plumbaginifolia OX=4092 GN=PMA4 PE=2 SV=1
+TRINITY_DN4852_c0_g1	sp|Q2EF88|YSL3_ARATH	0.0	485/669(72.50)	981	Metal-nicotianamine transporter YSL3 OS=Arabidopsis thaliana OX=3702 GN=YSL3 PE=2 SV=1
+TRINITY_DN5036_c0_g2	sp|P12354|PSAE_SPIOL	8.46e-07	25/31(80.65)	51	Photosystem I reaction center subunit IV, chloroplastic OS=Spinacia oleracea OX=3562 GN=PSAE-1 PE=1 SV=1
+TRINITY_DN5057_c1_g1	sp|Q8H129|PPA3_ARATH	2.67e-145	208/342(60.82)	438	Purple acid phosphatase 3 OS=Arabidopsis thaliana OX=3702 GN=PAP3 PE=2 SV=1
+TRINITY_DN5098_c0_g1	sp|Q24400|MLP2_DROME	1.07e-285	362/492(73.58)	795	Muscle LIM protein Mlp84B OS=Drosophila melanogaster OX=7227 GN=Mlp84B PE=1 SV=1
+TRINITY_DN5138_c0_g1	sp|O22174|ERF08_ARATH	7.97e-44	87/141(61.70)	149	Ethylene-responsive transcription factor ERF008 OS=Arabidopsis thaliana OX=3702 GN=ERF008 PE=2 SV=1
+TRINITY_DN516_c0_g1	sp|Q9FYH7|VSR6_ARATH	0.0	431/613(70.31)	930	Vacuolar-sorting receptor 6 OS=Arabidopsis thaliana OX=3702 GN=VSR6 PE=2 SV=3
+TRINITY_DN5171_c0_g1	sp|A4ZDG8|BSMT3_PETHY	9.90e-118	189/343(55.10)	356	S-adenosyl-L-methionine:benzoic acid/salicylic acid carboxyl methyltransferase 3 OS=Petunia hybrida OX=4102 GN=BSMT3 PE=2 SV=1
+TRINITY_DN12693_c0_g1	sp|P10987|ACT1_DROME	5.51e-270	375/376(99.73)	758	Actin-5C OS=Drosophila melanogaster OX=7227 GN=Act5C PE=1 SV=4
+TRINITY_DN12693_c2_g2	sp|P49871|ACT_MANSE	2.83e-263	354/357(99.16)	718	Actin, muscle OS=Manduca sexta OX=7130 PE=2 SV=1
+TRINITY_DN5286_c0_g1	sp|P27489|CB23_SOLLC	1.13e-46	105/247(42.51)	168	Chlorophyll a-b binding protein 13, chloroplastic OS=Solanum lycopersicum OX=4081 GN=CAB13 PE=1 SV=1
+TRINITY_DN5295_c0_g1	sp|Q9SE45|ANXD3_ARATH	1.03e-68	172/556(30.94)	231	Annexin D3 OS=Arabidopsis thaliana OX=3702 GN=ANN3 PE=2 SV=2
+TRINITY_DN53273_c0_g2	sp|Q39224|SRG1_ARATH	2.33e-97	145/350(41.43)	300	Protein SRG1 OS=Arabidopsis thaliana OX=3702 GN=SRG1 PE=2 SV=1
+TRINITY_DN53464_c0_g1	sp|Q95PM9|KARG_PLOIN	1.04e-227	302/355(85.07)	631	Arginine kinase OS=Plodia interpunctella OX=58824 GN=ARGK PE=1 SV=1
+TRINITY_DN5354_c0_g1	sp|Q0WUA3|MENA_ARATH	4.97e-102	157/307(51.14)	314	2-carboxy-1,4-naphthoquinone phytyltransferase, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=ABC4 PE=1 SV=2
+TRINITY_DN5367_c0_g1	sp|Q76CU2|PDR1_TOBAC	0.0	1058/1450(72.97)	2121	Pleiotropic drug resistance protein 1 OS=Nicotiana tabacum OX=4097 GN=PDR1 PE=2 SV=1
+TRINITY_DN536_c1_g1	sp|C0LGP4|Y3475_ARATH	6.20e-62	142/324(43.83)	234	Probable LRR receptor-like serine/threonine-protein kinase At3g47570 OS=Arabidopsis thaliana OX=3702 GN=At3g47570 PE=2 SV=1
+TRINITY_DN5387_c0_g2	sp|Q8VWN6|RFS_PEA	0.0	529/830(63.73)	1108	Galactinol--sucrose galactosyltransferase OS=Pisum sativum OX=3888 GN=RFS PE=1 SV=1
+TRINITY_DN5403_c1_g1	sp|Q8L7R3|LPCT1_ARATH	7.69e-154	234/398(58.79)	449	Lysophospholipid acyltransferase LPEAT1 OS=Arabidopsis thaliana OX=3702 GN=LPEAT1 PE=1 SV=1
+TRINITY_DN5410_c0_g1	sp|Q00451|PRF1_SOLLC	3.12e-32	61/85(71.76)	127	36.4 kDa proline-rich protein OS=Solanum lycopersicum OX=4081 GN=TPRP-F1 PE=2 SV=1
+TRINITY_DN5427_c0_g1	sp|C7G304|GOLS2_SOLLC	9.48e-180	261/404(64.60)	510	Galactinol synthase 2 OS=Solanum lycopersicum OX=4081 GN=GOLS2 PE=2 SV=1
+TRINITY_DN5460_c0_g1	sp|Q8GZB6|SUVH4_ARATH	5.29e-234	326/579(56.30)	672	Histone-lysine N-methyltransferase, H3 lysine-9 specific SUVH4 OS=Arabidopsis thaliana OX=3702 GN=SUVH4 PE=1 SV=2
+TRINITY_DN548_c0_g2	sp|Q25AG3|LERK3_ORYSI	1.45e-240	364/802(45.39)	700	G-type lectin S-receptor-like serine/threonine-protein kinase LECRK3 OS=Oryza sativa subsp. indica OX=39946 GN=LECRK3 PE=3 SV=2
+TRINITY_DN55419_c0_g1	sp|Q964T2|CP9E2_BLAGE	2.75e-152	237/529(44.80)	465	Cytochrome P450 9e2 OS=Blattella germanica OX=6973 GN=CYP9E2 PE=2 SV=1
+TRINITY_DN554_c0_g1	sp|Q6L4R7|P2C53_ORYSJ	3.19e-121	192/340(56.47)	379	Protein phosphatase 2C 53 OS=Oryza sativa subsp. japonica OX=39947 GN=PP2C53 PE=1 SV=1
+TRINITY_DN55747_c0_g1	sp|P50429|ARSB_MOUSE	4.43e-117	209/537(38.92)	364	Arylsulfatase B OS=Mus musculus OX=10090 GN=Arsb PE=1 SV=3
+TRINITY_DN56684_c0_g2	sp|O48964|IDI1_CAMAC	9.33e-153	208/232(89.66)	437	Isopentenyl-diphosphate Delta-isomerase I OS=Camptotheca acuminata OX=16922 GN=IPI1 PE=2 SV=1
+TRINITY_DN5671_c0_g1	sp|Q03194|PMA4_NICPL	0.0	820/950(86.32)	1644	Plasma membrane ATPase 4 OS=Nicotiana plumbaginifolia OX=4092 GN=PMA4 PE=2 SV=1
+TRINITY_DN5675_c0_g1	sp|Q9LYA9|CP41A_ARATH	1.18e-193	265/340(77.94)	551	Chloroplast stem-loop binding protein of 41 kDa a, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=CSP41A PE=1 SV=1
+TRINITY_DN5682_c0_g2	sp|Q9LW50|ERF2_NICSY	1.25e-92	149/231(64.50)	281	Ethylene-responsive transcription factor 2 OS=Nicotiana sylvestris OX=4096 GN=ERF2 PE=2 SV=1
+TRINITY_DN5684_c0_g1	sp|Q6UP17|POLN_EOPV	1.62e-48	600/2945(20.37)	196	Non-structural polyprotein OS=Ectropis obliqua picorna-like virus OX=240555 PE=1 SV=1
+TRINITY_DN5701_c0_g1	sp|Q9LQU4|PCR2_ARATH	2.99e-65	94/147(63.95)	206	Protein PLANT CADMIUM RESISTANCE 2 OS=Arabidopsis thaliana OX=3702 GN=PCR2 PE=1 SV=1
+TRINITY_DN57333_c0_g2	sp|D8KY57|SSP_BOMIG	1.43e-55	89/132(67.42)	187	Probable salivary secreted peptide OS=Bombus ignitus OX=130704 PE=2 SV=1
+TRINITY_DN5741_c0_g1	sp|Q9LUH3|DTX18_ARATH	9.96e-185	272/452(60.18)	540	Protein DETOXIFICATION 18 OS=Arabidopsis thaliana OX=3702 GN=DTX18 PE=2 SV=1
+TRINITY_DN5742_c0_g1	sp|Q9S7U9|M2K2_ARATH	1.76e-163	233/354(65.82)	478	Mitogen-activated protein kinase kinase 2 OS=Arabidopsis thaliana OX=3702 GN=MKK2 PE=1 SV=2
+TRINITY_DN57457_c0_g1	sp|D6WMZ8|ESTJ_TRICA	9.28e-70	177/557(31.78)	239	Juvenile hormone esterase OS=Tribolium castaneum OX=7070 GN=Tcjhe PE=1 SV=2
+TRINITY_DN575_c0_g2	sp|Q6NKZ9|Y4345_ARATH	2.54e-188	276/431(64.04)	541	Probable receptor-like serine/threonine-protein kinase At4g34500 OS=Arabidopsis thaliana OX=3702 GN=At4g34500 PE=2 SV=1
+TRINITY_DN5825_c0_g1	sp|Q0JEU6|LERK3_ORYSJ	2.33e-230	368/804(45.77)	673	G-type lectin S-receptor-like serine/threonine-protein kinase LECRK3 OS=Oryza sativa subsp. japonica OX=39947 GN=LECRK3 PE=3 SV=2
+TRINITY_DN5843_c0_g1	sp|Q9LMA8|TI10A_ARATH	8.45e-21	89/260(34.23)	95	Protein TIFY 10A OS=Arabidopsis thaliana OX=3702 GN=TIFY10A PE=1 SV=1
+TRINITY_DN5851_c0_g2	sp|Q38832|IAA14_ARATH	2.30e-106	171/232(73.71)	315	Auxin-responsive protein IAA14 OS=Arabidopsis thaliana OX=3702 GN=IAA14 PE=1 SV=2
+TRINITY_DN5851_c2_g1	sp|O64747|WRK35_ARATH	6.97e-11	29/41(70.73)	67	Probable WRKY transcription factor 35 OS=Arabidopsis thaliana OX=3702 GN=WRKY35 PE=2 SV=1
+TRINITY_DN5866_c0_g1	sp|Q9ZW21|P2C24_ARATH	3.94e-138	219/384(57.03)	404	Probable protein phosphatase 2C 24 OS=Arabidopsis thaliana OX=3702 GN=At2g29380 PE=1 SV=1
+TRINITY_DN5885_c0_g1	sp|B3H6D0|HIP45_ARATH	9.84e-18	34/47(72.34)	80	Heavy metal-associated isoprenylated plant protein 45 OS=Arabidopsis thaliana OX=3702 GN=HIPP45 PE=3 SV=1
+TRINITY_DN5900_c0_g1	sp|P04146|COPIA_DROME	1.03e-138	379/1253(30.25)	473	Copia protein OS=Drosophila melanogaster OX=7227 GN=GIP PE=1 SV=3
+TRINITY_DN5924_c0_g1	sp|P52032|GPX1_ARATH	1.55e-102	167/239(69.87)	307	Phospholipid hydroperoxide glutathione peroxidase 1, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=GPX1 PE=2 SV=2
+TRINITY_DN5994_c0_g1	sp|Q9ZQ47|GRDP1_ARATH	2.97e-251	364/673(54.09)	728	Glycine-rich domain-containing protein 1 OS=Arabidopsis thaliana OX=3702 GN=GRDP1 PE=2 SV=1
+TRINITY_DN60105_c0_g2	sp|Q9SRR7|CML3_ARATH	1.45e-54	98/153(64.05)	176	Calmodulin-like protein 3 OS=Arabidopsis thaliana OX=3702 GN=CML3 PE=2 SV=1
+TRINITY_DN6064_c0_g1	sp|Q6NW58|SPAST_DANRE	2.75e-66	139/320(43.44)	239	Spastin OS=Danio rerio OX=7955 GN=spast PE=2 SV=2
+TRINITY_DN6133_c0_g1	sp|Q9SFH9|HEM21_ARATH	1.07e-217	324/432(75.00)	630	Delta-aminolevulinic acid dehydratase 1, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=HEMB1 PE=2 SV=1
+TRINITY_DN614_c2_g1	sp|Q84TE6|NAC22_ARATH	1.27e-88	167/340(49.12)	275	NAC domain-containing protein 21/22 OS=Arabidopsis thaliana OX=3702 GN=NAC021 PE=1 SV=2
+TRINITY_DN6162_c0_g2	sp|Q9FNX5|DRP1E_ARATH	1.92e-40	72/95(75.79)	148	Phragmoplastin DRP1E OS=Arabidopsis thaliana OX=3702 GN=DRP1E PE=1 SV=1
+TRINITY_DN6210_c0_g1	sp|O80934|Y2766_ARATH	1.64e-137	219/358(61.17)	402	Uncharacterized protein At2g37660, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=At2g37660 PE=1 SV=2
+TRINITY_DN6230_c0_g1	sp|O04153|CALR3_ARATH	3.15e-135	243/295(82.37)	425	Calreticulin-3 OS=Arabidopsis thaliana OX=3702 GN=CRT3 PE=1 SV=2
+TRINITY_DN6263_c0_g1	sp|Q8LFG1|AMY2_ARATH	5.50e-265	331/413(80.15)	738	Probable alpha-amylase 2 OS=Arabidopsis thaliana OX=3702 GN=AMY2 PE=2 SV=1
+TRINITY_DN6281_c0_g3	sp|Q9LUH8|HFA6B_ARATH	2.94e-64	159/438(36.30)	226	Heat stress transcription factor A-6b OS=Arabidopsis thaliana OX=3702 GN=HSFA6b PE=2 SV=1
+TRINITY_DN634_c0_g1	sp|B5X4Z9|STU_ARATH	3.66e-138	252/522(48.28)	432	Protein kinase STUNTED OS=Arabidopsis thaliana OX=3702 GN=STU PE=2 SV=1
+TRINITY_DN6356_c0_g2	sp|A2ZBW5|VATL_ORYSI	6.10e-74	129/135(95.56)	225	V-type proton ATPase 16 kDa proteolipid subunit OS=Oryza sativa subsp. indica OX=39946 GN=VATP-P1 PE=2 SV=1
+TRINITY_DN6393_c0_g1	sp|Q9C5Y2|KAO2_ARATH	1.80e-229	306/448(68.30)	651	Ent-kaurenoic acid oxidase 2 OS=Arabidopsis thaliana OX=3702 GN=KAO2 PE=1 SV=2
+TRINITY_DN1281_c0_g1	sp|Q94HW2|POLR1_ARATH	1.26e-134	228/513(44.44)	443	Retrovirus-related Pol polyprotein from transposon RE1 OS=Arabidopsis thaliana OX=3702 GN=RE1 PE=2 SV=1
+TRINITY_DN6518_c0_g1	sp|K7K424|DAT2D_SOYBN	2.60e-164	216/306(70.59)	469	Diacylglycerol O-acyltransferase 2D OS=Glycine max OX=3847 GN=DGAT2D PE=1 SV=1
+TRINITY_DN6546_c0_g2	sp|A0A1P8AS03|ECT4_ARATH	2.22e-66	131/282(46.45)	240	YTH domain-containing protein ECT4 OS=Arabidopsis thaliana OX=3702 GN=ECT4 PE=2 SV=1
+TRINITY_DN655_c0_g1	sp|P16273|PRPX_HORVU	1.53e-78	123/237(51.90)	243	Pathogen-related protein OS=Hordeum vulgare OX=4513 PE=2 SV=2
+TRINITY_DN6601_c0_g1	sp|P54767|DCE_SOLLC	5.46e-211	286/323(88.54)	604	Glutamate decarboxylase OS=Solanum lycopersicum OX=4081 PE=2 SV=1
+TRINITY_DN6608_c0_g2	sp|Q9FGX1|ACLB2_ARATH	0.0	560/608(92.11)	1114	ATP-citrate synthase beta chain protein 2 OS=Arabidopsis thaliana OX=3702 GN=ACLB-2 PE=1 SV=1
+TRINITY_DN6649_c0_g1	sp|Q9CAC4|MYOB2_ARATH	2.05e-103	329/929(35.41)	349	Myosin-binding protein 2 OS=Arabidopsis thaliana OX=3702 GN=MYOB2 PE=1 SV=1
+TRINITY_DN66805_c0_g1	sp|Q9LR64|PB27A_ARATH	2.14e-50	91/160(56.88)	167	Photosystem II repair protein PSB27-H1, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=PSB27-1 PE=1 SV=1
+TRINITY_DN6681_c0_g1	sp|Q9LKA4|UBA2C_ARATH	8.81e-88	201/424(47.41)	295	UBP1-associated protein 2C OS=Arabidopsis thaliana OX=3702 GN=UBA2C PE=2 SV=1
+TRINITY_DN6706_c0_g1	sp|O81360|ABA2_PRUAR	4.14e-264	408/646(63.16)	761	Zeaxanthin epoxidase, chloroplastic OS=Prunus armeniaca OX=36596 PE=2 SV=1
+TRINITY_DN6754_c0_g1	sp|Q9LYG9|MSL10_ARATH	4.69e-84	193/475(40.63)	292	Mechanosensitive ion channel protein 10 OS=Arabidopsis thaliana OX=3702 GN=MSL10 PE=1 SV=1
+TRINITY_DN6805_c1_g1	sp|O49066|SODM_CAPAN	2.24e-39	64/77(83.12)	142	Superoxide dismutase [Mn], mitochondrial OS=Capsicum annuum OX=4072 GN=SODA PE=2 SV=1
+TRINITY_DN6842_c0_g1	sp|Q8GUM4|Y3739_ARATH	3.85e-107	194/500(38.80)	347	Uncharacterized membrane protein At3g27390 OS=Arabidopsis thaliana OX=3702 GN=At3g27390 PE=1 SV=2
+TRINITY_DN68449_c1_g1	sp|P31009|RS2_DROME	3.83e-138	195/221(88.24)	393	40S ribosomal protein S2 OS=Drosophila melanogaster OX=7227 GN=RpS2 PE=1 SV=2
+TRINITY_DN6857_c0_g1	sp|Q7DM58|AB4C_ARATH	0.0	1019/1525(66.82)	1971	ABC transporter C family member 4 OS=Arabidopsis thaliana OX=3702 GN=ABCC4 PE=1 SV=2
+TRINITY_DN687_c0_g1	sp|O65657|HIP23_ARATH	1.85e-39	70/101(69.31)	140	Heavy metal-associated isoprenylated plant protein 23 OS=Arabidopsis thaliana OX=3702 GN=HIPP23 PE=1 SV=1
+TRINITY_DN6882_c0_g1	sp|Q8L736|SKI11_ARATH	1.19e-175	283/468(60.47)	519	F-box/kelch-repeat protein SKIP11 OS=Arabidopsis thaliana OX=3702 GN=SKIP11 PE=1 SV=2
+TRINITY_DN6882_c1_g1	sp|Q5W6H5|CHLG_ORYSJ	3.84e-191	264/337(78.34)	540	Chlorophyll synthase, chloroplastic OS=Oryza sativa subsp. japonica OX=39947 GN=CHLG PE=2 SV=1
+TRINITY_DN6934_c1_g1	sp|K4BWV2|NAP1_SOLLC	2.18e-106	169/284(59.51)	320	NAC domain-containing protein 1 OS=Solanum lycopersicum OX=4081 GN=NAP1 PE=2 SV=1
+TRINITY_DN6944_c0_g1	sp|O04846|ATCA1_ARATH	3.70e-56	94/205(45.85)	192	Alpha carbonic anhydrase 1, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=ACA1 PE=1 SV=2
+TRINITY_DN6970_c0_g1	sp|Q9M2T2|PP16A_ARATH	4.19e-44	73/155(47.10)	152	16 kDa phloem protein 1 OS=Arabidopsis thaliana OX=3702 GN=PP16-1 PE=1 SV=1
+TRINITY_DN69_c0_g1	sp|A7KTC5|PHT11_PETHY	0.0	462/541(85.40)	911	Low affinity inorganic phosphate transporter 1 OS=Petunia hybrida OX=4102 GN=PT1 PE=2 SV=1
+TRINITY_DN7010_c0_g1	sp|Q9LU64|SODF2_ARATH	2.42e-36	69/124(55.65)	134	Superoxide dismutase [Fe] 2, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=FSD2 PE=1 SV=1
+TRINITY_DN7010_c0_g2	sp|Q9LU64|SODF2_ARATH	7.89e-72	111/166(66.87)	226	Superoxide dismutase [Fe] 2, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=FSD2 PE=1 SV=1
+TRINITY_DN7020_c0_g1	sp|Q8W4G6|CRK15_ARATH	7.59e-116	222/482(46.06)	372	Cysteine-rich receptor-like protein kinase 15 OS=Arabidopsis thaliana OX=3702 GN=CRK15 PE=2 SV=2
+TRINITY_DN7020_c0_g2	sp|Q9T0J1|CRK26_ARATH	7.01e-83	168/400(42.00)	285	Cysteine-rich receptor-like protein kinase 26 OS=Arabidopsis thaliana OX=3702 GN=CRK26 PE=2 SV=1
+TRINITY_DN7117_c0_g1	sp|Q9FS10|PSK_ASPOF	4.43e-16	35/75(46.67)	71	Phytosulfokines OS=Asparagus officinalis OX=4686 GN=PSK PE=1 SV=1
+TRINITY_DN7126_c2_g2	sp|Q41144|STC_RICCO	9.95e-309	419/514(81.52)	852	Sugar carrier protein C OS=Ricinus communis OX=3988 GN=STC PE=2 SV=1
+TRINITY_DN71822_c0_g1	sp|Q7PPA5|ATC1_ANOGA	0.0	870/993(87.61)	1704	Calcium-transporting ATPase sarcoplasmic/endoplasmic reticulum type OS=Anopheles gambiae OX=7165 GN=SERCA PE=3 SV=5
+TRINITY_DN72044_c0_g1	sp|Q65XS5|BC10_ORYSJ	2.53e-50	116/312(37.18)	179	Glycosyltransferase BC10 OS=Oryza sativa subsp. japonica OX=39947 GN=BC10 PE=1 SV=1
+TRINITY_DN723_c0_g1	sp|O24301|SUS2_PEA	0.0	633/802(78.93)	1311	Sucrose synthase 2 OS=Pisum sativum OX=3888 GN=SUS2 PE=2 SV=1
+TRINITY_DN7268_c0_g1	sp|F4KHA8|WTR41_ARATH	1.93e-66	138/362(38.12)	221	WAT1-related protein At5g40230 OS=Arabidopsis thaliana OX=3702 GN=At5g40230 PE=3 SV=1
+TRINITY_DN7275_c1_g1	sp|F4I116|SYLC_ARATH	2.13e-27	96/314(30.57)	124	Leucine--tRNA ligase, cytoplasmic OS=Arabidopsis thaliana OX=3702 GN=At1g09620 PE=1 SV=1
+TRINITY_DN7369_c0_g2	sp|Q8GW61|STP14_ARATH	7.83e-274	376/500(75.20)	767	Sugar transport protein 14 OS=Arabidopsis thaliana OX=3702 GN=STP14 PE=2 SV=2
+TRINITY_DN74547_c0_g1	sp|A4Q998|PNPH_ANOGA	4.38e-130	177/285(62.11)	380	Purine nucleoside phosphorylase OS=Anopheles gambiae OX=7165 GN=pnp PE=1 SV=1
+TRINITY_DN75050_c0_g1	sp|P41043|GSTS1_DROME	6.58e-56	91/201(45.27)	184	Glutathione S-transferase S1 OS=Drosophila melanogaster OX=7227 GN=GstS1 PE=1 SV=2
+TRINITY_DN7543_c0_g1	sp|Q9SX28|GDT15_ARATH	1.11e-66	122/187(65.24)	226	GDT1-like protein 5 OS=Arabidopsis thaliana OX=3702 GN=At1g68650 PE=1 SV=1
+TRINITY_DN7551_c0_g1	sp|Q6DBP4|PAE8_ARATH	9.36e-146	198/296(66.89)	432	Pectin acetylesterase 8 OS=Arabidopsis thaliana OX=3702 GN=PAE8 PE=2 SV=1
+TRINITY_DN7616_c0_g1	sp|P26413|HSP70_SOYBN	0.0	562/650(86.46)	1098	Heat shock 70 kDa protein OS=Glycine max OX=3847 GN=HSP70 PE=3 SV=1
+TRINITY_DN7649_c0_g1	sp|Q9SSM3|JAL19_ARATH	2.25e-36	60/103(58.25)	135	Jacalin-related lectin 19 OS=Arabidopsis thaliana OX=3702 GN=JAL19 PE=2 SV=1
+TRINITY_DN7672_c0_g2	sp|Q9SJL0|U86A1_ARATH	3.36e-151	233/486(47.94)	455	UDP-glycosyltransferase 86A1 OS=Arabidopsis thaliana OX=3702 GN=UGT86A1 PE=2 SV=1
+TRINITY_DN76824_c0_g1	sp|Q9GPH3|ATFC_BOMMO	1.67e-25	99/255(38.82)	107	Activating transcription factor of chaperone OS=Bombyx mori OX=7091 GN=ATFC PE=2 SV=1
+TRINITY_DN7713_c0_g1	sp|Q9LTA3|U91C1_ARATH	9.46e-183	255/462(55.19)	525	UDP-glycosyltransferase 91C1 OS=Arabidopsis thaliana OX=3702 GN=UGT91C1 PE=1 SV=1
+TRINITY_DN7735_c0_g3	sp|A0A2J6KL39|NLTP_LACSA	6.77e-26	57/117(48.72)	103	Non-specific lipid-transfer protein Lac s 1 OS=Lactuca sativa OX=4236 GN=LSAT_1X82001 PE=1 SV=1
+TRINITY_DN12981_c0_g1	sp|P25818|TIP11_ARATH	1.05e-124	177/247(71.66)	359	Aquaporin TIP1-1 OS=Arabidopsis thaliana OX=3702 GN=TIP1-1 PE=1 SV=1
+TRINITY_DN13004_c0_g1	sp|Q9LUW0|LOX5_ARATH	1.14e-58	96/135(71.11)	197	Linoleate 9S-lipoxygenase 5 OS=Arabidopsis thaliana OX=3702 GN=LOX5 PE=1 SV=2
+TRINITY_DN13018_c0_g1	sp|Q9I7U4|TITIN_DROME	9.54e-224	558/1511(36.93)	779	Titin OS=Drosophila melanogaster OX=7227 GN=sls PE=1 SV=3
+TRINITY_DN130638_c0_g1	sp|B4QBN3|TRE12_DROSI	7.88e-90	176/447(39.37)	297	Facilitated trehalose transporter Tret1-2 homolog OS=Drosophila simulans OX=7240 GN=Tret1-2 PE=3 SV=1
+TRINITY_DN7766_c0_g1	sp|Q9FZ95|PUP3_ARATH	1.46e-21	40/58(68.97)	91	Purine permease 3 OS=Arabidopsis thaliana OX=3702 GN=PUP3 PE=2 SV=1
+TRINITY_DN77_c0_g2	sp|Q9SN86|MDHP_ARATH	5.99e-183	280/398(70.35)	526	Malate dehydrogenase, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=At3g47520 PE=1 SV=1
+TRINITY_DN7843_c1_g2	sp|Q7PQV7|ADT2_ANOGA	2.50e-182	254/300(84.67)	519	ADP,ATP carrier protein 2 OS=Anopheles gambiae OX=7165 GN=AGAP002358 PE=3 SV=2
+TRINITY_DN7961_c0_g1	sp|Q9FME8|OPT4_ARATH	0.0	582/720(80.83)	1243	Oligopeptide transporter 4 OS=Arabidopsis thaliana OX=3702 GN=OPT4 PE=1 SV=1
+TRINITY_DN7973_c0_g1	sp|Q0JIL1|NRX2_ORYSJ	5.24e-69	109/204(53.43)	233	Probable nucleoredoxin 2 OS=Oryza sativa subsp. japonica OX=39947 GN=Os01g0794400 PE=2 SV=1
+TRINITY_DN7977_c0_g2	sp|Q9SAF8|DVL4_ARATH	3.89e-14	34/42(80.95)	68	Small polypeptide DEVIL 4 OS=Arabidopsis thaliana OX=3702 GN=DVL4 PE=2 SV=1
+TRINITY_DN8087_c0_g1	sp|Q9ZUS1|WTR13_ARATH	4.55e-153	232/375(61.87)	449	WAT1-related protein At2g37460 OS=Arabidopsis thaliana OX=3702 GN=At2g37460 PE=2 SV=1
+TRINITY_DN81990_c0_g1	sp|P49275|DERF3_DERFA	1.75e-50	100/234(42.74)	172	Mite allergen Der f 3 OS=Dermatophagoides farinae OX=6954 GN=DERF3 PE=1 SV=2
+TRINITY_DN82051_c0_g1	sp|A0A0N7F297|C82D6_SINHE	1.88e-142	232/515(45.05)	427	Demethylepipodophyllotoxin synthase OS=Sinopodophyllum hexandrum OX=93608 GN=CYP82D61 PE=1 SV=1
+TRINITY_DN8256_c0_g1	sp|O19904|YCF23_CYACA	1.15e-46	92/235(39.15)	164	Uncharacterized protein ycf23 OS=Cyanidium caldarium OX=2771 GN=ycf23 PE=3 SV=1
+TRINITY_DN8259_c0_g1	sp|Q8W496|PTC52_ARATH	2.73e-194	258/416(62.02)	563	Protochlorophyllide-dependent translocon component 52, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=PTC52 PE=2 SV=1
+TRINITY_DN8346_c0_g2	sp|Q6L3Z4|R1B12_SOLDE	1.29e-101	269/819(32.84)	353	Putative late blight resistance protein homolog R1B-12 OS=Solanum demissum OX=50514 GN=R1B-12 PE=3 SV=2
+TRINITY_DN8355_c0_g1	sp|Q9SRQ7|NPC4_ARATH	9.59e-241	334/525(63.62)	678	Non-specific phospholipase C4 OS=Arabidopsis thaliana OX=3702 GN=NPC4 PE=1 SV=1
+TRINITY_DN8382_c0_g2	sp|Q9LMP1|WAK2_ARATH	3.62e-171	274/603(45.44)	509	Wall-associated receptor kinase 2 OS=Arabidopsis thaliana OX=3702 GN=WAK2 PE=1 SV=1
+TRINITY_DN83971_c0_g1	sp|Q0PXX8|RSSA_DIACI	3.27e-132	194/275(70.55)	381	40S ribosomal protein SA OS=Diaphorina citri OX=121845 PE=2 SV=1
+TRINITY_DN8424_c0_g1	sp|Q8VY22|TBL38_ARATH	5.62e-161	210/326(64.42)	468	Protein trichome birefringence-like 38 OS=Arabidopsis thaliana OX=3702 GN=TBL38 PE=2 SV=1
+TRINITY_DN8435_c0_g1	sp|Q9C6T7|FAX5_ARATH	1.42e-52	88/119(73.95)	176	Protein FATTY ACID EXPORT 5 OS=Arabidopsis thaliana OX=3702 GN=FAX5 PE=3 SV=1
+TRINITY_DN8476_c0_g1	sp|A1YJE2|C82E3_NICTO	2.12e-182	256/504(50.79)	528	Nicotine N-demethylase CYP82E3 OS=Nicotiana tomentosiformis OX=4098 GN=CYP82E3 PE=1 SV=1
+TRINITY_DN86175_c0_g2	sp|Q964T2|CP9E2_BLAGE	1.33e-79	166/501(33.13)	264	Cytochrome P450 9e2 OS=Blattella germanica OX=6973 GN=CYP9E2 PE=2 SV=1
+TRINITY_DN8653_c0_g1	sp|O48723|PLP2_ARATH	7.73e-154	233/399(58.40)	449	Patatin-like protein 2 OS=Arabidopsis thaliana OX=3702 GN=PLP2 PE=1 SV=1
+TRINITY_DN8687_c0_g1	sp|Q6ZIK0|GTOMC_ORYSJ	9.02e-158	220/289(76.12)	456	Probable tocopherol O-methyltransferase, chloroplastic OS=Oryza sativa subsp. japonica OX=39947 GN=VTE4 PE=2 SV=1
+TRINITY_DN870_c0_g1	sp|Q9FEP7|SUT13_ARATH	3.15e-299	435/577(75.39)	846	Sulfate transporter 1.3 OS=Arabidopsis thaliana OX=3702 GN=SULTR1;3 PE=2 SV=1
+TRINITY_DN8721_c0_g1	sp|Q9ZPX9|KIC_ARATH	3.31e-38	67/113(59.29)	137	Calcium-binding protein KIC OS=Arabidopsis thaliana OX=3702 GN=KIC PE=1 SV=2
+TRINITY_DN880_c0_g1	sp|Q9M390|PTR1_ARATH	4.76e-215	323/473(68.29)	628	Protein NRT1/ PTR FAMILY 8.1 OS=Arabidopsis thaliana OX=3702 GN=NPF8.1 PE=1 SV=1
+TRINITY_DN8839_c0_g1	sp|Q9ZQ89|UPS2_ARATH	1.38e-179	273/358(76.26)	521	Ureide permease 2 OS=Arabidopsis thaliana OX=3702 GN=UPS2 PE=1 SV=2
+TRINITY_DN8859_c0_g1	sp|O80875|SMXL7_ARATH	2.00e-97	199/415(47.95)	339	Protein SMAX1-LIKE 7 OS=Arabidopsis thaliana OX=3702 GN=SMXL7 PE=1 SV=1
+TRINITY_DN8872_c0_g1	sp|Q9SR00|PP213_ARATH	1.21e-15	53/149(35.57)	84	Pentatricopeptide repeat-containing protein At3g04760, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=At3g04760 PE=2 SV=1
+TRINITY_DN88967_c0_g1	sp|Q2PQM7|IDGF4_GLOMM	6.24e-157	229/450(50.89)	456	Chitinase-like protein Idgf4 OS=Glossina morsitans morsitans OX=37546 GN=Idgf4 PE=2 SV=1
+TRINITY_DN89278_c0_g1	sp|Q01417|PM1_SOYBN	9.86e-17	50/86(58.14)	81	18 kDa seed maturation protein OS=Glycine max OX=3847 GN=GMPM1 PE=2 SV=1
+TRINITY_DN8931_c0_g1	sp|Q9LFN8|GLR26_ARATH	6.01e-124	262/838(31.26)	405	Glutamate receptor 2.6 OS=Arabidopsis thaliana OX=3702 GN=GLR2.6 PE=2 SV=2
+TRINITY_DN9006_c0_g1	sp|P0C8Q5|PP336_ARATH	1.70e-83	307/570(53.86)	290	Pentatricopeptide repeat-containing protein At4g22760 OS=Arabidopsis thaliana OX=3702 GN=PCMP-E6 PE=2 SV=1
+TRINITY_DN90142_c0_g1	sp|P09180|RL4_DROME	3.87e-188	276/400(69.00)	533	60S ribosomal protein L4 OS=Drosophila melanogaster OX=7227 GN=RpL4 PE=1 SV=2
+TRINITY_DN9016_c0_g1	sp|O81832|Y4729_ARATH	1.29e-176	334/878(38.04)	536	G-type lectin S-receptor-like serine/threonine-protein kinase At4g27290 OS=Arabidopsis thaliana OX=3702 GN=At4g27290 PE=3 SV=4
+TRINITY_DN9109_c0_g1	sp|Q9XF43|KCS6_ARATH	1.05e-296	404/497(81.29)	832	3-ketoacyl-CoA synthase 6 OS=Arabidopsis thaliana OX=3702 GN=CUT1 PE=1 SV=1
+TRINITY_DN91184_c0_g1	sp|P07764|ALF_DROME	9.87e-193	279/364(76.65)	543	Fructose-bisphosphate aldolase OS=Drosophila melanogaster OX=7227 GN=Ald1 PE=1 SV=5
+TRINITY_DN9178_c0_g1	sp|Q9FH54|EF114_ARATH	5.75e-32	60/81(74.07)	127	Ethylene-responsive transcription factor ERF114 OS=Arabidopsis thaliana OX=3702 GN=ERF114 PE=1 SV=1
+TRINITY_DN9193_c0_g1	sp|P17801|KPRO_MAIZE	5.21e-219	361/820(44.02)	644	Putative receptor protein kinase ZmPK1 OS=Zea mays OX=4577 GN=PK1 PE=2 SV=2
+TRINITY_DN9382_c0_g1	sp|Q9FGT8|TIL_ARATH	1.70e-76	109/122(89.34)	241	Temperature-induced lipocalin-1 OS=Arabidopsis thaliana OX=3702 GN=TIL PE=1 SV=1
+TRINITY_DN9443_c0_g1	sp|Q94EG9|ZIP11_ARATH	7.39e-119	192/313(61.34)	355	Zinc transporter 11 OS=Arabidopsis thaliana OX=3702 GN=ZIP11 PE=2 SV=1
+TRINITY_DN95065_c0_g1	sp|D6WMZ8|ESTJ_TRICA	4.67e-93	195/505(38.61)	298	Juvenile hormone esterase OS=Tribolium castaneum OX=7070 GN=Tcjhe PE=1 SV=2
+TRINITY_DN9754_c0_g1	sp|B0SH16|RIMP_LEPBA	4.09e-09	41/128(32.03)	58	Ribosome maturation factor RimP OS=Leptospira biflexa serovar Patoc (strain Patoc 1 / Ames) OX=355278 GN=rimP PE=3 SV=1
+TRINITY_DN975_c0_g1	sp|O80834|AHL9_ARATH	4.51e-13	36/57(63.16)	75	AT-hook motif nuclear-localized protein 9 OS=Arabidopsis thaliana OX=3702 GN=AHL9 PE=2 SV=1
+TRINITY_DN97716_c0_g1	sp|Q9IA79|BI1_PAROL	1.02e-64	107/212(50.47)	209	Probable Bax inhibitor 1 OS=Paralichthys olivaceus OX=8255 GN=tmbim6 PE=2 SV=1
+TRINITY_DN9860_c0_g1	sp|A3BI11|ZIP8_ORYSJ	6.46e-111	208/464(44.83)	340	Zinc transporter 8 OS=Oryza sativa subsp. japonica OX=39947 GN=ZIP8 PE=2 SV=1
+TRINITY_DN9888_c0_g1	sp|Q93VA3|CYC6_ARATH	1.83e-68	103/138(74.64)	215	Cytochrome c6, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=PETJ PE=1 SV=1
+TRINITY_DN1332_c2_g1	sp|O81001|GRF1_ARATH	1.06e-34	101/244(41.39)	137	Growth-regulating factor 1 OS=Arabidopsis thaliana OX=3702 GN=GRF1 PE=1 SV=1
+TRINITY_DN13330_c0_g1	sp|Q9ZPP1|CALR_BERST	9.82e-79	176/207(85.02)	250	Calreticulin OS=Berberis stolonifera OX=33814 PE=2 SV=1
+TRINITY_DN13425_c0_g1	sp|B4QBN3|TRE12_DROSI	1.30e-39	81/209(38.76)	158	Facilitated trehalose transporter Tret1-2 homolog OS=Drosophila simulans OX=7240 GN=Tret1-2 PE=3 SV=1
+TRINITY_DN10021_c0_g1	sp|Q8LFY8|ATL54_ARATH	7.26e-41	81/158(51.27)	155	RING-H2 finger protein ATL54 OS=Arabidopsis thaliana OX=3702 GN=ATL54 PE=2 SV=2
+TRINITY_DN10074_c0_g2	sp|Q9C9G4|ENDO2_ARATH	1.18e-140	195/274(71.17)	405	Endonuclease 2 OS=Arabidopsis thaliana OX=3702 GN=ENDO2 PE=1 SV=1
+TRINITY_DN10113_c0_g1	sp|Q9LMP1|WAK2_ARATH	1.74e-188	311/686(45.34)	563	Wall-associated receptor kinase 2 OS=Arabidopsis thaliana OX=3702 GN=WAK2 PE=1 SV=1
+TRINITY_DN10121_c0_g2	sp|Q9LHF0|ZHD9_ARATH	1.43e-58	118/252(46.83)	198	Zinc-finger homeodomain protein 9 OS=Arabidopsis thaliana OX=3702 GN=ZHD9 PE=1 SV=1
+TRINITY_DN10125_c0_g2	sp|Q94AZ2|STP13_ARATH	4.77e-310	435/527(82.54)	852	Sugar transport protein 13 OS=Arabidopsis thaliana OX=3702 GN=STP13 PE=1 SV=2
+TRINITY_DN13704_c0_g1	sp|Q9FJF5|SOK5_ARATH	2.63e-88	193/400(48.25)	284	Protein SOSEKI 5 OS=Arabidopsis thaliana OX=3702 GN=SOK5 PE=1 SV=1
+TRINITY_DN13808_c0_g1	sp|Q9SJG2|Y2296_ARATH	1.18e-180	288/472(61.02)	528	Probable receptor-like protein kinase At2g42960 OS=Arabidopsis thaliana OX=3702 GN=At2g42960 PE=3 SV=1
+TRINITY_DN13816_c0_g1	sp|P14009|14KD_DAUCA	1.84e-34	75/137(54.74)	124	14 kDa proline-rich protein DC2.15 OS=Daucus carota OX=4039 PE=2 SV=1
+TRINITY_DN13848_c0_g1	sp|Q9LDD8|MCCB_ARATH	0.0	440/547(80.44)	891	Methylcrotonoyl-CoA carboxylase beta chain, mitochondrial OS=Arabidopsis thaliana OX=3702 GN=MCCB PE=2 SV=1
+TRINITY_DN13893_c0_g1	sp|Q56YU0|AL2C4_ARATH	3.12e-138	208/288(72.22)	417	Aldehyde dehydrogenase family 2 member C4 OS=Arabidopsis thaliana OX=3702 GN=ALDH2C4 PE=1 SV=2
+TRINITY_DN13905_c0_g1	sp|O49841|RAC2A_ARATH	8.93e-94	142/215(66.05)	283	Ras-related protein RABC2a OS=Arabidopsis thaliana OX=3702 GN=RABC2A PE=1 SV=1
+TRINITY_DN13956_c0_g1	sp|B9FSC8|OPR11_ORYSJ	1.84e-191	257/365(70.41)	540	Putative 12-oxophytodienoate reductase 11 OS=Oryza sativa subsp. japonica OX=39947 GN=OPR11 PE=2 SV=1
+TRINITY_DN13981_c0_g1	sp|Q54YW1|ELMOA_DICDI	4.01e-27	66/194(34.02)	117	ELMO domain-containing protein A OS=Dictyostelium discoideum OX=44689 GN=elmoA PE=1 SV=1
+TRINITY_DN14024_c0_g1	sp|Q9SU71|EDSBC_ARATH	7.41e-62	138/340(40.59)	226	Protein EDS1B OS=Arabidopsis thaliana OX=3702 GN=EDS1B PE=1 SV=1
+TRINITY_DN1407_c0_g1	sp|Q8W4L5|VAL1_ARATH	1.41e-176	320/595(53.78)	543	B3 domain-containing transcription repressor VAL1 OS=Arabidopsis thaliana OX=3702 GN=VAL1 PE=1 SV=1
+TRINITY_DN14144_c0_g1	sp|Q9SUT9|RTNLB_ARATH	2.05e-93	136/208(65.38)	281	Reticulon-like protein B2 OS=Arabidopsis thaliana OX=3702 GN=RTNLB2 PE=1 SV=1
+TRINITY_DN14225_c0_g1	sp|Q17058|MAL1_APIME	3.35e-184	255/525(48.57)	535	Alpha-glucosidase OS=Apis mellifera OX=7460 PE=1 SV=1
+TRINITY_DN14293_c0_g1	sp|Q8VYI9|LTG31_ARATH	2.11e-33	62/90(68.89)	129	Non-specific lipid transfer protein GPI-anchored 31 OS=Arabidopsis thaliana OX=3702 GN=LTPG31 PE=2 SV=1
+TRINITY_DN14468_c0_g1	sp|F4IGL2|KN7E_ARATH	3.27e-282	500/938(53.30)	823	Kinesin-like protein KIN-7E OS=Arabidopsis thaliana OX=3702 GN=KIN7E PE=2 SV=1
+TRINITY_DN1458_c0_g1	sp|P93604|LRK10_WHEAT	4.92e-106	172/321(53.58)	342	Rust resistance kinase Lr10 OS=Triticum aestivum OX=4565 GN=LRK10 PE=2 SV=1
+TRINITY_DN1458_c0_g2	sp|P93604|LRK10_WHEAT	4.42e-104	166/317(52.37)	337	Rust resistance kinase Lr10 OS=Triticum aestivum OX=4565 GN=LRK10 PE=2 SV=1
+TRINITY_DN14683_c0_g1	sp|Q94BT9|ATOX1_ARATH	1.22e-12	29/41(70.73)	66	Copper transport protein ATX1 OS=Arabidopsis thaliana OX=3702 GN=ATX1 PE=1 SV=2
+TRINITY_DN1471_c0_g2	sp|Q9SZI6|GAT22_ARATH	1.85e-29	94/240(39.17)	124	Putative GATA transcription factor 22 OS=Arabidopsis thaliana OX=3702 GN=GATA22 PE=1 SV=1
+TRINITY_DN1481_c0_g3	sp|Q9SD84|PDCB2_ARATH	2.44e-42	69/109(63.30)	147	PLASMODESMATA CALLOSE-BINDING PROTEIN 2 OS=Arabidopsis thaliana OX=3702 GN=PDCB2 PE=1 SV=1
+TRINITY_DN14857_c0_g1	sp|Q9XE58|SCL14_ARATH	1.19e-152	243/479(50.73)	468	Scarecrow-like protein 14 OS=Arabidopsis thaliana OX=3702 GN=SCL14 PE=1 SV=2
+TRINITY_DN14944_c0_g1	sp|P0CH28|UBC_BOVIN	0.0	608/608(100.00)	1179	Polyubiquitin-C OS=Bos taurus OX=9913 GN=UBC PE=1 SV=1
+TRINITY_DN14991_c4_g1	sp|Q5G5C4|RS3A_PERAM	8.11e-164	234/267(87.64)	458	40S ribosomal protein S3a OS=Periplaneta americana OX=6978 GN=Parcxpwex01 PE=2 SV=1
+TRINITY_DN149_c0_g2	sp|Q84RL7|PIP21_MAIZE	1.60e-165	238/290(82.07)	468	Aquaporin PIP2-1 OS=Zea mays OX=4577 GN=PIP2-1 PE=1 SV=2
+TRINITY_DN15061_c0_g1	sp|Q9LDA7|P2C39_ARATH	2.55e-144	209/288(72.57)	416	Probable protein phosphatase 2C 39 OS=Arabidopsis thaliana OX=3702 GN=At3g15260 PE=2 SV=1
+TRINITY_DN15098_c0_g1	sp|Q9M8S6|SKOR_ARATH	4.22e-316	472/758(62.27)	897	Potassium channel SKOR OS=Arabidopsis thaliana OX=3702 GN=SKOR PE=1 SV=1
+TRINITY_DN15161_c0_g1	sp|Q9ZV06|NATAL_ARATH	5.44e-91	147/219(67.12)	290	Probable acetyltransferase NATA1-like OS=Arabidopsis thaliana OX=3702 GN=At2g39020 PE=2 SV=1
+TRINITY_DN15219_c0_g1	sp|P00850|ATP6_DROME	1.85e-55	102/176(57.95)	187	ATP synthase subunit a OS=Drosophila melanogaster OX=7227 GN=mt:ATPase6 PE=3 SV=4
+TRINITY_DN1521_c2_g1	sp|P27643|SP5K_BACSU	8.15e-39	79/192(41.15)	150	Stage V sporulation protein K OS=Bacillus subtilis (strain 168) OX=224308 GN=spoVK PE=2 SV=3
+TRINITY_DN1529_c0_g1	sp|Q9SKB2|SBIR1_ARATH	2.35e-173	383/614(62.38)	526	Leucine-rich repeat receptor-like serine/threonine/tyrosine-protein kinase SOBIR1 OS=Arabidopsis thaliana OX=3702 GN=SOBIR1 PE=1 SV=1
+TRINITY_DN15315_c0_g1	sp|O02350|CBPA1_ANOGA	1.94e-140	204/405(50.37)	411	Zinc carboxypeptidase A 1 OS=Anopheles gambiae OX=7165 GN=AGAP009593 PE=2 SV=3
+TRINITY_DN15365_c0_g1	sp|Q8LDS4|NAKR1_ARATH	1.51e-23	47/66(71.21)	101	Protein SODIUM POTASSIUM ROOT DEFECTIVE 1 OS=Arabidopsis thaliana OX=3702 GN=NAKR1 PE=1 SV=1
+TRINITY_DN15368_c0_g1	sp|Q3BAI2|YCX91_PHAAO	1.82e-35	62/64(96.88)	132	Uncharacterized protein ORF91 OS=Phalaenopsis aphrodite subsp. formosana OX=308872 PE=4 SV=1
+TRINITY_DN15380_c0_g1	sp|P05477|HSP21_SOYBN	4.69e-66	110/159(69.18)	215	17.9 kDa class II heat shock protein OS=Glycine max OX=3847 GN=HSP17.9-D PE=3 SV=1
+TRINITY_DN1546_c0_g1	sp|Q9M8K5|HIP32_ARATH	9.23e-53	268/523(51.24)	193	Heavy metal-associated isoprenylated plant protein 32 OS=Arabidopsis thaliana OX=3702 GN=HIPP32 PE=2 SV=1
+TRINITY_DN154812_c0_g1	sp|Q5ZJF4|PRDX6_CHICK	1.22e-78	119/212(56.13)	239	Peroxiredoxin-6 OS=Gallus gallus OX=9031 GN=PRDX6 PE=2 SV=3
+TRINITY_DN1569_c1_g1	sp|F6QV99|ATAD1_BOVIN	7.66e-67	126/315(40.00)	234	Outer mitochondrial transmembrane helix translocase OS=Bos taurus OX=9913 GN=ATAD1 PE=2 SV=2
+TRINITY_DN10181_c0_g1	sp|Q8H124|Y2446_ARATH	1.34e-94	135/181(74.59)	280	Uncharacterized protein At2g34460, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=At2g34460 PE=1 SV=1
+TRINITY_DN10194_c0_g2	sp|Q41142|PLDA1_RICCO	0.0	571/808(70.67)	1208	Phospholipase D alpha 1 OS=Ricinus communis OX=3988 GN=PLD1 PE=1 SV=1
+TRINITY_DN10203_c0_g1	sp|Q9M015|Y5161_ARATH	3.58e-53	82/167(49.10)	174	Uncharacterized protein At5g01610 OS=Arabidopsis thaliana OX=3702 GN=At5g01610 PE=1 SV=1
+TRINITY_DN10278_c0_g1	sp|Q8S8Q6|TET8_ARATH	5.85e-137	185/266(69.55)	395	Tetraspanin-8 OS=Arabidopsis thaliana OX=3702 GN=TET8 PE=2 SV=1
+TRINITY_DN1032_c2_g1	sp|Q94AP3|WAT1_ARATH	3.16e-200	287/377(76.13)	563	Protein WALLS ARE THIN 1 OS=Arabidopsis thaliana OX=3702 GN=WAT1 PE=1 SV=1
+TRINITY_DN103324_c0_g1	sp|P16036|MPCP_RAT	2.29e-178	239/315(75.87)	503	Phosphate carrier protein, mitochondrial OS=Rattus norvegicus OX=10116 GN=Slc25a3 PE=1 SV=1
+TRINITY_DN10349_c0_g1	sp|P10978|POLX_TOBAC	2.03e-207	443/1152(38.45)	645	Retrovirus-related Pol polyprotein from transposon TNT 1-94 OS=Nicotiana tabacum OX=4097 PE=2 SV=1
+TRINITY_DN103582_c0_g1	sp|Q9SN12|MYB77_ARATH	6.68e-54	82/105(78.10)	184	Transcription factor MYB77 OS=Arabidopsis thaliana OX=3702 GN=MYB77 PE=1 SV=1
+TRINITY_DN15815_c0_g1	sp|P93236|ABA2_SOLLC	1.96e-21	62/120(51.67)	93	Zeaxanthin epoxidase, chloroplastic OS=Solanum lycopersicum OX=4081 PE=2 SV=1
+TRINITY_DN1586_c2_g1	sp|Q9U639|HSP7D_MANSE	2.27e-248	386/418(92.34)	696	Heat shock 70 kDa protein cognate 4 OS=Manduca sexta OX=7130 PE=2 SV=1
+TRINITY_DN15891_c0_g1	sp|B6VJS4|ROMT_VITVI	8.33e-149	203/351(57.83)	431	Trans-resveratrol di-O-methyltransferase OS=Vitis vinifera OX=29760 GN=ROMT PE=1 SV=2
+TRINITY_DN16011_c0_g1	sp|Q4TTV7|GPL_GLOAU	3.86e-39	93/255(36.47)	142	Lectizyme OS=Glossina austeni OX=7395 GN=Gpl PE=2 SV=1
+TRINITY_DN16088_c0_g2	sp|Q9SN11|CCD33_ARATH	3.82e-84	168/373(45.04)	267	Cyclin-D3-3 OS=Arabidopsis thaliana OX=3702 GN=CYCD3-3 PE=2 SV=1
+TRINITY_DN16127_c0_g1	sp|O64733|U87A2_ARATH	1.09e-128	212/456(46.49)	387	UDP-glycosyltransferase 87A2 OS=Arabidopsis thaliana OX=3702 GN=UGT87A2 PE=1 SV=1
+TRINITY_DN1623_c0_g1	sp|P84634|DCL4_ARATH	0.0	852/1618(52.66)	1576	Dicer-like protein 4 OS=Arabidopsis thaliana OX=3702 GN=DCL4 PE=1 SV=2
+TRINITY_DN162747_c0_g1	sp|P45594|CADF_DROME	3.50e-86	132/147(89.80)	262	Cofilin/actin-depolymerizing factor homolog OS=Drosophila melanogaster OX=7227 GN=tsr PE=1 SV=1
+TRINITY_DN16338_c0_g1	sp|A0A0B6VQ48|PAR1_ROSHC	7.26e-119	166/271(61.25)	348	Phenylacetaldehyde reductase OS=Rosa hybrid cultivar OX=128735 GN=PAR PE=1 SV=1
+TRINITY_DN16383_c0_g1	sp|Q9FIQ5|TRN2_ARATH	3.91e-143	192/267(71.91)	408	Protein TORNADO 2 OS=Arabidopsis thaliana OX=3702 GN=TRN2 PE=1 SV=1
+TRINITY_DN1645_c0_g1	sp|P93004|PIP27_ARATH	1.92e-162	238/283(84.10)	466	Aquaporin PIP2-7 OS=Arabidopsis thaliana OX=3702 GN=PIP2-7 PE=1 SV=2
+TRINITY_DN16558_c0_g1	sp|Q94DG6|ZIP1_ORYSJ	2.46e-128	199/340(58.53)	377	Zinc transporter 1 OS=Oryza sativa subsp. japonica OX=39947 GN=ZIP1 PE=1 SV=1
+TRINITY_DN16740_c0_g1	sp|Q8LBI9|EDL16_ARATH	1.10e-29	116/443(26.19)	126	Sugar transporter ERD6-like 16 OS=Arabidopsis thaliana OX=3702 GN=At5g18840 PE=2 SV=2
+TRINITY_DN16900_c0_g1	sp|Q01417|PM1_SOYBN	3.98e-15	44/77(57.14)	75	18 kDa seed maturation protein OS=Glycine max OX=3847 GN=GMPM1 PE=2 SV=1
+TRINITY_DN17087_c0_g1	sp|Q9C7G1|PUB45_ARATH	5.87e-29	67/122(54.92)	115	U-box domain-containing protein 45 OS=Arabidopsis thaliana OX=3702 GN=PUB45 PE=1 SV=1
+TRINITY_DN17291_c0_g1	sp|Q56VS4|FAD3C_HELAN	6.92e-49	83/137(60.58)	171	sn-2 acyl-lipid omega-3 desaturase (ferredoxin), chloroplastic OS=Helianthus annuus OX=4232 GN=FAD7 PE=1 SV=1
+TRINITY_DN17303_c0_g1	sp|O24407|IAA16_ARATH	2.29e-30	50/55(90.91)	114	Auxin-responsive protein IAA16 OS=Arabidopsis thaliana OX=3702 GN=IAA16 PE=1 SV=1
+TRINITY_DN17397_c0_g1	sp|Q9C8S6|PP16B_ARATH	9.75e-31	49/65(75.38)	109	16 kDa phloem protein 2 OS=Arabidopsis thaliana OX=3702 GN=PP16-2 PE=1 SV=1
+TRINITY_DN17525_c0_g2	sp|O16797|RL3_DROME	2.34e-251	329/400(82.25)	691	60S ribosomal protein L3 OS=Drosophila melanogaster OX=7227 GN=RpL3 PE=1 SV=3
+TRINITY_DN17705_c0_g1	sp|P79098|AMPN_BOVIN	9.38e-127	283/908(31.17)	412	Aminopeptidase N OS=Bos taurus OX=9913 GN=ANPEP PE=2 SV=4
+TRINITY_DN17745_c0_g1	sp|Q9FFF6|JOX2_ARATH	3.22e-170	230/354(64.97)	491	Jasmonate-induced oxygenase 2 OS=Arabidopsis thaliana OX=3702 GN=JOX2 PE=1 SV=1
+TRINITY_DN17795_c0_g1	sp|Q26365|ADT_DROME	1.24e-181	251/308(81.49)	515	ADP,ATP carrier protein OS=Drosophila melanogaster OX=7227 GN=sesB PE=2 SV=4
+TRINITY_DN1796_c0_g1	sp|Q56YU0|AL2C4_ARATH	6.09e-248	337/502(67.13)	694	Aldehyde dehydrogenase family 2 member C4 OS=Arabidopsis thaliana OX=3702 GN=ALDH2C4 PE=1 SV=2
+TRINITY_DN17983_c1_g1	sp|Q9LVH4|CAR4_ARATH	2.99e-76	99/167(59.28)	232	Protein C2-DOMAIN ABA-RELATED 4 OS=Arabidopsis thaliana OX=3702 GN=CAR4 PE=1 SV=1
+TRINITY_DN18012_c0_g1	sp|B4M5T7|FOSL_DROVI	2.14e-10	35/73(47.95)	68	Transcription factor kayak OS=Drosophila virilis OX=7244 GN=kay PE=3 SV=1
+TRINITY_DN10407_c0_g3	sp|Q852A1|EXPA7_ORYSJ	9.11e-145	192/229(83.84)	420	Expansin-A7 OS=Oryza sativa subsp. japonica OX=39947 GN=EXPA7 PE=2 SV=1
+TRINITY_DN1040_c1_g1	sp|Q56YA5|SGAT_ARATH	1.31e-07	26/26(100.00)	56	Serine--glyoxylate aminotransferase OS=Arabidopsis thaliana OX=3702 GN=AGT1 PE=1 SV=2
+TRINITY_DN10460_c0_g1	sp|Q8GYB1|NUD15_ARATH	4.16e-81	122/187(65.24)	250	Nudix hydrolase 15, mitochondrial OS=Arabidopsis thaliana OX=3702 GN=NUDT15 PE=1 SV=2
+TRINITY_DN105208_c0_g1	sp|P98030|COX2_CHORO	1.86e-74	118/213(55.40)	228	Cytochrome c oxidase subunit 2 OS=Choristoneura rosaceana OX=27543 GN=COII PE=3 SV=1
+TRINITY_DN18620_c0_g1	sp|Q9C8M9|SRF6_ARATH	2.48e-234	415/683(60.76)	682	Protein STRUBBELIG-RECEPTOR FAMILY 6 OS=Arabidopsis thaliana OX=3702 GN=SRF6 PE=1 SV=1
+TRINITY_DN18656_c0_g1	sp|O48716|JGB_ARATH	2.83e-93	207/449(46.10)	295	Protein JINGUBANG OS=Arabidopsis thaliana OX=3702 GN=JGB PE=1 SV=1
+TRINITY_DN186_c0_g2	sp|Q39224|SRG1_ARATH	1.79e-120	178/358(49.72)	358	Protein SRG1 OS=Arabidopsis thaliana OX=3702 GN=SRG1 PE=2 SV=1
+TRINITY_DN18952_c0_g1	sp|P14318|MP20_DROME	3.39e-64	99/174(56.90)	204	Muscle-specific protein 20 OS=Drosophila melanogaster OX=7227 GN=Mp20 PE=2 SV=2
+TRINITY_DN10591_c0_g1	sp|P25141|ADH1_PETHY	2.62e-242	324/378(85.71)	678	Alcohol dehydrogenase 1 OS=Petunia hybrida OX=4102 GN=ADH1 PE=1 SV=1
+TRINITY_DN1060_c0_g1	sp|Q8TFG1|GHT7_SCHPO	7.10e-08	45/173(26.01)	59	Probable high-affinity hexose transporter ght7 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=ght7 PE=3 SV=1
+TRINITY_DN10638_c0_g1	sp|Q9FLV4|Y5248_ARATH	0.0	540/866(62.36)	1053	G-type lectin S-receptor-like serine/threonine-protein kinase At5g24080 OS=Arabidopsis thaliana OX=3702 GN=At5g24080 PE=2 SV=1
+TRINITY_DN10714_c0_g1	sp|Q0WUU6|PLT4_ARATH	1.62e-247	369/501(73.65)	697	Probable polyol transporter 4 OS=Arabidopsis thaliana OX=3702 GN=PLT4 PE=2 SV=1
+TRINITY_DN19186_c1_g1	sp|O50001|PRU1_PRUAR	2.33e-52	81/159(50.94)	171	Major allergen Pru ar 1 OS=Prunus armeniaca OX=36596 PE=1 SV=1
+TRINITY_DN193_c0_g2	sp|Q7Y1Z0|CHI5_ORYSJ	3.44e-110	167/274(60.95)	325	Chitinase 5 OS=Oryza sativa subsp. japonica OX=39947 GN=Cht5 PE=2 SV=1
+TRINITY_DN19425_c0_g1	sp|Q9SLN8|DBR_TOBAC	2.65e-25	47/69(68.12)	100	2-alkenal reductase (NADP(+)-dependent) OS=Nicotiana tabacum OX=4097 GN=DBR PE=1 SV=1
+TRINITY_DN19448_c0_g2	sp|Q41050|OEP16_PEA	7.51e-68	104/141(73.76)	207	Outer envelope pore protein 16, chloroplastic OS=Pisum sativum OX=3888 GN=OEP16 PE=1 SV=1
+TRINITY_DN10769_c0_g1	sp|Q9FMW4|GEML8_ARATH	8.44e-60	100/208(48.08)	196	Putative GEM-like protein 8 OS=Arabidopsis thaliana OX=3702 GN=At5g23370 PE=3 SV=1
+TRINITY_DN10786_c1_g1	sp|P11670|PRB1_TOBAC	4.82e-68	94/152(61.84)	213	Basic form of pathogenesis-related protein 1 OS=Nicotiana tabacum OX=4097 PE=3 SV=1
+TRINITY_DN108189_c0_g1	sp|Q5NVR2|MDHM_PONAB	1.17e-152	227/335(67.76)	439	Malate dehydrogenase, mitochondrial OS=Pongo abelii OX=9601 GN=MDH2 PE=2 SV=1
+TRINITY_DN10830_c0_g1	sp|Q9SF15|PUB24_ARATH	3.02e-07	32/72(44.44)	58	E3 ubiquitin-protein ligase PUB24 OS=Arabidopsis thaliana OX=3702 GN=PUB24 PE=1 SV=1
+TRINITY_DN10842_c0_g1	sp|Q9U639|HSP7D_MANSE	0.0	606/652(92.94)	1135	Heat shock 70 kDa protein cognate 4 OS=Manduca sexta OX=7130 PE=2 SV=1
+TRINITY_DN19572_c0_g1	sp|Q8K1T0|TMPS3_MOUSE	1.50e-47	95/236(40.25)	170	Transmembrane protease serine 3 OS=Mus musculus OX=10090 GN=Tmprss3 PE=1 SV=2
+TRINITY_DN19640_c0_g1	sp|P14318|MP20_DROME	2.01e-85	129/184(70.11)	255	Muscle-specific protein 20 OS=Drosophila melanogaster OX=7227 GN=Mp20 PE=2 SV=2
+TRINITY_DN19679_c1_g1	sp|Q8M0K7|CYB_SAMRI	2.22e-83	147/294(50.00)	261	Cytochrome b OS=Samia ricini OX=63990 GN=MT-CYB PE=3 SV=1
+TRINITY_DN1967_c0_g1	sp|Q40143|CYSP3_SOLLC	8.48e-125	180/230(78.26)	372	Cysteine proteinase 3 OS=Solanum lycopersicum OX=4081 GN=CYP-3 PE=2 SV=1
+TRINITY_DN19789_c0_g1	sp|P0DPT0|VEST1_VESTR	4.20e-31	74/233(31.76)	122	Phospholipase A1 VesT1.02 OS=Vespa tropica OX=7450 PE=1 SV=1
+TRINITY_DN19932_c0_g1	sp|F4K6B8|RGI4_ARATH	5.78e-116	241/475(50.74)	392	Leucine-rich repeat receptor-like serine/threonine-protein kinase RGI4 OS=Arabidopsis thaliana OX=3702 GN=RGI4 PE=1 SV=1
+TRINITY_DN1996_c0_g2	sp|Q9SIT1|TMK3_ARATH	4.09e-220	439/944(46.50)	665	Receptor-like kinase TMK3 OS=Arabidopsis thaliana OX=3702 GN=TMK3 PE=1 SV=1
+TRINITY_DN19988_c0_g1	sp|Q7SIG2|CTR1_SOLIN	1.94e-86	121/217(55.76)	262	Chymotrypsin-1 OS=Solenopsis invicta OX=13686 PE=1 SV=1
+TRINITY_DN199997_c0_g1	sp|Q9V5Z7|AQP_DROME	5.03e-32	79/233(33.91)	123	Aquaporin OS=Drosophila melanogaster OX=7227 GN=Drip PE=2 SV=2
+TRINITY_DN10978_c0_g1	sp|P48534|APX1_PEA	1.62e-132	187/226(82.74)	389	L-ascorbate peroxidase, cytosolic OS=Pisum sativum OX=3888 GN=APX1 PE=1 SV=2
+TRINITY_DN10992_c0_g1	sp|A0A0B4KZX8|C87D1_MAELA	6.02e-154	214/462(46.32)	454	Beta-amyrin 16-alpha-hydroxylase CYP87D16 OS=Maesa lanceolata OX=992730 GN=CYP87D16 PE=1 SV=1
+TRINITY_DN10997_c0_g1	sp|O82243|GH39_ARATH	4.50e-274	401/601(66.72)	771	Putative indole-3-acetic acid-amido synthetase GH3.9 OS=Arabidopsis thaliana OX=3702 GN=GH3.9 PE=2 SV=1
+TRINITY_DN11000_c0_g1	sp|Q3E6Y3|Y1869_ARATH	4.50e-105	159/285(55.79)	318	Uncharacterized protein At1g28695 OS=Arabidopsis thaliana OX=3702 GN=At1g28695 PE=2 SV=1
+TRINITY_DN20139_c0_g1	sp|P46688|GASA2_ARATH	4.01e-24	39/61(63.93)	96	Gibberellin-regulated protein 2 OS=Arabidopsis thaliana OX=3702 GN=GASA2 PE=2 SV=1
+TRINITY_DN2035_c2_g1	sp|Q1HPK6|EF2_BOMMO	0.0	767/844(90.88)	1571	Translation elongation factor 2 OS=Bombyx mori OX=7091 GN=tef2 PE=1 SV=1
+TRINITY_DN20637_c0_g1	sp|Q9XG83|G2OX_PHACN	8.59e-144	205/334(61.38)	417	Gibberellin 2-beta-dioxygenase OS=Phaseolus coccineus OX=3886 GN=GA2OX1 PE=2 SV=1
+TRINITY_DN11120_c0_g1	sp|Q9LT27|YCED1_ARATH	4.44e-96	154/251(61.35)	298	Large ribosomal RNA subunit accumulation protein YCED homolog 1, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=At3g19810 PE=2 SV=1
+TRINITY_DN11226_c0_g1	sp|A4XES9|CARDI_NOVAD	1.78e-28	115/463(24.84)	122	8'-apo-carotenoid 13,14-cleaving dioxygenase OS=Novosphingobium aromaticivorans (strain ATCC 700278 / DSM 12444 / CCUG 56034 / CIP 105152 / NBRC 16084 / F199) OX=279238 GN=Saro_3580 PE=1 SV=1
+TRINITY_DN20713_c0_g2	sp|Q40746|NIP11_ORYSJ	6.66e-130	182/247(73.68)	379	Aquaporin NIP1-1 OS=Oryza sativa subsp. japonica OX=39947 GN=NIP1-1 PE=2 SV=1
+TRINITY_DN207562_c0_g1	sp|O16797|RL3_DROME	4.36e-259	341/400(85.25)	711	60S ribosomal protein L3 OS=Drosophila melanogaster OX=7227 GN=RpL3 PE=1 SV=3
+TRINITY_DN20819_c0_g1	sp|Q9LM66|XCP2_ARATH	4.02e-184	252/355(70.99)	517	Cysteine protease XCP2 OS=Arabidopsis thaliana OX=3702 GN=XCP2 PE=1 SV=2
+TRINITY_DN20937_c0_g1	sp|Q84JL3|SINA3_ARATH	1.82e-171	219/265(82.64)	486	E3 ubiquitin-protein ligase SINAT3 OS=Arabidopsis thaliana OX=3702 GN=SINAT3 PE=1 SV=1
+TRINITY_DN2106_c1_g1	sp|Q8LAS8|SFGH_ARATH	1.60e-167	221/279(79.21)	472	S-formylglutathione hydrolase OS=Arabidopsis thaliana OX=3702 GN=SFGH PE=1 SV=2
+TRINITY_DN21080_c0_g1	sp|Q9SQR3|D14_ARATH	1.19e-76	113/264(42.80)	243	Strigolactone esterase D14 OS=Arabidopsis thaliana OX=3702 GN=D14 PE=1 SV=1
+TRINITY_DN2118_c0_g1	sp|Q9ZNQ7|RCI2A_ARATH	5.62e-24	41/52(78.85)	94	Hydrophobic protein RCI2A OS=Arabidopsis thaliana OX=3702 GN=RCI2A PE=2 SV=1
+TRINITY_DN11282_c0_g1	sp|Q9LPV5|NRT25_ARATH	1.41e-187	267/392(68.11)	544	High affinity nitrate transporter 2.5 OS=Arabidopsis thaliana OX=3702 GN=NRT2.5 PE=1 SV=1
+TRINITY_DN11360_c0_g2	sp|Q9LY71|CKX6_ARATH	5.43e-246	343/515(66.60)	698	Cytokinin dehydrogenase 6 OS=Arabidopsis thaliana OX=3702 GN=CKX6 PE=2 SV=2
+TRINITY_DN212916_c0_g1	sp|Q4GXU6|RS4_CARGR	3.05e-176	240/259(92.66)	489	40S ribosomal protein S4 OS=Carabus granulatus OX=118799 GN=RpS4 PE=2 SV=1
+TRINITY_DN21428_c0_g1	sp|Q9SAH7|WRK40_ARATH	3.47e-45	114/305(37.38)	162	Probable WRKY transcription factor 40 OS=Arabidopsis thaliana OX=3702 GN=WRKY40 PE=1 SV=1
+TRINITY_DN2145_c0_g1	sp|A7R385|CSPLC_VITVI	2.97e-108	168/204(82.35)	321	CASP-like protein 2B1 OS=Vitis vinifera OX=29760 GN=GSVIVT00013502001 PE=2 SV=1
+TRINITY_DN21563_c0_g1	sp|P32122|ARRH_LOCMI	7.35e-211	297/397(74.81)	595	Arrestin homolog OS=Locusta migratoria OX=7004 PE=2 SV=1
+TRINITY_DN21574_c0_g1	sp|P92963|RAB1C_ARATH	1.03e-143	202/211(95.73)	411	Ras-related protein RABB1c OS=Arabidopsis thaliana OX=3702 GN=RABB1C PE=1 SV=1
+TRINITY_DN21592_c0_g1	sp|Q93XK2|STSYN_PEA	4.36e-81	124/202(61.39)	264	Stachyose synthase OS=Pisum sativum OX=3888 GN=STS1 PE=1 SV=1
+TRINITY_DN216404_c0_g1	sp|Q9W1C9|PEB3_DROME	4.09e-41	70/126(55.56)	139	Ejaculatory bulb-specific protein 3 OS=Drosophila melanogaster OX=7227 GN=EbpIII PE=2 SV=2
+TRINITY_DN2171_c0_g1	sp|P52885|SAR1_TOBAC	6.13e-23	45/53(84.91)	101	GTP-binding protein SAR1 OS=Nicotiana tabacum OX=4097 GN=SAR1 PE=2 SV=1
+TRINITY_DN11475_c0_g1	sp|Q9SXB4|Y1130_ARATH	2.08e-180	297/698(42.55)	538	G-type lectin S-receptor-like serine/threonine-protein kinase At1g11300 OS=Arabidopsis thaliana OX=3702 GN=At1g11300 PE=2 SV=1
+TRINITY_DN11508_c0_g1	sp|K4CJJ1|NCED2_SOLLC	3.59e-316	430/587(73.25)	875	9-cis-epoxycarotenoid dioxygenase NCED2, chloroplastic OS=Solanum lycopersicum OX=4081 GN=NCED2 PE=2 SV=1
+TRINITY_DN11552_c0_g1	sp|Q9FKS4|ATR_ARATH	0.0	1595/2631(60.62)	3025	Serine/threonine-protein kinase ATR OS=Arabidopsis thaliana OX=3702 GN=ATR PE=2 SV=2
+TRINITY_DN11575_c0_g2	sp|Q38879|TRXH2_ARATH	6.45e-43	61/107(57.01)	142	Thioredoxin H2 OS=Arabidopsis thaliana OX=3702 GN=TRX2 PE=1 SV=2
+TRINITY_DN11583_c0_g1	sp|Q964T2|CP9E2_BLAGE	1.09e-126	221/534(41.39)	394	Cytochrome P450 9e2 OS=Blattella germanica OX=6973 GN=CYP9E2 PE=2 SV=1
+TRINITY_DN11603_c0_g1	sp|P80022|RNLE_SOLLC	4.60e-73	98/142(69.01)	228	Extracellular ribonuclease LE OS=Solanum lycopersicum OX=4081 PE=1 SV=2

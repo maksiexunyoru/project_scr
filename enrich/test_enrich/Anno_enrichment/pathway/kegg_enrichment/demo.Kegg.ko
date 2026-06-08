@@ -1,0 +1,264 @@
+#Gene_id	KO|e_value|Database_Genes|Anno
+TRINITY_DN21807_c0_g2	K01373|1.70e-84|adu:107493029|(RefSeq) LOW QUALITY PROTEIN: cysteine proteinase 15A; K01373 cathepsin F [EC:3.4.22.41]
+TRINITY_DN2221_c0_g1	K14486|5.27e-158|vvi:100254074|(RefSeq) auxin response factor 5; K14486 auxin response factor
+TRINITY_DN11689_c0_g1	K14505|5.84e-174|sind:105177586|(RefSeq) cyclin-D3-3; K14505 cyclin D3, plant
+TRINITY_DN11731_c0_g1	K01807|1.39e-20|nnu:104595031|(RefSeq) probable ribose-5-phosphate isomerase 2; K01807 ribose 5-phosphate isomerase A [EC:5.3.1.6]
+TRINITY_DN2227_c0_g1	K01490|4.85e-154|sind:105168155|(RefSeq) AMP deaminase; K01490 AMP deaminase [EC:3.5.4.6]
+TRINITY_DN2248_c0_g1	K12271|3.05e-150|cic:CICLE_v10028628mg|(RefSeq) hypothetical protein; K12271 signal recognition particle 43 kDa protein
+TRINITY_DN2281_c0_g1	K23232|2.70e-206|sind:105176373|(RefSeq) 8-hydroxygeraniol dehydrogenase; K23232 8-hydroxygeraniol dehydrogenase [EC:1.1.1.324]
+TRINITY_DN11841_c0_g2	K03320|1.42e-216|sind:105176088|(RefSeq) ammonium transporter 3 member 3-like; K03320 ammonium transporter, Amt family
+TRINITY_DN11927_c0_g1	K16818|1.62e-39|bvg:104905266|(RefSeq) phospholipase A(1) DAD1, chloroplastic; K16818 phospholipase A1 [EC:3.1.1.32]
+TRINITY_DN23174_c0_g1	K02183|3.97e-43|pda:103722132|(RefSeq) calmodulin-7-like; K02183 calmodulin
+TRINITY_DN23438_c0_g3	K17098|2.66e-95|gmx:100796623|(RefSeq) annexin D4-like; K17098 annexin D
+TRINITY_DN2352_c0_g1	K13418|1.64e-146|smo:SELMODRAFT_85471|(RefSeq) hypothetical protein; K13418 somatic embryogenesis receptor kinase 1 [EC:2.7.11.1]
+TRINITY_DN2356_c0_g1	K03283|6.21e-308|sot:102595219|(RefSeq) heat shock cognate 70 kDa protein-like; K03283 heat shock 70kDa protein 1/2/6/8
+TRINITY_DN2373_c0_g1	K00943|5.51e-140|sind:105176272|(RefSeq) thymidylate kinase isoform X1; K00943 dTMP kinase [EC:2.7.4.9]
+TRINITY_DN2403_c0_g1	K01867|1.84e-131|sind:105173095|(RefSeq) tryptophan--tRNA ligase, chloroplastic/mitochondrial isoform X1; K01867 tryptophanyl-tRNA synthetase [EC:6.1.1.2]
+TRINITY_DN24576_c0_g1	K01057|2.06e-156|sind:105160298|(RefSeq) probable 6-phosphogluconolactonase 4, chloroplastic; K01057 6-phosphogluconolactonase [EC:3.1.1.31]
+TRINITY_DN12102_c1_g1	K14999|2.13e-57|pxb:103942693|(RefSeq) cytochrome P450 6k1-like; K14999 cytochrome P450 family 6 [EC:1.14.-.-]
+TRINITY_DN2479_c0_g1	K03404|1.54e-306|sind:105163649|(RefSeq) magnesium-chelatase subunit ChlD, chloroplastic; K03404 magnesium chelatase subunit D [EC:6.6.1.1]
+TRINITY_DN2583_c0_g1	K09338|2.75e-42|sind:105177852|(RefSeq) homeobox-leucine zipper protein HAT22-like; K09338 homeobox-leucine zipper protein
+TRINITY_DN2724_c0_g1	K20856|1.57e-147|pda:103697780|(RefSeq) uncharacterized protein LOC103697780 isoform X1; K20856 beta-1,6-galactosyltransferase [EC:2.4.1.-]
+TRINITY_DN2746_c0_g1	K21989|5.11e-53|jcu:105650086|(RefSeq) calcium permeable stress-gated cation channel 1; K21989 calcium permeable stress-gated cation channel
+TRINITY_DN2774_c0_g1	K00759|1.29e-104|sind:105164292|(RefSeq) adenine phosphoribosyltransferase 4; K00759 adenine phosphoribosyltransferase [EC:2.4.2.7]
+TRINITY_DN2775_c1_g1	K12309|2.93e-272|ath:AT3G52840|(RefSeq) beta-galactosidase 2; K12309 beta-galactosidase [EC:3.2.1.23]
+TRINITY_DN2788_c0_g1	K01728|8.61e-173|sind:105161432|(RefSeq) probable pectate lyase 4; K01728 pectate lyase [EC:4.2.2.2]
+TRINITY_DN279_c1_g1	|5.65e-176|dosa:Os02t0777400-01|(RAP-DB) Similar to ER (ERECTA); transmembrane receptor protein kinase.
+TRINITY_DN2804_c0_g1	K00218|5.21e-229|cic:CICLE_v10008520mg|(RefSeq) hypothetical protein; K00218 protochlorophyllide reductase [EC:1.3.1.33]
+TRINITY_DN28070_c0_g1	K01637|0.0|sind:105178507|(RefSeq) isocitrate lyase; K01637 isocitrate lyase [EC:4.1.3.1]
+TRINITY_DN2853_c0_g1	K06630|3.39e-40|vvi:100256016|(RefSeq) 14-3-3-like protein GF14 kappa; K06630 14-3-3 protein epsilon
+TRINITY_DN29509_c0_g1	K14833|1.27e-07|csl:COCSUDRAFT_46926|(RefSeq) hypothetical protein; K14833 nucleolar complex protein 2
+TRINITY_DN29554_c0_g1	K13448|2.12e-07|ath:AT3G51920|(RefSeq) calmodulin 9; K13448 calcium-binding protein CML
+TRINITY_DN29727_c0_g1	K01535|1.12e-185|sind:105155707|(RefSeq) plasma membrane ATPase 4; K01535 H+-transporting ATPase [EC:7.1.2.1]
+TRINITY_DN29877_c0_g1	K03231|9.79e-254|csl:COCSUDRAFT_27513|(RefSeq) translation elongation factor; K03231 elongation factor 1-alpha
+TRINITY_DN29877_c0_g2	K03231|1.89e-253|gsl:Gasu_19840|(RefSeq) elongation factor EF-1 alpha subunit; K03231 elongation factor 1-alpha
+TRINITY_DN29877_c0_g3	K03231|5.97e-251|cme:CYME_CMH226C|(RefSeq) eukaryotic translation elongation factor 1 alpha; K03231 elongation factor 1-alpha
+TRINITY_DN3017_c0_g2	K20000|2.20e-275|sind:11452506|(RefSeq) maturase K; K20000 maturase K
+TRINITY_DN30553_c0_g1	K05953|3.60e-161|sind:105172429|(RefSeq) nicotianamine synthase-like; K05953 nicotianamine synthase [EC:2.5.1.43]
+TRINITY_DN31629_c0_g2	K07374|2.74e-299|fve:101296022|(RefSeq) tubulin alpha-2 chain-like; K07374 tubulin alpha
+TRINITY_DN31629_c1_g1	K07374|1.38e-299|gra:105795157|(RefSeq) tubulin alpha-4 chain; K07374 tubulin alpha
+TRINITY_DN31674_c0_g1	K01183|6.61e-46|egr:104437159|(RefSeq) chitinase-3-like protein 1; K01183 chitinase [EC:3.2.1.14]
+TRINITY_DN32247_c0_g1	K14182|1.01e-168|sly:101264374|(RefSeq) viridiflorene synthase; K14182 vetispiradiene synthase [EC:4.2.3.21]
+TRINITY_DN3230_c0_g1	K17686|0.0|sind:105164107|(RefSeq) probable copper-transporting ATPase HMA5; K17686 P-type Cu+ transporter [EC:7.2.2.8]
+TRINITY_DN3230_c0_g2	K17686|0.0|sind:105164107|(RefSeq) probable copper-transporting ATPase HMA5; K17686 P-type Cu+ transporter [EC:7.2.2.8]
+TRINITY_DN3256_c0_g1	K13412|1.52e-217|sind:105158395|(RefSeq) calcium-dependent protein kinase 1; K13412 calcium-dependent protein kinase [EC:2.7.11.1]
+TRINITY_DN32714_c0_g1	K10534|0.0|sind:105176500|(RefSeq) nitrate reductase [NADH] 2; K10534 nitrate reductase (NAD(P)H) [EC:1.7.1.3]
+TRINITY_DN3272_c0_g1	K06911|1.90e-80|sind:105158692|(RefSeq) pirin-like protein; K06911 quercetin 2,3-dioxygenase [EC:1.13.11.24]
+TRINITY_DN12216_c0_g1	K01792|2.59e-206|sind:105173361|(RefSeq) putative glucose-6-phosphate 1-epimerase; K01792 glucose-6-phosphate 1-epimerase [EC:5.1.3.15]
+TRINITY_DN3301_c0_g1	K15032|2.75e-118|sind:105175752|(RefSeq) transcription termination factor MTEF1, chloroplastic; K15032 mTERF domain-containing protein, mitochondrial
+TRINITY_DN34207_c0_g2	K02977|1.85e-85|sot:102577606|(RefSeq) putative ubiquitin extension protein; K02977 ubiquitin-small subunit ribosomal protein S27Ae
+TRINITY_DN34484_c0_g1	K00475|5.42e-66|bvg:104905116|(RefSeq) flavanone 3-dioxygenase; K00475 naringenin 3-dioxygenase [EC:1.14.11.9]
+TRINITY_DN3477_c0_g1	K09955|0.0|sind:105163554|(RefSeq) uncharacterized protein LOC105163554; K09955 uncharacterized protein
+TRINITY_DN35157_c0_g1	K12373|1.78e-76|sita:101762979|(RefSeq) beta-hexosaminidase 2; K12373 hexosaminidase [EC:3.2.1.52]
+TRINITY_DN35195_c0_g1	K03233|1.95e-70|bvg:104901036|(RefSeq) elongation factor 1-gamma; K03233 elongation factor 1-gamma
+TRINITY_DN35519_c0_g2	K17987|7.53e-10|cic:CICLE_v10024152mg|(RefSeq) hypothetical protein; K17987 next to BRCA1 gene 1 protein
+TRINITY_DN35766_c0_g2	K05933|7.55e-29|sind:105175306|(RefSeq) 1-aminocyclopropane-1-carboxylate oxidase; K05933 aminocyclopropanecarboxylate oxidase [EC:1.14.17.4]
+TRINITY_DN359_c0_g2	K17991|1.37e-96|sind:105156208|(RefSeq) probable peroxygenase 4; K17991 peroxygenase [EC:1.11.2.3]
+TRINITY_DN3603_c0_g1	K13783|2.55e-307|sind:105160601|(RefSeq) putative glycerol-3-phosphate transporter 1; K13783 MFS transporter, OPA family, solute carrier family 37 (glycerol-3-phosphate transporter), member 1/2
+TRINITY_DN3605_c0_g2	K01859|1.22e-13|rcu:8264259|(RefSeq) chalcone--flavanone isomerase; K01859 chalcone isomerase [EC:5.5.1.6]
+TRINITY_DN36352_c0_g1	K14638|0.0|sind:105155943|(RefSeq) protein NRT1/ PTR FAMILY 7.3; K14638 solute carrier family 15 (peptide/histidine transporter), member 3/4
+TRINITY_DN3669_c0_g1	K00695|0.0|sind:105173722|(RefSeq) sucrose synthase; K00695 sucrose synthase [EC:2.4.1.13]
+TRINITY_DN366_c1_g1	K08360|1.86e-71|sind:105177742|(RefSeq) probable transmembrane ascorbate ferrireductase 2; K08360 transmembrane ascorbate-dependent reductase [EC:7.2.1.3]
+TRINITY_DN3725_c0_g2	K10870|2.32e-165|sind:105171202|(RefSeq) DNA repair protein RAD51 homolog 3; K10870 RAD51-like protein 2
+TRINITY_DN37323_c0_g1	K08241|4.44e-96|rcu:8275761|(RefSeq) probable jasmonic acid carboxyl methyltransferase 2; K08241 jasmonate O-methyltransferase [EC:2.1.1.141]
+TRINITY_DN38002_c0_g2	K12823|2.73e-185|bdi:100832027|(RefSeq) DEAD-box ATP-dependent RNA helicase 30; K12823 ATP-dependent RNA helicase DDX5/DBP2 [EC:3.6.4.13]
+TRINITY_DN3820_c0_g1	K15441|4.16e-27|sind:105161661|(RefSeq) tRNA-specific adenosine deaminase 2; K15441 tRNA-specific adenosine deaminase 2 [EC:3.5.4.-]
+TRINITY_DN3840_c0_g1	K01369|7.87e-154|sind:105155454|(RefSeq) vacuolar-processing enzyme precursor; K01369 legumain [EC:3.4.22.34]
+TRINITY_DN3917_c1_g1	K22596|5.74e-26|zma:103632484|(RefSeq) uncharacterized protein LOC103632484; K22596 gamma-glutamylcyclotransferase, plant [EC:4.3.2.9]
+TRINITY_DN3949_c0_g1	K08150|2.15e-74|cit:102619380|(RefSeq) inositol transporter 1 isoform X1; K08150 MFS transporter, SP family, solute carrier family 2 (myo-inositol transporter), member 13
+TRINITY_DN39920_c0_g1	K00825|4.25e-73|csl:COCSUDRAFT_44586|(RefSeq) PLP-dependent transferase; K00825 kynurenine/2-aminoadipate aminotransferase [EC:2.6.1.39]
+TRINITY_DN4031_c0_g1	K01595|0.0|sind:105156431|(RefSeq) phosphoenolpyruvate carboxylase 4; K01595 phosphoenolpyruvate carboxylase [EC:4.1.1.31]
+TRINITY_DN4047_c0_g1	K00640|1.15e-174|sind:105173601|(RefSeq) serine acetyltransferase 5-like; K00640 serine O-acetyltransferase [EC:2.3.1.30]
+TRINITY_DN4122_c0_g1	K09874|2.81e-149|sind:105177253|(RefSeq) aquaporin NIP2-1-like isoform X2; K09874 aquaporin NIP
+TRINITY_DN12388_c0_g1	K19327|0.0|sind:105157719|(RefSeq) anoctamin-like protein At1g73020; K19327 anoctamin-10
+TRINITY_DN12496_c1_g1	K02155|3.80e-48|dosa:Os11t0169900-01|(RAP-DB) Similar to Vacuolar ATP synthase 16 kDa proteolipid subunit (EC 3.6.3.14) (V- ATPase 16 kDa proteolipid subunit) (Fragment).; K02155 V-type H+-transporting ATPase 16kDa proteolipid subunit
+TRINITY_DN42081_c1_g1	K02128|4.88e-24|ccp:ChcroMp11|(RefSeq) ATP synthase F0 subunit 9; K02128 F-type H+-transporting ATPase subunit c
+TRINITY_DN4258_c0_g1	K01749|8.62e-230|sind:105176519|(RefSeq) porphobilinogen deaminase, chloroplastic; K01749 hydroxymethylbilane synthase [EC:2.5.1.61]
+TRINITY_DN4327_c0_g1	K19995|8.57e-131|sind:105165130|(RefSeq) secretory carrier-associated membrane protein 4-like; K19995 secretory carrier-associated membrane protein
+TRINITY_DN4460_c0_g1	K08235|9.47e-186|sind:105178525|(RefSeq) xyloglucan endotransglucosylase/hydrolase protein 9; K08235 xyloglucan:xyloglucosyl transferase [EC:2.4.1.207]
+TRINITY_DN4471_c0_g2	K08912|3.67e-46|cmo:103484386|(RefSeq) chlorophyll a-b binding protein of LHCII type 1; K08912 light-harvesting complex II chlorophyll a/b binding protein 1
+TRINITY_DN45009_c0_g1	K04097|5.07e-25|mpp:MICPUCDRAFT_26627|(RefSeq) hypothetical protein; K04097 prostaglandin-H2 D-isomerase / glutathione transferase [EC:2.5.1.18]
+TRINITY_DN45234_c0_g3	K02938|9.78e-138|ccp:CHC_T00002156001|(RefSeq) hypothetical protein; K02938 large subunit ribosomal protein L8e
+TRINITY_DN4531_c0_g1	K03671|1.91e-18|sind:105159310|(RefSeq) thioredoxin H-type 1-like; K03671 thioredoxin 1
+TRINITY_DN45340_c0_g1	K09285|6.42e-06|obr:102701992|(RefSeq) AP2-like ethylene-responsive transcription factor AIL1; K09285 AP2-like factor, ANT lineage
+TRINITY_DN4535_c0_g1	K01535|0.0|sind:105162838|(RefSeq) plasma membrane ATPase 4 isoform X2; K01535 H+-transporting ATPase [EC:7.1.2.1]
+TRINITY_DN4548_c0_g2	K03671|3.90e-78|sind:105165382|(RefSeq) uncharacterized protein LOC105165382; K03671 thioredoxin 1
+TRINITY_DN45578_c0_g1	K01051|5.04e-245|sind:105173729|(RefSeq) pectinesterase; K01051 pectinesterase [EC:3.1.1.11]
+TRINITY_DN4564_c1_g1	K07374|7.60e-275|sind:105177235|(RefSeq) tubulin alpha chain; K07374 tubulin alpha
+TRINITY_DN4643_c1_g1	K13989|2.44e-118|gmx:100780491|(RefSeq) derlin-1.1; K13989 Derlin-2/3
+TRINITY_DN46494_c0_g1	K11975|1.46e-79|egr:104445154|(RefSeq) probable E3 ubiquitin-protein ligase RNF144A-B isoform X1; K11975 E3 ubiquitin-protein ligase RNF144 [EC:2.3.2.31]
+TRINITY_DN4784_c0_g2	K01535|1.24e-168|sind:105162838|(RefSeq) plasma membrane ATPase 4 isoform X2; K01535 H+-transporting ATPase [EC:7.1.2.1]
+TRINITY_DN4839_c0_g1	K12462|1.50e-29|cic:CICLE_v10021950mg|(RefSeq) hypothetical protein; K12462 Rho GDP-dissociation inhibitor
+TRINITY_DN4852_c0_g1	K01807|8.41e-16|nnu:104595031|(RefSeq) probable ribose-5-phosphate isomerase 2; K01807 ribose 5-phosphate isomerase A [EC:5.3.1.6]
+TRINITY_DN5036_c0_g2	K02693|1.89e-07|sind:105163484|(RefSeq) photosystem I reaction center subunit IV B, chloroplastic; K02693 photosystem I subunit IV
+TRINITY_DN5057_c1_g1	K14379|2.37e-152|cam:101488540|(RefSeq) purple acid phosphatase 8; K14379 tartrate-resistant acid phosphatase type 5 [EC:3.1.3.2]
+TRINITY_DN511_c0_g1	K13464|8.58e-40|sind:105157820|(RefSeq) protein TIFY 10B-like; K13464 jasmonate ZIM domain-containing protein
+TRINITY_DN5138_c0_g1	K09286|2.58e-65|sind:105155543|(RefSeq) ethylene-responsive transcription factor ERF011-like; K09286 EREBP-like factor
+TRINITY_DN5171_c0_g1	K21483|6.21e-133|sind:105179063|(RefSeq) salicylate carboxymethyltransferase; K21483 salicylate 1-O-methyltransferase [EC:2.1.1.274]
+TRINITY_DN12693_c2_g2	K10355|6.23e-240|osa:4352927|(RefSeq) actin-1-like; K10355 actin, other eukaryote
+TRINITY_DN5286_c0_g1	K08914|8.54e-50|sind:105174772|(RefSeq) chlorophyll a-b binding protein 13, chloroplastic; K08914 light-harvesting complex II chlorophyll a/b binding protein 3
+TRINITY_DN5295_c0_g1	K17098|1.04e-100|sind:105169626|(RefSeq) annexin D3; K17098 annexin D
+TRINITY_DN53273_c0_g2	K05278|4.07e-68|vvi:100267819|(RefSeq) flavonol synthase/flavanone 3-hydroxylase; K05278 flavonol synthase [EC:1.14.20.6]
+TRINITY_DN5354_c0_g1	K23094|6.81e-141|sind:105169249|(RefSeq) 2-carboxy-1,4-naphthoquinone phytyltransferase, chloroplastic; K23094 2-carboxy-1,4-naphthoquinone phytyltransferase [EC:2.5.1.130]
+TRINITY_DN5367_c0_g1	K05681|1.90e-37|aip:107630942|(RefSeq) ABC transporter G family member 5; K05681 ATP-binding cassette, subfamily G (WHITE), member 2
+TRINITY_DN5387_c0_g2	K06617|0.0|sind:105177104|(RefSeq) galactinol--sucrose galactosyltransferase; K06617 raffinose synthase [EC:2.4.1.82]
+TRINITY_DN5403_c1_g1	K13510|9.93e-192|sind:105166172|(RefSeq) lysophospholipid acyltransferase LPEAT1 isoform X1; K13510 lysophosphatidylcholine acyltransferase / lyso-PAF acetyltransferase [EC:2.3.1.67]
+TRINITY_DN5427_c0_g1	K18819|9.43e-180|sly:100316891|(RefSeq) galactinol synthase 2; K18819 inositol 3-alpha-galactosyltransferase [EC:2.4.1.123]
+TRINITY_DN5460_c0_g1	K11420|0.0|sind:105177488|(RefSeq) histone-lysine N-methyltransferase, H3 lysine-9 specific SUVH4; K11420 [histone H3]-lysine9 N-trimethyltransferase EHMT [EC:2.1.1.355]
+TRINITY_DN55419_c0_g1	K10717|5.23e-27|vra:106758094|(RefSeq) cytokinin hydroxylase-like; K10717 cytokinin trans-hydroxylase
+TRINITY_DN554_c0_g1	K14497|3.54e-166|sind:105161886|(RefSeq) probable protein phosphatase 2C 50; K14497 protein phosphatase 2C [EC:3.1.3.16]
+TRINITY_DN56684_c0_g2	K01823|4.18e-161|sind:105166860|(RefSeq) isopentenyl-diphosphate Delta-isomerase I; K01823 isopentenyl-diphosphate Delta-isomerase [EC:5.3.3.2]
+TRINITY_DN5671_c0_g1	K01535|0.0|sind:105164940|(RefSeq) plasma membrane ATPase 4-like; K01535 H+-transporting ATPase [EC:7.1.2.1]
+TRINITY_DN5682_c0_g2	K09286|7.44e-98|sind:105160657|(RefSeq) LOW QUALITY PROTEIN: ethylene-responsive transcription factor 2-like; K09286 EREBP-like factor
+TRINITY_DN5741_c0_g1	K03327|1.44e-268|sind:105176980|(RefSeq) protein DETOXIFICATION 18-like; K03327 multidrug resistance protein, MATE family
+TRINITY_DN5742_c0_g1	K20603|1.18e-225|sind:105161887|(RefSeq) mitogen-activated protein kinase kinase 2; K20603 mitogen-activated protein kinase kinase 2 [EC:2.7.12.2]
+TRINITY_DN5843_c0_g1	K13464|6.32e-51|sind:105161945|(RefSeq) protein TIFY 10a-like; K13464 jasmonate ZIM domain-containing protein
+TRINITY_DN5851_c0_g2	K14484|9.22e-134|sind:105171637|(RefSeq) auxin-responsive protein IAA14; K14484 auxin-responsive protein IAA
+TRINITY_DN5851_c2_g1	K13425|2.10e-12|vra:106773888|(RefSeq) WRKY transcription factor 22; K13425 WRKY transcription factor 22
+TRINITY_DN5866_c0_g1	K14497|2.51e-166|sind:105163885|(RefSeq) probable protein phosphatase 2C 24; K14497 protein phosphatase 2C [EC:3.1.3.16]
+TRINITY_DN5900_c0_g1	K12447|1.27e-183|thj:104808371|(RefSeq) uncharacterized protein LOC104808371; K12447 UDP-sugar pyrophosphorylase [EC:2.7.7.64]
+TRINITY_DN5924_c0_g1	K00432|2.85e-127|sind:105164488|(RefSeq) phospholipid hydroperoxide glutathione peroxidase 1, chloroplastic; K00432 glutathione peroxidase [EC:1.11.1.9]
+TRINITY_DN60105_c0_g2	K13448|1.98e-55|sind:105163780|(RefSeq) calmodulin-like protein 3; K13448 calcium-binding protein CML
+TRINITY_DN6056_c0_g1	K08790|5.70e-07|sot:102593266|(RefSeq) serine/threonine-protein kinase 38-like; K08790 serine/threonine kinase 38 [EC:2.7.11.1]
+TRINITY_DN6133_c0_g1	K01698|7.86e-237|sind:105155358|(RefSeq) delta-aminolevulinic acid dehydratase, chloroplastic-like; K01698 porphobilinogen synthase [EC:4.2.1.24]
+TRINITY_DN6210_c0_g1	K08956|1.61e-129|gra:105797721|(RefSeq) LOW QUALITY PROTEIN: ATP-dependent zinc metalloprotease FTSH 8, mitochondrial; K08956 AFG3 family protein [EC:3.4.24.-]
+TRINITY_DN6230_c0_g1	K08057|1.12e-156|sind:105161224|(RefSeq) calreticulin-3; K08057 calreticulin
+TRINITY_DN6263_c0_g1	K01176|2.45e-285|sind:105178122|(RefSeq) probable alpha-amylase 2; K01176 alpha-amylase [EC:3.2.1.1]
+TRINITY_DN6281_c0_g3	K09419|2.83e-81|sind:105158409|(RefSeq) heat stress transcription factor A-6b-like; K09419 heat shock transcription factor, other eukaryote
+TRINITY_DN6356_c0_g2	K02155|5.60e-77|gmx:100779290|(RefSeq) V-type proton ATPase 16 kDa proteolipid subunit; K02155 V-type H+-transporting ATPase 16kDa proteolipid subunit
+TRINITY_DN6393_c0_g1	K04123|2.23e-271|sind:105173422|(RefSeq) ent-kaurenoic acid oxidase 1; K04123 ent-kaurenoic acid monooxygenase [EC:1.14.14.107]
+TRINITY_DN12778_c0_g1	K14496|5.94e-06|bdi:100821488|(RefSeq) abscisic acid receptor PYL4; K14496 abscisic acid receptor PYR/PYL family
+TRINITY_DN1281_c0_g1	K12447|9.54e-295|thj:104808371|(RefSeq) uncharacterized protein LOC104808371; K12447 UDP-sugar pyrophosphorylase [EC:2.7.7.64]
+TRINITY_DN6467_c0_g1	K16285|2.56e-35|gmx:100811790|(RefSeq) probable E3 ubiquitin-protein ligase XERICO; K16285 RING/U-box domain-containing protein [EC:2.3.2.27]
+TRINITY_DN6518_c0_g1	K22848|2.69e-189|sot:102582278|(RefSeq) diacylglycerol O-acyltransferase 2; K22848 diacylglycerol O-acyltransferase 2, plant [EC:2.3.1.20]
+TRINITY_DN6546_c0_g2	K20102|6.90e-126|sind:105173752|(RefSeq) YTH domain-containing family protein 2 isoform X1; K20102 YTH domain-containing family protein
+TRINITY_DN6601_c0_g1	K01580|3.05e-220|sind:105168543|(RefSeq) glutamate decarboxylase; K01580 glutamate decarboxylase [EC:4.1.1.15]
+TRINITY_DN6608_c0_g2	K01648|0.0|sind:105156841|(RefSeq) ATP-citrate synthase beta chain protein 2; K01648 ATP citrate (pro-S)-lyase [EC:2.3.3.8]
+TRINITY_DN6649_c0_g1	K20769|1.65e-28|jcu:105650214|(RefSeq) cytochrome P450 94A2; K20769 fatty acid omega-hydroxylase [EC:1.14.-.-]
+TRINITY_DN66805_c0_g1	K08902|1.23e-68|sind:105173660|(RefSeq) photosystem II repair protein PSB27-H1, chloroplastic; K08902 photosystem II Psb27 protein
+TRINITY_DN6681_c0_g1	K12741|3.19e-183|sind:105175626|(RefSeq) UBP1-associated protein 2C; K12741 heterogeneous nuclear ribonucleoprotein A1/A3
+TRINITY_DN6706_c0_g1	K09838|1.21e-278|sind:105177618|(RefSeq) LOW QUALITY PROTEIN: zeaxanthin epoxidase, chloroplastic; K09838 zeaxanthin epoxidase [EC:1.14.15.21]
+TRINITY_DN6760_c0_g1	|4.22e-93|fve:101296340|(RefSeq) endo-1,3;1,4-beta-D-glucanase-like
+TRINITY_DN6805_c1_g1	K04564|5.76e-40|vra:106752768|(RefSeq) superoxide dismutase [Mn], mitochondrial; K04564 superoxide dismutase, Fe-Mn family [EC:1.15.1.1]
+TRINITY_DN68449_c1_g1	K02981|1.19e-123|smo:SELMODRAFT_149893|(RefSeq) hypothetical protein; K02981 small subunit ribosomal protein S2e
+TRINITY_DN6857_c0_g1	K05665|0.0|sita:101781364|(RefSeq) ABC transporter C family member 14; K05665 ATP-binding cassette, subfamily C (CFTR/MRP), member 1 [EC:7.6.2.3]
+TRINITY_DN6882_c1_g1	K04040|7.20e-210|sind:105174586|(RefSeq) chlorophyll synthase, chloroplastic; K04040 chlorophyll/bacteriochlorophyll a synthase [EC:2.5.1.133]
+TRINITY_DN6944_c0_g1	K01674|1.70e-115|sind:105161757|(RefSeq) alpha carbonic anhydrase 1, chloroplastic-like isoform X1; K01674 carbonic anhydrase [EC:4.2.1.1]
+TRINITY_DN69_c0_g1	K08176|0.0|sind:105171713|(RefSeq) inorganic phosphate transporter 1-4-like; K08176 MFS transporter, PHS family, inorganic phosphate transporter
+TRINITY_DN7010_c0_g1	K04564|5.05e-58|sind:105160768|(RefSeq) superoxide dismutase [Fe], chloroplastic; K04564 superoxide dismutase, Fe-Mn family [EC:1.15.1.1]
+TRINITY_DN7010_c0_g2	K04564|1.82e-81|rcu:8275451|(RefSeq) superoxide dismutase [Fe], chloroplastic; K04564 superoxide dismutase, Fe-Mn family [EC:1.15.1.1]
+TRINITY_DN71822_c0_g1	K05853|0.0|ccp:CHC_T00008559001|(RefSeq) calcium-transporting ATPase, endoplasimc reticulum type; K05853 P-type Ca2+ transporter type 2A [EC:7.2.2.10]
+TRINITY_DN72044_c0_g1	K12471|1.57e-118|brp:103847542|(RefSeq) LOW QUALITY PROTEIN: clathrin interactor EPSIN 1; K12471 epsin
+TRINITY_DN723_c0_g1	K00695|0.0|sind:105163347|(RefSeq) sucrose synthase 2; K00695 sucrose synthase [EC:2.4.1.13]
+TRINITY_DN7275_c1_g1	K01869|1.32e-35|sind:105166579|(RefSeq) leucine--tRNA ligase, cytoplasmic; K01869 leucyl-tRNA synthetase [EC:6.1.1.4]
+TRINITY_DN7369_c0_g2	K08150|2.93e-38|gra:105765781|(RefSeq) inositol transporter 4 isoform X1; K08150 MFS transporter, SP family, solute carrier family 2 (myo-inositol transporter), member 13
+TRINITY_DN7551_c0_g1	K19882|4.22e-172|cit:102628021|(RefSeq) pectin acetylesterase 8; K19882 O-palmitoleoyl-L-serine hydrolase [EC:3.1.1.98]
+TRINITY_DN7616_c0_g1	K03283|0.0|sind:105162907|(RefSeq) heat shock 70 kDa protein; K03283 heat shock 70kDa protein 1/2/6/8
+TRINITY_DN7649_c0_g1	K04506|1.18e-12|bdi:104583002|(RefSeq) putative E3 ubiquitin-protein ligase SINA-like 9; K04506 E3 ubiquitin-protein ligase SIAH1 [EC:2.3.2.27]
+TRINITY_DN7672_c0_g2	K13691|5.64e-65|aip:107623708|(RefSeq) UDP-glycosyltransferase 74G1; K13691 pathogen-inducible salicylic acid glucosyltransferase [EC:2.4.1.-]
+TRINITY_DN7713_c0_g1	K18823|4.40e-124|aip:107622299|(RefSeq) soyasaponin III rhamnosyltransferase; K18823 soyasaponin III rhamnosyltransferase [EC:2.4.1.273]
+TRINITY_DN12981_c0_g1	K09873|2.42e-144|sind:105170758|(RefSeq) aquaporin TIP1-1-like; K09873 aquaporin TIP
+TRINITY_DN13004_c0_g1	K15718|8.19e-71|sind:105171355|(RefSeq) probable linoleate 9S-lipoxygenase 5 isoform X1; K15718 linoleate 9S-lipoxygenase [EC:1.13.11.58]
+TRINITY_DN130638_c0_g1	K03444|3.27e-70|smo:SELMODRAFT_437958|(RefSeq) hypothetical protein; K03444 MFS transporter, SP family, ERD6-like sugar transporter
+TRINITY_DN77_c0_g2	K00026|9.32e-205|sind:105157102|(RefSeq) malate dehydrogenase, chloroplastic-like; K00026 malate dehydrogenase [EC:1.1.1.37]
+TRINITY_DN7843_c1_g2	K05863|4.90e-137|gsl:Gasu_45710|(RefSeq) mitochondrial carrier, adenine nucleotidetranslocator; K05863 solute carrier family 25 (mitochondrial adenine nucleotide translocator), member 4/5/6/31
+TRINITY_DN7973_c0_g1	K17609|7.95e-100|vvi:100262541|(RefSeq) probable nucleoredoxin 2; K17609 nucleoredoxin [EC:1.8.1.8]
+TRINITY_DN8259_c0_g1	K13071|2.72e-73|cit:102625487|(RefSeq) pheophorbide a oxygenase, chloroplastic; K13071 pheophorbide a oxygenase [EC:1.14.15.17]
+TRINITY_DN8355_c0_g1	K01114|6.78e-302|sind:105168153|(RefSeq) non-specific phospholipase C4; K01114 phospholipase C [EC:3.1.4.3]
+TRINITY_DN83971_c0_g1	K02998|2.73e-95|mus:103995841|(RefSeq) 40S ribosomal protein SA-like; K02998 small subunit ribosomal protein SAe
+TRINITY_DN86175_c0_g2	K24179|2.18e-22|aip:107609096|(RefSeq) cytochrome P450 72A14; K24179 cytochrome P450 family 72 subfamily A61 [EC:1.14.14.-]
+TRINITY_DN8687_c0_g1	K05928|3.16e-186|sind:105174312|(RefSeq) probable tocopherol O-methyltransferase, chloroplastic; K05928 tocopherol O-methyltransferase [EC:2.1.1.95]
+TRINITY_DN870_c0_g1	K17470|0.0|sind:105172596|(RefSeq) sulfate transporter 1.3; K17470 sulfate transporter 1, high-affinity
+TRINITY_DN8805_c1_g1	K14771|9.73e-26|egr:104415905|(RefSeq) uncharacterized protein LOC104415905 isoform X1; K14771 U3 small nucleolar RNA-associated protein 19
+TRINITY_DN880_c0_g1	K14638|1.34e-263|sind:105164216|(RefSeq) protein NRT1/ PTR FAMILY 8.1-like; K14638 solute carrier family 15 (peptide/histidine transporter), member 3/4
+TRINITY_DN9006_c0_g1	K19589|4.72e-57|adu:107494680|(RefSeq) LOW QUALITY PROTEIN: pentatricopeptide repeat-containing protein At2g22410, mitochondrial; K19589 release factor glutamine methyltransferase [EC:2.1.1.297]
+TRINITY_DN90142_c0_g1	K02930|3.19e-148|vra:106756665|(RefSeq) 60S ribosomal protein L4-like; K02930 large subunit ribosomal protein L4e
+TRINITY_DN9081_c0_g1	K20290|3.44e-26|bna:106355953|(RefSeq) conserved oligomeric Golgi complex subunit 3-like; K20290 conserved oligomeric Golgi complex subunit 3
+TRINITY_DN9109_c0_g1	K15397|0.0|sind:105177945|(RefSeq) 3-ketoacyl-CoA synthase 6; K15397 3-ketoacyl-CoA synthase [EC:2.3.1.199]
+TRINITY_DN91184_c0_g1	K01623|1.09e-142|fve:101304303|(RefSeq) fructose-bisphosphate aldolase cytoplasmic isozyme; K01623 fructose-bisphosphate aldolase, class I [EC:4.1.2.13]
+TRINITY_DN9178_c0_g1	K09286|1.21e-25|ath:AT1G43160|(RefSeq) uncharacterized protein; K09286 EREBP-like factor
+TRINITY_DN9382_c0_g1	K03098|3.11e-80|sind:105162288|(RefSeq) temperature-induced lipocalin-1; K03098 apolipoprotein D and lipocalin family protein
+TRINITY_DN9443_c0_g1	K14709|1.92e-160|sind:105174957|(RefSeq) zinc transporter 11 isoform X1; K14709 solute carrier family 39 (zinc transporter), member 1/2/3
+TRINITY_DN9860_c0_g1	K14709|6.10e-175|sind:105178589|(RefSeq) zinc transporter 8-like; K14709 solute carrier family 39 (zinc transporter), member 1/2/3
+TRINITY_DN9888_c0_g1	K08906|3.42e-73|sot:102601345|(RefSeq) cytochrome c6, chloroplastic; K08906 cytochrome c6
+TRINITY_DN13330_c0_g1	K08057|1.85e-85|sind:105172425|(RefSeq) calreticulin-like; K08057 calreticulin
+TRINITY_DN13425_c0_g1	K03444|1.59e-30|cit:102613177|(RefSeq) sugar transporter ERD6-like 7; K03444 MFS transporter, SP family, ERD6-like sugar transporter
+TRINITY_DN10125_c0_g2	K08150|7.05e-56|sly:101248490|(RefSeq) inositol transporter 1; K08150 MFS transporter, SP family, solute carrier family 2 (myo-inositol transporter), member 13
+TRINITY_DN13848_c0_g1	K01969|0.0|sind:105169537|(RefSeq) methylcrotonoyl-CoA carboxylase beta chain, mitochondrial; K01969 3-methylcrotonyl-CoA carboxylase beta subunit [EC:6.4.1.4]
+TRINITY_DN13893_c0_g1	K12355|2.20e-164|sind:105162106|(RefSeq) aldehyde dehydrogenase family 2 member C4; K12355 coniferyl-aldehyde dehydrogenase [EC:1.2.1.68]
+TRINITY_DN13905_c0_g1	K07910|6.03e-117|sind:105161037|(RefSeq) ras-related protein RABC2a isoform X1; K07910 Ras-related protein Rab-18
+TRINITY_DN13956_c0_g1	K05894|5.93e-240|sind:105169079|(RefSeq) putative 12-oxophytodienoate reductase 11; K05894 12-oxophytodienoic acid reductase [EC:1.3.1.42]
+TRINITY_DN13981_c0_g1	K23538|1.96e-77|fve:101313909|(RefSeq) ELMO domain-containing protein A; K23538 ELMO domain-containing protein
+TRINITY_DN14024_c0_g1	K18875|6.25e-182|sind:105157152|(RefSeq) protein EDS1B; K18875 enhanced disease susceptibility 1 protein
+TRINITY_DN14468_c0_g1	K11498|0.0|sind:105169702|(RefSeq) kinesin-like protein KIN-7E isoform X1; K11498 centromeric protein E
+TRINITY_DN14683_c0_g1	K07213|1.73e-15|pda:103703074|(RefSeq) copper transport protein ATX1; K07213 copper chaperone
+TRINITY_DN1481_c0_g3	K19891|3.21e-16|vra:106767946|(RefSeq) glucan endo-1,3-beta-glucosidase 3; K19891 glucan endo-1,3-beta-glucosidase 1/2/3 [EC:3.2.1.39]
+TRINITY_DN14857_c0_g1	K14494|1.19e-48|adu:107481054|(RefSeq) DELLA protein 1; K14494 DELLA protein
+TRINITY_DN149_c0_g2	K09872|1.54e-182|sind:105174310|(RefSeq) aquaporin PIP2-4-like; K09872 aquaporin PIP
+TRINITY_DN15061_c0_g1	K17506|8.43e-156|sly:543923|(RefSeq) protein phosphatase 2C; K17506 protein phosphatase 1L [EC:3.1.3.16]
+TRINITY_DN15098_c0_g1	K21867|2.16e-81|vra:106763693|(RefSeq) potassium channel AKT1; K21867 potassium channel
+TRINITY_DN15219_c0_g1	K02262|9.37e-41|bpg:BathyMg00050|(RefSeq) cytochrome c oxidase subunit 3; K02262 cytochrome c oxidase subunit 3
+TRINITY_DN15365_c0_g1	K14292|6.25e-46|spen:107013477|(RefSeq) trimethylguanosine synthase; K14292 trimethylguanosine synthase [EC:2.1.1.-]
+TRINITY_DN15380_c0_g1	K13993|2.66e-69|pvu:PHAVU_001G039800g|(RefSeq) hypothetical protein; K13993 HSP20 family protein
+TRINITY_DN154812_c0_g1	K11188|4.60e-73|smo:SELMODRAFT_148807|(RefSeq) hypothetical protein; K11188 peroxiredoxin 6 [EC:1.11.1.27 3.1.1.-]
+TRINITY_DN10194_c0_g2	K01115|0.0|sind:105162121|(RefSeq) phospholipase D alpha 1; K01115 phospholipase D1/2 [EC:3.1.4.4]
+TRINITY_DN103324_c0_g1	K15102|1.47e-127|smo:SELMODRAFT_166544|(RefSeq) hypothetical protein; K15102 solute carrier family 25 (mitochondrial phosphate transporter), member 3
+TRINITY_DN10349_c0_g1	K05658|1.84e-196|bvg:104905624|(RefSeq) ABC transporter B family member 13-like; K05658 ATP-binding cassette, subfamily B (MDR/TAP), member 1 [EC:7.6.2.2]
+TRINITY_DN103582_c0_g1	K09422|1.32e-61|egu:105052936|(RefSeq) transcription factor MYB44; K09422 transcription factor MYB, plant
+TRINITY_DN15815_c0_g1	K09838|6.38e-33|sind:105177618|(RefSeq) LOW QUALITY PROTEIN: zeaxanthin epoxidase, chloroplastic; K09838 zeaxanthin epoxidase [EC:1.14.15.21]
+TRINITY_DN1586_c2_g1	K03283|7.87e-201|egr:104432002|(RefSeq) probable mediator of RNA polymerase II transcription subunit 37c; K03283 heat shock 70kDa protein 1/2/6/8
+TRINITY_DN15891_c0_g1	K16040|4.58e-146|vvi:100233030|(RefSeq) O-methyltransferase; K16040 trans-resveratrol di-O-methyltransferase [EC:2.1.1.240]
+TRINITY_DN16088_c0_g2	K14505|9.86e-129|sind:105169513|(RefSeq) cyclin-D3-1; K14505 cyclin D3, plant
+TRINITY_DN16127_c0_g1	K11820|5.17e-56|rcu:8270386|(RefSeq) UDP-glycosyltransferase 74B1; K11820 N-hydroxythioamide S-beta-glucosyltransferase [EC:2.4.1.195]
+TRINITY_DN1623_c0_g1	K11592|0.0|sot:102601788|(RefSeq) dicer-like protein 4; K11592 endoribonuclease Dicer [EC:3.1.26.-]
+TRINITY_DN16338_c0_g1	K09753|9.85e-82|bdi:100832790|(RefSeq) cinnamoyl-CoA reductase 1; K09753 cinnamoyl-CoA reductase [EC:1.2.1.44]
+TRINITY_DN1645_c0_g1	K09872|4.55e-179|sind:105173026|(RefSeq) aquaporin PIP2-7; K09872 aquaporin PIP
+TRINITY_DN16558_c0_g1	K14709|2.30e-172|pmum:103322135|(RefSeq) LOW QUALITY PROTEIN: zinc transporter 2; K14709 solute carrier family 39 (zinc transporter), member 1/2/3
+TRINITY_DN17291_c0_g1	K10257|1.03e-50|gra:105776289|(RefSeq) omega-3 fatty acid desaturase, chloroplastic-like; K10257 acyl-lipid omega-3 desaturase [EC:1.14.19.36]
+TRINITY_DN17303_c0_g1	K14484|2.23e-31|cam:101498926|(RefSeq) auxin-responsive protein IAA16; K14484 auxin-responsive protein IAA
+TRINITY_DN17525_c0_g2	K02925|2.63e-195|zma:103646454|(RefSeq) 60S ribosomal protein L3; K02925 large subunit ribosomal protein L3e
+TRINITY_DN17705_c0_g1	K11140|9.76e-110|pxb:103942106|(RefSeq) aminopeptidase Ey-like; K11140 aminopeptidase N [EC:3.4.11.2]
+TRINITY_DN17745_c0_g1	K00475|1.19e-68|fve:101300182|(RefSeq) naringenin,2-oxoglutarate 3-dioxygenase; K00475 naringenin 3-dioxygenase [EC:1.14.11.9]
+TRINITY_DN1778_c0_g1	K08518|2.38e-49|smo:SELMODRAFT_449132|(RefSeq) hypothetical protein; K08518 syntaxin-binding protein 5
+TRINITY_DN17795_c0_g1	K05863|4.55e-141|cme:CYME_CMN084C|(RefSeq) ADP/ATP translocase; K05863 solute carrier family 25 (mitochondrial adenine nucleotide translocator), member 4/5/6/31
+TRINITY_DN1796_c0_g1	K12355|7.84e-282|sot:102591575|(RefSeq) aldehyde dehydrogenase family 2 member C4-like; K12355 coniferyl-aldehyde dehydrogenase [EC:1.2.1.68]
+TRINITY_DN17983_c1_g1	K01537|1.28e-50|jcu:105638585|(RefSeq) calcium-transporting ATPase 2, plasma membrane-type isoform X1; K01537 P-type Ca2+ transporter type 2C [EC:7.2.2.10]
+TRINITY_DN1040_c1_g1	K00830|1.35e-07|adu:107496470|(RefSeq) serine--glyoxylate aminotransferase; K00830 alanine-glyoxylate transaminase / serine-glyoxylate transaminase / serine-pyruvate transaminase [EC:2.6.1.51]
+TRINITY_DN10460_c0_g1	K17879|4.50e-113|sind:105175609|(RefSeq) nudix hydrolase 15, mitochondrial; K17879 peroxisomal coenzyme A diphosphatase NUDT7 [EC:3.6.1.-]
+TRINITY_DN105208_c0_g1	K02261|6.11e-42|csl:CospCoM_p09|(RefSeq) cytochrome c oxidase subunit 2; K02261 cytochrome c oxidase subunit 2
+TRINITY_DN10528_c0_g1	K05349|2.93e-87|sind:105170243|(RefSeq) uncharacterized protein LOC105170243; K05349 beta-glucosidase [EC:3.2.1.21]
+TRINITY_DN186_c0_g2	K05277|3.01e-53|thj:104813007|(RefSeq) leucoanthocyanidin dioxygenase-like isoform X2; K05277 anthocyanidin synthase [EC:1.14.20.4]
+TRINITY_DN18952_c0_g1	K10406|4.90e-07|fve:105349795|(RefSeq) kinesin-4; K10406 kinesin family member C2/C3
+TRINITY_DN10591_c0_g1	K18857|1.36e-251|sind:105159420|(RefSeq) alcohol dehydrogenase 1; K18857 alcohol dehydrogenase class-P [EC:1.1.1.1]
+TRINITY_DN1060_c0_g1	K03444|2.93e-23|egu:105038107|(RefSeq) sugar transporter ERD6-like 5 isoform X1; K03444 MFS transporter, SP family, ERD6-like sugar transporter
+TRINITY_DN10714_c0_g1	K08150|9.08e-82|fve:101299079|(RefSeq) inositol transporter 1; K08150 MFS transporter, SP family, solute carrier family 2 (myo-inositol transporter), member 13
+TRINITY_DN193_c0_g2	K01183|1.11e-121|sind:105172091|(RefSeq) endochitinase EP3-like isoform X1; K01183 chitinase [EC:3.2.1.14]
+TRINITY_DN10786_c1_g1	K13449|3.07e-79|vvi:100258414|(RefSeq) pathogenesis-related protein; K13449 pathogenesis-related protein 1
+TRINITY_DN108189_c0_g1	K00026|1.95e-134|pxb:103932398|(RefSeq) malate dehydrogenase, mitochondrial-like; K00026 malate dehydrogenase [EC:1.1.1.37]
+TRINITY_DN10842_c0_g1	K03283|0.0|sly:101255164|(RefSeq) heat shock cognate 70 kDa protein; K03283 heat shock 70kDa protein 1/2/6/8
+TRINITY_DN19640_c0_g1	K10406|9.89e-09|csv:101202878|(RefSeq) kinesin-like protein KIN-14I isoform X1; K10406 kinesin family member C2/C3
+TRINITY_DN19679_c1_g1	K00412|1.73e-54|ccp:ChcroMp07|(RefSeq) apocytochrome b; K00412 ubiquinol-cytochrome c reductase cytochrome b subunit
+TRINITY_DN1967_c0_g1	K01366|1.78e-143|sind:105161928|(RefSeq) cysteine proteinase 3-like; K01366 cathepsin H [EC:3.4.22.16]
+TRINITY_DN1996_c0_g2	K00924|6.68e-235|vvi:100265723|(RefSeq) receptor protein kinase TMK1; K00924 kinase [EC:2.7.1.-]
+TRINITY_DN199997_c0_g1	K09874|4.76e-19|sita:101764882|(RefSeq) aquaporin NIP1-4; K09874 aquaporin NIP
+TRINITY_DN10932_c0_g1	K00276|1.35e-154|pvu:PHAVU_003G204000g|(RefSeq) hypothetical protein; K00276 primary-amine oxidase [EC:1.4.3.21]
+TRINITY_DN10978_c0_g1	K00434|8.19e-146|sind:105170682|(RefSeq) L-ascorbate peroxidase 1, cytosolic-like; K00434 L-ascorbate peroxidase [EC:1.11.1.11]
+TRINITY_DN10997_c0_g1	K14487|0.0|sind:105163158|(RefSeq) putative indole-3-acetic acid-amido synthetase GH3.9; K14487 auxin responsive GH3 gene family
+TRINITY_DN2035_c2_g1	K03234|0.0|gsl:Gasu_50880|(RefSeq) elongation factor EF-2; K03234 elongation factor 2
+TRINITY_DN20637_c0_g1	K04125|3.93e-180|sind:105175712|(RefSeq) gibberellin 2-beta-dioxygenase; K04125 gibberellin 2beta-dioxygenase [EC:1.14.11.13]
+TRINITY_DN20713_c0_g2	K09874|2.44e-154|sind:105179957|(RefSeq) aquaporin NIP1-1; K09874 aquaporin NIP
+TRINITY_DN207562_c0_g1	K02925|6.97e-196|sind:105169170|(RefSeq) 60S ribosomal protein L3; K02925 large subunit ribosomal protein L3e
+TRINITY_DN20819_c0_g1	K16290|1.84e-221|sind:105178386|(RefSeq) cysteine protease XCP2; K16290 xylem cysteine proteinase [EC:3.4.22.-]
+TRINITY_DN20937_c0_g1	K04506|3.22e-178|sind:105173078|(RefSeq) E3 ubiquitin-protein ligase SINAT5; K04506 E3 ubiquitin-protein ligase SIAH1 [EC:2.3.2.27]
+TRINITY_DN2106_c1_g1	K01070|1.13e-184|sind:105159849|(RefSeq) S-formylglutathione hydrolase; K01070 S-formylglutathione hydrolase [EC:3.1.2.12]
+TRINITY_DN21080_c0_g1	K05605|2.69e-41|egu:105047741|(RefSeq) 3-hydroxyisobutyryl-CoA hydrolase-like protein 3, mitochondrial isoform X1; K05605 3-hydroxyisobutyryl-CoA hydrolase [EC:3.1.2.4]
+TRINITY_DN11282_c0_g1	K02575|4.67e-245|sind:105156629|(RefSeq) high affinity nitrate transporter 2.5; K02575 MFS transporter, NNP family, nitrate/nitrite transporter
+TRINITY_DN11360_c0_g2	K00279|0.0|sind:105169465|(RefSeq) cytokinin dehydrogenase 6 isoform X2; K00279 cytokinin dehydrogenase [EC:1.5.99.12]
+TRINITY_DN212916_c0_g1	K02987|7.63e-133|csl:COCSUDRAFT_65295|(RefSeq) ribosomal protein S4 component of cytosolic 80S ribosome and 40S small subunit; K02987 small subunit ribosomal protein S4e
+TRINITY_DN21574_c0_g1	K07877|3.21e-145|sind:105175208|(RefSeq) ras-related protein RABB1c; K07877 Ras-related protein Rab-2A
+TRINITY_DN21592_c0_g1	K06611|2.43e-107|sind:105163029|(RefSeq) stachyose synthase; K06611 stachyose synthetase [EC:2.4.1.67]
+TRINITY_DN11508_c0_g1	K09840|0.0|sind:105175729|(RefSeq) probable 9-cis-epoxycarotenoid dioxygenase NCED5, chloroplastic; K09840 9-cis-epoxycarotenoid dioxygenase [EC:1.13.11.51]
+TRINITY_DN11552_c0_g1	K06640|0.0|sind:105169925|(RefSeq) serine/threonine-protein kinase ATR; K06640 serine/threonine-protein kinase ATR [EC:2.7.11.1]
+TRINITY_DN11575_c0_g2	K03671|3.62e-58|sind:105168157|(RefSeq) thioredoxin H2-like; K03671 thioredoxin 1
+TRINITY_DN11583_c0_g1	K10717|5.69e-38|bvg:104906111|(RefSeq) cytokinin hydroxylase; K10717 cytokinin trans-hydroxylase
+TRINITY_DN11603_c0_g1	K01166|6.73e-83|sind:105159967|(RefSeq) extracellular ribonuclease LE; K01166 ribonuclease T2 [EC:4.6.1.19]

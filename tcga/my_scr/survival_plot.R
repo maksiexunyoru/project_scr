@@ -36,10 +36,10 @@ option_list <- list(
 # 解析命令行参数
 opt_parser <- OptionParser(option_list = option_list)
 opt <- parse_args(opt_parser)
-
-opt$input_file <- "/share/nas5/wanghj/person/cancer/ann/TCGA-LUAD/03.DDR_Subtype/immu/cibersort.res.tsv"
-opt$survival_file <- "/share/nas5/wanghj/person/cancer/ann/TCGA-LUAD/03.DDR_Subtype/metadata_group.tsv"
-opt$output_file <- "/share/nas5/wanghj/person/cancer/ann/TCGA-LUAD/03.DDR_Subtype/immu/output.png"
+setwd('/share/nas1/wanghj/person/cancer/ann/TCGA-LUAD_designation_gene')
+opt$input_file <- "filtered_gene_expression.tsv"
+opt$survival_file <- "metadata_survival_time.tsv"
+opt$output_file <- "merge.csv"
 opt$title <- "Survival Analysis Plot"
 opt$x_axis <- "Time (days)"
 opt$y_axis <- "Survival Probability"
@@ -55,7 +55,7 @@ cell_type_data <- cell_type_data[-1, ]
 
 # 合并数据
 merged_data <- merge(survival_data, cell_type_data, by = "barcode", header = TRUE)
-# write.table(merged_data, "/share/nas5/wanghj/person/cancer/ann/TCGA-LUAD/03.DDR_Subtype/immu/merge.csv", sep = "\t",quote = FALSE, row.names = FALSE)
+write.table(merged_data, opt$output_file, sep = "\t",quote = FALSE, row.names = FALSE)
 
 
 
@@ -72,7 +72,7 @@ library(survival)
 library(survminer)
 
 # 从文件中读取数据
-data <- read.csv("/share/nas5/wanghj/person/cancer/ann/TCGA-LUAD/03.DDR_Subtype/immu/merge.csv", header = TRUE, sep = "\t")
+data <- read.csv( opt$output_file, header = TRUE, sep = "\t")
 
 num_cell_types <- ncol(data) - 3
 
@@ -133,23 +133,28 @@ for (i in 4:(3 + num_cell_types)) {
         )
 
     # 添加中位生存时间线
+    median_surv_time <- median(with(km_fit, time[time > 0]))
     plot$table <- plot$table +
-        geom_vline(aes(xintercept = median(surv.time)),
-            data = data.frame(surv.time = with(km_fit, summary(time[time > 0]))),
-            linetype = "dashed",
-            color = "darkgreen"
-        )
-
-    # 显示生存分析图
-    print(plot)
+        geom_vline(xintercept = median_surv_time, linetype = "dashed", color = "darkgreen")
 
     # 将绘制的生存分析图保存为文件
     ggsave(
         filename = paste("survival_analysis_", cell_type, ".png", sep = ""),
-        plot = plot, path = "/share/nas5/wanghj/person/cancer/ann/TCGA-LUAD/03.DDR_Subtype/immu/plot"
+        plot = plot$plot, path = "/share/nas1/wanghj/person/cancer/ann/TCGA-LUAD_designation_gene/plot"
     )
-}
+    ggsave(
+        filename = paste("survival_analysis_", cell_type, ".pdf", sep = ""),
+        plot = plot$plot, path = "/share/nas1/wanghj/person/cancer/ann/TCGA-LUAD_designation_gene/plot"
+    )
 
+    png(filename = paste0("/share/nas1/wanghj/person/cancer/ann/TCGA-LUAD_designation_gene/plot/survival_analysis_withtable", cell_type, ".png"))
+    print(plot)
+    dev.off()
+    pdf_filename = paste0("/share/nas1/wanghj/person/cancer/ann/TCGA-LUAD_designation_gene/plot/survival_analysis_withtable", cell_type, ".pdf")
+    pdf(file = pdf_filename)
+    print(plot)
+    dev.off()
+}
 
 
 

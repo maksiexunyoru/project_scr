@@ -1,0 +1,104 @@
+## you can use this file to build your pipeline Predecessor file 
+# 
+project         its
+project_name	zx-20230714-42_15个斑节对虾微生物多样性测序分析
+datapath        /share/backup01/wanghj/zx-20230714-42
+
+
+
+###### ref group parameter (dont need comment it)###### 
+#  is't only use for rna_seq 
+
+ref             /share/backup01/database/ref/Spodoptera_frugiperda/InsectBase2.0
+ref_url         http://v2.insect-genome.com/Organism/715
+type            VRT
+
+
+
+###### amplicons group parameter (dont need comment it)###### 
+#  is't only use for amplicons
+
+com Amount_of_fish_meal_added level
+
+
+
+
+
+###### sample_name ######
+
+JQ-A1	Cg_A1	25%_Fish_meal	1111
+JQ-A2	Cg_A2	25%_Fish_meal	1111
+JQ-A3	Cg_A3	25%_Fish_meal	1111
+JQ-B1	Eg_B1	15%_Fish_meal	1111
+JQ-B2	Eg_B2	15%_Fish_meal	1111
+JQ-B3	Eg_B3	15%_Fish_meal	1111
+JQ-C1	Eg_C1	10%_Fish_meal	1111
+JQ-C2	Eg_C2	10%_Fish_meal	1111
+JQ-C3	Eg_C3	10%_Fish_meal	1111
+JQ-D1	Eg_D1	5%_Fish_meal	5555
+JQ-D2	Eg_D2	5%_Fish_meal	5555
+JQ-D3	Eg_D3	5%_Fish_meal	5555
+JQ-E1	Eg_E1	0%_Fish_meal	5555
+JQ-E2	Eg_E2	0%_Fish_meal	5555
+JQ-E3	Eg_E3	0%_Fish_meal	5555
+
+
+
+
+
+
+
+
+
+
+
+
+###  Amplicons
+# You must input two group names (or just one) after the term "com" 
+# These group names should also follow the sample name, as shown below:
+
+# com Amount_of_fish_meal_added level
+
+# JQ-A1	Cg_A1	25%_Fish_meal	1111
+# JQ-A2	Cg_A2	25%_Fish_meal	1111
+# JQ-A3	Cg_A3	25%_Fish_meal	1111
+
+
+
+
+###  RNA-Seq, Reseq
+# For RNA-Seq and Reseq, you only need to type the group name after "sep" 
+# If needed, you can also use the sample name, as in the following examples:
+
+# sep CGⅢ CGⅤ               or        sep CGⅢ-3,CGⅢ-2 CGⅤ-1,CGⅤ-2,CGⅤ-3
+# sep CGⅢ CGⅤi              or        ...
+
+# C22	CGⅢ-2	CGⅢ
+# C23	CGⅢ-3	CGⅢ
+# C41	CGⅤ-1	CGⅤ
+# C42	CGⅤ-2	CGⅤ
+# C43	CGⅤ-3	CGⅤ
+# C51	CGⅥ-1	CGⅥ
+# C52	CGⅥ-2	CGⅥ
+
+
+
+## Value of Type
+# This section applies only to RNA-Seq when determining the reference database. 
+# The "type" refers to the most specific classification to which the species belongs.
+
+#         'ARC': 古菌
+#         'BCT': 细菌
+#         'HUM': 人
+#         'INV': 无脊椎动物
+#         'MAM': 哺乳动物
+#         'PHG': 噬菌体
+#         'PLN': 植物
+#         'FUN': 真菌
+#         'PRI': 灵长目
+#         'ROD': 啮齿动物
+#         'VRL': 病毒
+#         'VRT': 脊椎动物
+#         'SYN': 合成物？
+#         'UNA': 不确定的
+#         'ENV': 环境生物

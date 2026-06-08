@@ -3,21 +3,22 @@
 """
 
 Purpose, profile generation
-Version, v1.0
-Adaptation, rnaseq, reseq, amplicon
+Version, v1.3
+Adaptation, rnaseq, reseq, amplicon(new)
 Author, Xun
 Mail, makise.kurisu.yoru@gmail.com
 Date, 2023-06-15
+
+next update in 2023-08-15
+
+next updata in 2023-10-21
 
 """
 
 import re , os , argparse, subprocess, zipfile, io
 import pandas as pd
 
-
-
 from subdir.ref_database import type_database
-
 
 
 
@@ -33,11 +34,12 @@ class ConfigManager:
                 value = self[item] = type(self)()
                 return value
 
+
     def __init__(self):
         self.data = self.AutoVivification()
         self.meta = self.AutoVivification()
         self.sep_counter = 1  # Counter for sep keys
-
+    
     def parse_config_lines(self, file_path):
         with open(file_path, 'r') as f:
             for line in f:
@@ -50,23 +52,48 @@ class ConfigManager:
                     if key.lower() == 'sep':
                         key = "sep" + str(self.sep_counter)
                         self.sep_counter += 1
-
                     if key.lower().startswith('sep'):
                         self.data['sep'][key] = ' '.join(values)
+
+                    elif key.lower() == 'com':
+                        self.data['group'] = ' '.join(values)
+                        self.data['group_keys'] = self.data['group'].split()
+                        # print (self.data)
+
+
                     elif key.lower() in ['project', 'project_name', 'ref', 'ref_url', 'type', 'datapath']:
                         self.data[key] = ' '.join(values)
                     else:
                         if self.data['project'] == 'rnaseq':
                             if len(values) == 1:
                                 self.meta[key]['group'] = values[0]
-                            elif len(values) > 1:
+                            elif len(values) == 2:
                                 self.meta[key]['new_name'] = values[0]
                                 self.meta[key]['group'] = values[1]
                         elif self.data['project'] == 'reseq':
-                            if len(values) == 1:
+                            if len(values) == 0:
+                                self.meta[key]['new_name'] = key
+                            elif len(values) == 1:
                                 self.meta[key]['new_name'] = values[0]
                             elif len(values) > 1:
                                 print ('{} 有多个值,请检查'.format(key))
+                        elif self.data['project'] in {'16s', '18s', 'its'}:
+                            if len(values) == 1:
+                                self.meta[key]['group'] = values[0]
+                            elif len(values) == 2:
+                                if len(self.data['group_keys']) == 1:
+                                    self.meta[key]['new_name'] = values[0]
+                                    self.meta[key]['group'] = values[1]
+                                elif len(self.data['group_keys']) == 2:
+                                    self.meta[key]['group'] = values[0]
+                                    self.meta[key]['group2'] = values[1]
+                                else :
+                                    print ('check your com keys')
+                            elif len(values) == 3:
+                                self.meta[key]['new_name'] = values[0]
+                                self.meta[key]['group'] = values[1]
+                                self.meta[key]['group2'] = values[2]
+
     def process_sep_keys(self):
         for key in self.data['sep']:
             values = self.data['sep'][key].split() # type: ignore
@@ -117,7 +144,7 @@ class ConfigManager:
                         self.data['new_sep'][key] = new_group_value  # Save to new_sep in data dictionary
                     if not match_found:
                         raise ValueError("无法比对: {}".format(value))
-                            
+
     def calculate_kmean(self):
         #Kmean
         group_dict = {}
@@ -134,39 +161,115 @@ class ConfigManager:
                 group_strings.append(','.join(value))
             result_string = ';'.join(group_strings)
             self.data['Kmean'] = result_string
-    def get_qstat_and_other(self):
+
+    def get_qstat_and_other(self, file_path):
+        global dir_path
+        global para_config
+        dir_path = os.path.dirname(file_path)
         # report_files = [f for f in os.listdir(self.data['datapath']) if 'Report' in f and f.endswith('.zip')]
         report_files = [os.path.join(dirpath, f)
-                for dirpath, _, filenames in os.walk(self.data['datapath'])
-                for f in filter(lambda f: 'Report' in f and f.endswith('.zip'), filenames)]
-        if len(report_files) == 1:
-            with zipfile.ZipFile(report_files[0], 'r') as myzip:
-                target_files = {
-                    'data_table': None,
-                    'project_info': None,
-                    'qc.summary': None
-                }
-                for name in myzip.namelist():
-                    for key in target_files:
-                        if key in name and name.endswith('.xls'):
-                            target_files[key] = name
+            for dirpath, _, filenames in os.walk(self.data['datapath'])
+            for f in filter(lambda f: ('report' in f.lower() or 'result' in f.lower()) and f.endswith('.zip'), filenames)]
+        print ('report_files')
+        print (report_files)
+        if report_files:    
+            if len(report_files) == 1:
+                with zipfile.ZipFile(report_files[0], 'r') as myzip:
+                    target_files = {
+                        'data_table': None,
+                        'project_info': None,
+                        'qc.summary': None
+                    }
+                    for name in myzip.namelist():
+                        for key in target_files:
+                            if key in name and name.endswith('.xls'):
+                                target_files[key] = name
 
-                if self.data['project'] == 'rnaseq':
-                    ref_qc_r = pd.read_csv(io.BytesIO(myzip.open(target_files['qc.summary']).read()), sep='\t')
-                    print (ref_qc_r)
-                if self.data['project'] == '16s' or self.data['project'] == '18s' or self.data['project'] == 'its':
-                    data_r = pd.read_csv(io.BytesIO(myzip.open(target_files['data_table']).read()), sep='\t')
-                    info_r = pd.read_csv(io.BytesIO(myzip.open(target_files['project_info']).read()), sep='\t')
-                    print (data_r)
-                    print (info_r)
-    def get_id_meta(self,file_path):
+                    if self.data['project'] == 'rnaseq':
+                        ref_qc_r = pd.read_csv(io.BytesIO(myzip.open(target_files['qc.summary']).read()), sep='\t')
+                        if all('new_name' in info for info in self.meta.values()):
+                            ref_qc_r['Sample'] = ref_qc_r['Sample'].replace({sample_name: info['new_name'] for sample_name, info in self.meta.items()})
+                        ref_qc_r = ref_qc_r.sort_values(by='Sample')
+                        # print (ref_qc_r)
+                        columns_to_convert = ['Raw Base(G)', 'Clean Base(G)']
+                        ref_qc_r[columns_to_convert] = ref_qc_r[columns_to_convert].apply(lambda x: (x / 1000000000).round(2) if (x > 100000000).all() else x)
+
+                        ref_qc_r.to_csv(dir_path + '/qstat.xls', sep='\t', index=False)
+                        if ref_qc_r is not None:
+                            print ('qstat.xls已生成')
+                    if self.data['project'] in {'16s', '18s', 'its'}:
+                        data_r = pd.read_csv(io.BytesIO(myzip.open(target_files['data_table']).read()), sep='\t')
+                        info_r = pd.read_csv(io.BytesIO(myzip.open(target_files['project_info']).read()), sep='\t')
+                        data_r['Sample'] = data_r['Sample'].replace({sample_name: info['new_name'] for sample_name, info in self.meta.items()})
+                        data_r.to_csv(dir_path + '/qstat.xls', sep='\t', index=False)
+                        para_config = info_r.iloc[3,1].split(",")
+                        para_config.append(data_r['Avglen(nt)'].min())
+
+                        # print(para_config)
+                        
+                        if data_r is not None:
+                            print ('qstat.xls已生成')
+            else:
+                print ('报告文件有多个或者没有,请检查')
+
+    def touch_fastmap(self, file_path):
+
+        def create_pattern(sample):
+            return re.sub(r'[-_]', '[-_]', sample)
+        def matches_any_pattern(s, patterns):
+            return any(re.match(pattern, s) for pattern in patterns)
+        def replace_sample_id(original_sample, valid_samples):
+            for sample in valid_samples:
+                if re.match(create_pattern(sample), original_sample):
+                    return sample
+            return original_sample
+
+        global dir_path
+        dir_path = os.path.dirname(file_path)
+        file_fastmap = dir_path + '/fastmap.txt'
+   
+        report_files = [os.path.join(dirpath, f)
+        for dirpath, _, filenames in os.walk(self.data['datapath'])
+        for f in filter(lambda f: 'SampleSeq_info.xls' == f , filenames)]
+        bar_pri = pd.read_csv(report_files[0], sep='\t', header=None)
+
+        final_data = pd.DataFrame(columns=['#SampleID', 'BarcodeSequence', 'LinkerPrimerSequence'])
+
+        valid_samples = [sample_name for sample_name, info in self.meta.items()]
+
+
+        final_data['#SampleID'] = bar_pri.iloc[:, 0].apply(lambda s: replace_sample_id(s, valid_samples))
+        final_data['BarcodeSequence'] = bar_pri.iloc[:, 1]
+        final_data['LinkerPrimerSequence'] = bar_pri.iloc[:, 2]
+
+        for group in self.data['group_keys']:
+            final_data[group] = 1
+        final_data['Description'] = 'amplicon'
+
+        
+        if len(self.data['group_keys']) == 1:
+            final_data[self.data['group_keys'][0]] = final_data['#SampleID'].map({sample_name: info['group'] for sample_name, info in self.meta.items()})
+        elif len(self.data['group_keys']) == 2:
+            final_data[self.data['group_keys'][0]] = final_data['#SampleID'].map({sample_name: info['group'] for sample_name, info in self.meta.items()})
+            final_data[self.data['group_keys'][1]] = final_data['#SampleID'].map({sample_name: info['group2'] for sample_name, info in self.meta.items()})
+
+        valid_patterns = [create_pattern(sample) for sample in valid_samples]
+        mask = final_data['#SampleID'].apply(lambda s: matches_any_pattern(s, valid_patterns))
+        final_data = final_data[mask]
+        
+        final_data['#SampleID'] = final_data['#SampleID'].replace({sample_name: info['new_name'] for sample_name, info in self.meta.items()})
+
+        if file_fastmap is not None:
+            print('fastmap.txt已生成')
+        final_data.to_csv(file_fastmap, sep='\t', index=False)
+
+    def get_id_meta(self):
         global dir_path
         global file_id
         global file_meta
-        dir_path = os.path.dirname(file_path)
         file_id = dir_path + '/id.txt'
-        file_meta = dir_path + '/meta.txt'
-        if data['project'] == 'rnaseq':
+        if self.data['project'] == 'rnaseq':
+            file_meta = dir_path + '/meta.txt'
             with open(file_meta, 'w') as f:
                 f.write('ID\tgroup\n')
                 for key, value in self.meta.items():
@@ -174,6 +277,7 @@ class ConfigManager:
                         f.write(f"{value['new_name']}\t{value['group']}\n")
                     else:
                         f.write(f"{key}\t{value['group']}\n")
+
         with open(file_id, 'w') as g:
             for key, value in self.meta.items():
                 if value['new_name']:
@@ -181,34 +285,50 @@ class ConfigManager:
                 else:
                     g.write(f"{key}\n")
 
-
     def get_cfg(self):
         global file_cfg
         file_cfg = dir_path + '/data.cfg.txt'
-        perl_command = 'perl /share/nas5/wanghj/project_scr/config/get_data_cfg_ref.pl -idlist {} -o {} -id {}'.format(file_id, file_cfg, self.data['datapath'])
+        if self.data['project'] == 'rnaseq' or self.data['project'] == 'reseq':
+            print ('\nexecute get_data_cfg.pl')
+            print ('perl /share/nas5/wanghj/project_scr/config/get_data_cfg.pl -idlist {} -o {} -id {}\n'.format(file_id, file_cfg, self.data['datapath']))
+            perl_command = 'perl /share/nas5/wanghj/project_scr/config/get_data_cfg.pl -idlist {} -o {} -id {}'.format(file_id, file_cfg, self.data['datapath'])
+        if self.data['project'] in {'16s', '18s', 'its'}:
+            print ('\nexecute get_data_cfg.pl')
+            print ('perl /share/nas5/wanghj/project_scr/config/get_data_cfg.pl -idlist {} -o {} -id {} -type amp\n'.format(file_id, file_cfg, self.data['datapath']))
+            perl_command = 'perl /share/nas5/wanghj/project_scr/config/get_data_cfg.pl -idlist {} -o {} -id {} -type amp'.format(file_id, file_cfg, self.data['datapath'])
         result = subprocess.run(perl_command, shell=True, capture_output=True, text=True)
     
-    
+    def touch_wsh(self):
+        global dir_path
+        wsh_path = os.path.join(dir_path, 'w.sh')
+        if not os.path.exists(wsh_path):
+            with open(wsh_path, 'w') as f:
+                if self.data['project'] == 'rnaseq':
+                    f.write('perl /share/work/wangq/piplines/bin/rna_seqv2.0/rna_seq.pl -cfg config.txt -od ann -step ')
+                elif self.data['project'] == 'reseq':
+                    f.write('perl /share/work/pipline/reseqv2.0/reseq_pip.pl -cfg config.txt -od ann -step ')
+                elif self.data['project'] in {'16s', '18s', 'its'}:
+                    f.write('perl /share/work/wanghj/piplines/micro_biome_v2/qiime2_deblur_pip.pl -cfg config.txt -od ann -step ')
 
     ### working on this function ###
-
     def read_config_file(self, file_path):
         self.parse_config_lines(file_path)
-        if self.data['project'] == 'rnaseq':
-            self.process_sep_keys()
-            self.calculate_kmean()
-        return self.data, self.meta
-
-
-    def id_meta_cfg(self, file_path):
-        self.get_id_meta(file_path)
+        self.get_qstat_and_other(file_path)
+        self.get_id_meta()
+        self.touch_wsh()
+        if self.data['project'] == 'rnaseq' or self.data['project'] == 'reseq':
+            if self.data['project'] == 'rnaseq':
+                self.process_sep_keys()
+                self.calculate_kmean()
+        if self.data['project'] in {'16s', '18s', 'its'}:
+            self.touch_fastmap(file_path)
         self.get_cfg()
-        return dir_path, file_cfg
 
-        
+        return self.data, self.meta, dir_path, file_cfg
 
 
-            
+
+
 
 class rnaseq_ConfigGenerator:
     def __init__(self, config_path, data, cfg):
@@ -246,8 +366,8 @@ class rnaseq_ConfigGenerator:
 
     def copy_file(self, input_file_path):
         # Update the paths to the software and settings files
-        software_path = '/share/nas5/wanghj/project_scr/config/software_ref.txt'
-        set_info = '/share/nas5/wanghj/project_scr/config/defult_ref.txt'
+        software_path = '/share/nas5/wanghj/project_scr/config/defult/software_ref.txt'
+        set_info = '/share/nas5/wanghj/project_scr/config/defult/defult_ref.txt'
         # Do the copying
         self._copy_to_config_file(software_path, '### Software_info ###########################')
         self._copy_ref_genome_info(input_file_path)
@@ -264,7 +384,8 @@ class rnaseq_ConfigGenerator:
     def _copy_ref_genome_info(self, input_file_path):
         with open(input_file_path, 'r') as input_file, open(self.config_path, 'a') as output_file:
             output_file.write('### Ref_Genome_info ###########################' + '\n\n')
-            output_file.write('ref_url' + '\t' + self.data['ref_url'] + '\n')
+            if self.data['ref_url']:
+                output_file.write('ref_url' + '\t' + self.data['ref_url'] + '\n')
             for line in input_file:
                 output_file.write(line)
             output_file.write('\n\n')
@@ -285,6 +406,7 @@ class rnaseq_ConfigGenerator:
         self.data_cfg(self.cfg)
 
 
+
 class reseq_ConfigGenerator():
     def __init__(self, config_path, data, meta, cfg_path):
         self.config_path = config_path
@@ -299,14 +421,18 @@ class reseq_ConfigGenerator():
             n.write('### Sample_info ###########################' + '\n\n')
             n.write('projectTitle' + '\t' + self.data['project_name'] + '\n')
             n.write('projectID' + '\t' + n_id.group()+ '\n') # type: ignore
-            n.write('Sample_Project' + '\t' + self.meta[list(self.meta.keys())[0]].get('new_name', None) + '\t' + '#用于展示结果的代表样品' + '\n\n')
+            # print (self.meta)
+            if self.meta:
+                n.write('Sample_Project' + '\t' + self.meta[list(self.meta.keys())[0]].get('new_name', None) + '\t' + '#用于展示结果的代表样品' + '\n\n')
+            else:
+                n.write('Sample_Project' + '\t' + 'None' + '\t' + '#用于展示结果的代表样品' + '\n\n')
             n.write('\n\n')
 
 
     def copy_file(self, input_file_path):
         # Update the paths to the software and settings files
-        software_path = '/share/nas5/wanghj/project_scr/config/software_reseq.txt'
-        set_info = '/share/nas5/wanghj/project_scr/config/defult_reseq.txt'
+        software_path = '/share/nas5/wanghj/project_scr/config/defult/software_reseq.txt'
+        set_info = '/share/nas5/wanghj/project_scr/config/defult/defult_reseq.txt'
         # Do the copying
         self._copy_to_config_file(software_path, '### Software_info ###########################')
         self._copy_ref_genome_info(input_file_path)
@@ -339,6 +465,7 @@ class reseq_ConfigGenerator():
         self.data_cfg(self.cfg)
 
 
+
 class amp_ConfigGenerator():
     def __init__(self, config_path, data, meta, cfg_path):
         self.config_path = config_path
@@ -347,22 +474,45 @@ class amp_ConfigGenerator():
         self.cfg = cfg_path
     
     def name_group(self):
+        global para_config
         n_id = re.match(r"zx[\d\-]+(?<=\d)", self.data['project_name'])
         current_path = os.getcwd()
         with open(self.config_path, 'w') as n:
             n.write('### Sample_info ###########################' + '\n\n')
-            n.write('projectID' + '\t' + self.data['project_name'] + '\n')
+            n.write('Project' + '\t' + self.data['project'].upper() + '\n')
             n.write('projectID' + '\t' + n_id.group()+ '\n')
-            n.write('fastemap' + '\t' + current_path + '/fastemap.txt'+'\n')
+            n.write('projectTitle' + '\t' + self.data['project_name'] + '\n')
+            n.write('fastmap' + '\t' + current_path + '/fastmap.txt'+'\n')
             n.write('env_factor' + '\t' + current_path + '/env.txt'+'\n')
-        
+            n.write('\n\n')
+            n.write('### Sample_group ###########################' + '\n\n')
+            if len(self.data['group_keys']) == 1:
+                n.write('Com' + '\t' + self.data['group_keys'][0] + '\n')
+            elif len(self.data['group_keys']) == 2:
+                n.write('Com' + '\t' + self.data['group_keys'][0] + ',' + self.data['group_keys'][1] + '\n')
+            else:
+                print ('please check your com keys')
+            n.write('\n\n')
+            n.write('### DataBase ###########################' + '\n\n')
+            if self.data['project'] == '16s':
+                n.write('classifier_16S=/share/nas5/wanghj/data/w_q2/database/qiime2_database/16s_18s/silva-138-99-nb-classifier.qza\n')
+            elif self.data['project'] == '18s':
+                n.write('classifier_18S=/share/nas5/wanghj/data/w_q2/database/qiime2_database/16s_18s/silva-138-99-nb-classifier.qza\n')
+                n.write('18S_ref=/share/nas5/wanghj/data/w_q2/database/qiime2_database/refs/gb203_pr2_all_10_28_99p_clean_prob-rm.qza\n')
+            elif self.data['project'] == 'its':
+                n.write('classifier_ITS=/share/nas5/wanghj/data/w_q2/database/qiime2_database/its/classifier_sh_refs_qiime_ver9_99_s_all_27.10.2022_ITS.qza\n')
+                n.write('ITS_ref=/share/work/database/16srRNA_database/qiime2_classifier_database/UNITE_sh_refs_qiime_ver8_99_s_all_02.02.2019.qza\n')
+            
+            n.write('primerf' + '\t' + para_config[0] + '\n')
+            n.write('primerr' + '\t' + para_config[1] + '\n')
+            n.write('trim_length' + '\t' + str(int(para_config[2])) + '\n')
 
+            n.write('\n\n')
 
-    def copy_file(self, input_file_path):
+    def copy_file(self):
         # Update the paths to the software and settings files
-        set_info = '/share/nas5/wanghj/project_scr/config/defult_amp.txt'
-        # Do the copying
-        self._copy_ref_genome_info(input_file_path)
+        set_info = '/share/nas5/wanghj/project_scr/config/defult/defult_amp.txt'
+        # self._copy_ref_genome_info(input_file_path)
         self._copy_to_config_file(set_info)
     
     def _copy_to_config_file(self, input_file_path, heading=None):
@@ -377,10 +527,10 @@ class amp_ConfigGenerator():
 
     def run(self):
         self.name_group()
-        self.copy_file(self.data['ref']+'/cfg.txt')
+        self.copy_file()
         self.data_cfg(self.cfg)
 
-
+    
 
 def main():
     global data
@@ -390,10 +540,9 @@ def main():
     file_path = os.path.abspath(args.file)
 
     config_manager = ConfigManager()
-    data, meta = config_manager.read_config_file(file_path)
-    path, cfg_path= config_manager.id_meta_cfg(file_path)
-    config_manager.get_qstat_and_other()
-
+    data, meta, path, cfg_path = config_manager.read_config_file(file_path)
+    
+    
 
     config_path = path + '/config.txt'
 
@@ -403,22 +552,15 @@ def main():
     elif data['project'] == 'reseq':
         print ('本分析为重测序')
         reseq_ConfigGenerator(config_path, data, meta, cfg_path).run()
-    elif data['project'] == '16s' or data['project'] == '18s' or data['project'] == 'its':
-        print ('本分析为16s/18s/ITS')
-        # amp_ConfigGenerator(config_path, data, meta, cfg_path).run()
-        reseq_ConfigGenerator(config_path, data, meta, cfg_path).run()
-
-
-
-
-
-
+    elif data['project'] in {'16s', '18s', 'its'}:
+        print ('本分析为' + data['project'] + '测序' )
+        amp_ConfigGenerator(config_path, data, meta, cfg_path).run()
+        # reseq_ConfigGenerator(config_path, data, meta, cfg_path).run()
 
 
 
 if __name__ == "__main__":
     main()
-
 
 
 

@@ -1,3 +1,5 @@
+// change first and second column in a file
+
 #include <fstream>
 #include <sstream>
 #include <string>

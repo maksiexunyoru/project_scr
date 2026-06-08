@@ -1,0 +1,512 @@
+#Gene_ID	Pfam_IDs	Pfam_Description
+TRINITY_DN10021_c0_g1	PF13639.9;PF17123.8;PF13923.9;PF12678.10;PF00097.28;PF12861.10	Ring finger domain;; RING-like zinc finger;; Zinc finger, C3HC4 type (RING finger);; RING-H2 zinc finger domain;; Zinc finger, C3HC4 type (RING finger);; Anaphase-promoting complex subunit 11 RING-H2 finger
+TRINITY_DN10068_c0_g1	PF07992.17;PF00070.30;PF13738.9;PF01266.27;PF13450.9;PF13454.9;PF13434.9	Pyridine nucleotide-disulphide oxidoreductase;; Pyridine nucleotide-disulphide oxidoreductase;; Pyridine nucleotide-disulphide oxidoreductase;; FAD dependent oxidoreductase;; NAD(P)-binding Rossmann-like domain;; FAD-NAD(P)-binding;; L-lysine 6-monooxygenase/L-ornithine 5-monooxygenase
+TRINITY_DN10074_c0_g2	PF02265.19	S1/P1 Nuclease
+TRINITY_DN10113_c0_g1	PF00069.28;PF07714.20;PF13947.9;PF07645.18;PF00008.30	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; Wall-associated receptor kinase galacturonan-binding;; Calcium-binding EGF domain;; EGF-like domain
+TRINITY_DN10121_c0_g2	PF04770.15	ZF-HD protein dimerisation region
+TRINITY_DN10125_c0_g2	PF00083.27;PF07690.19	Sugar (and other) transporter;; Major Facilitator Superfamily
+TRINITY_DN10134_c0_g1	PF09459.13	Ethylbenzene dehydrogenase
+TRINITY_DN11665_c0_g1	PF02298.20;PF02298.20	Plastocyanin-like domain;; Plastocyanin-like domain
+TRINITY_DN11689_c0_g1	PF00134.26;PF02984.22	Cyclin, N-terminal domain;; Cyclin, C-terminal domain
+TRINITY_DN11705_c0_g1	PF05512.14	AWPM-19-like family
+TRINITY_DN11725_c0_g2	PF13041.9;PF01535.23;PF13812.9;PF12854.10;PF17177.7	PPR repeat family;; PPR repeat;; Pentatricopeptide repeat domain;; PPR repeat;; Pentacotripeptide-repeat region of PRORP
+TRINITY_DN11731_c0_g1	PF03169.18	OPT oligopeptide transporter protein
+TRINITY_DN117853_c0_g1	PF14541.9;PF14543.9;PF00026.26	Xylanase inhibitor C-terminal;; Xylanase inhibitor N-terminal;; Eukaryotic aspartyl protease
+TRINITY_DN217511_c0_g1	PF13405.9;PF00036.35;PF13499.9;PF13202.9;PF13833.9	EF-hand domain;; EF hand;; EF-hand domain pair;; EF hand;; EF-hand domain pair
+TRINITY_DN21807_c0_g2	PF00112.26;PF00031.24;PF08246.15	Papain family cysteine protease;; Cystatin domain;; Cathepsin propeptide inhibitor domain (I29)
+TRINITY_DN2194_c0_g2	PF03018.17	Dirigent-like protein
+TRINITY_DN22153_c0_g1	PF05899.15	EutQ-like cupin domain
+TRINITY_DN2221_c0_g1	PF06507.16;PF02362.24;PF02309.19	Auxin response factor;; B3 DNA binding domain;; AUX/IAA family
+TRINITY_DN11826_c0_g1	PF07983.16	X8 domain
+TRINITY_DN11841_c0_g2	PF00909.24;PF00909.24	Ammonium Transporter Family;; Ammonium Transporter Family
+TRINITY_DN11894_c0_g1	PF17808.4;PF00149.31;PF16656.8;PF14008.9	Fn3-like domain from Purple Acid Phosphatase;; Calcineurin-like phosphoesterase;; Purple acid Phosphatase, N-terminal domain;; Iron/zinc purple acid phosphatase-like protein C
+TRINITY_DN11927_c0_g1	PF01764.28	Lipase (class 3)
+TRINITY_DN2227_c0_g1	PF19326.2;PF19326.2;PF19326.2	AMP deaminase;; AMP deaminase;; AMP deaminase
+TRINITY_DN2233_c0_g2	PF16656.8;PF00149.31;PF14008.9;PF00149.31	Purple acid Phosphatase, N-terminal domain;; Calcineurin-like phosphoesterase;; Iron/zinc purple acid phosphatase-like protein C;; Calcineurin-like phosphoesterase
+TRINITY_DN2244_c0_g2	PF12165.11;PF00628.32	Alfin;; PHD-finger
+TRINITY_DN22472_c0_g1	PF02205.23	WH2 motif
+TRINITY_DN2248_c0_g1	PF12796.10;PF00385.27;PF13857.9;PF13637.9;PF00023.33;PF13606.9	Ankyrin repeats (3 copies);; Chromo (CHRromatin Organisation MOdifier) domain;; Ankyrin repeats (many copies);; Ankyrin repeats (many copies);; Ankyrin repeat;; Ankyrin repeat
+TRINITY_DN22614_c0_g2	PF01165.23;PF02458.18	Ribosomal protein S21;; Transferase family
+TRINITY_DN2281_c0_g1	PF00107.29;PF08240.15;PF08240.15	Zinc-binding dehydrogenase;; Alcohol dehydrogenase GroES-like domain;; Alcohol dehydrogenase GroES-like domain
+TRINITY_DN12022_c0_g1	PF00892.23	EamA-like transporter family
+TRINITY_DN12054_c0_g1	PF01095.22	Pectinesterase
+TRINITY_DN12102_c1_g1	PF00067.25	Cytochrome P450
+TRINITY_DN2299_c0_g1	PF01852.22;PF03168.16	START domain;; Late embryogenesis abundant protein
+TRINITY_DN23174_c0_g1	PF00036.35;PF13499.9;PF13833.9;PF13405.9;PF13202.9;PF12763.10;PF08976.14	EF hand;; EF-hand domain pair;; EF-hand domain pair;; EF-hand domain;; EF hand;; Cytoskeletal-regulatory complex EF hand;; EF-hand domain
+TRINITY_DN23438_c0_g3	PF00191.23	Annexin
+TRINITY_DN2352_c0_g1	PF00069.28;PF07714.20;PF13855.9;PF12799.10;PF00560.36	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; Leucine rich repeat;; Leucine Rich repeats (2 copies);; Leucine Rich Repeat
+TRINITY_DN23561_c0_g1	PF03479.18	Plants and Prokaryotes Conserved (PCC) domain
+TRINITY_DN2356_c0_g1	PF00012.23;PF06723.16;PF10712.12;PF10712.12	Hsp70 protein;; MreB/Mbl protein;; NAD-specific glutamate dehydrogenase;; NAD-specific glutamate dehydrogenase
+TRINITY_DN23616_c0_g1	PF13405.9	EF-hand domain
+TRINITY_DN2373_c0_g1	PF02223.20	Thymidylate kinase
+TRINITY_DN23839_c0_g1	PF13964.9;PF01344.28;PF13418.9;PF13415.9;PF07646.18	Kelch motif;; Kelch motif;; Galactose oxidase, central domain;; Galactose oxidase, central domain;; Kelch motif
+TRINITY_DN24031_c0_g1	PF05078.15	Protein of unknown function (DUF679)
+TRINITY_DN2403_c0_g1	PF00579.28	tRNA synthetases class I (W and Y)
+TRINITY_DN2411_c0_g1	PF01925.22	Sulfite exporter TauE/SafE
+TRINITY_DN24140_c0_g1	PF00011.24	Hsp20/alpha crystallin family
+TRINITY_DN2420_c0_g1	PF06839.15	GRF zinc finger
+TRINITY_DN24327_c0_g1	PF00089.29;PF13365.9	Trypsin;; Trypsin-like peptidase domain
+TRINITY_DN2435_c0_g1	PF00854.24	POT family
+TRINITY_DN24576_c0_g1	PF01182.23	Glucosamine-6-phosphate isomerases/6-phosphogluconolactonase
+TRINITY_DN2457_c0_g1	PF01095.22;PF04043.18	Pectinesterase;; Plant invertase/pectin methylesterase inhibitor
+TRINITY_DN24583_c0_g1	PF00407.22	Pathogenesis-related protein Bet v 1 family
+TRINITY_DN2459_c0_g2	PF07526.14;PF05920.14;PF00046.32	Associated with HOX;; Homeobox KN domain;; Homeodomain
+TRINITY_DN24644_c0_g1	PF01657.20	Salt stress response/antifungal
+TRINITY_DN24704_c0_g1	PF00992.23	Troponin
+TRINITY_DN2472_c0_g1	PF13855.9;PF12799.10;PF00560.36	Leucine rich repeat;; Leucine Rich repeats (2 copies);; Leucine Rich Repeat
+TRINITY_DN12144_c0_g1	PF07887.14;PF20451.1;PF20452.1	Calmodulin binding protein-like N-terminal domain;; Calmodulin binding protein central domain;; Calmodulin binding protein C-terminal domain
+TRINITY_DN12212_c0_g1	PF14543.9;PF14541.9;PF00026.26	Xylanase inhibitor N-terminal;; Xylanase inhibitor C-terminal;; Eukaryotic aspartyl protease
+TRINITY_DN12216_c0_g1	PF01263.23	Aldose 1-epimerase
+TRINITY_DN2479_c0_g1	PF17863.4;PF01078.24;PF00158.29;PF07728.17;PF00493.26	AAA lid domain;; Magnesium chelatase, subunit ChlI;; Sigma-54 interaction domain;; AAA domain (dynein-related subfamily);; MCM P-loop domain
+TRINITY_DN25267_c0_g1	PF13947.9;PF14380.9;PF07059.15	Wall-associated receptor kinase galacturonan-binding;; Wall-associated receptor kinase C-terminal;; Protein ENHANCED DISEASE RESISTANCE 2, C-terminal
+TRINITY_DN25432_c0_g1	PF13962.9	Domain of unknown function
+TRINITY_DN26221_c0_g1	PF13639.9;PF13923.9;PF17123.8;PF00097.28	Ring finger domain;; Zinc finger, C3HC4 type (RING finger);; RING-like zinc finger;; Zinc finger, C3HC4 type (RING finger)
+TRINITY_DN26231_c0_g2	PF05701.14	Weak chloroplast movement under blue light
+TRINITY_DN26724_c0_g1	PF01190.20	Pollen protein Ole e 1 like
+TRINITY_DN26782_c0_g1	PF00063.24;PF01576.22;PF02736.22;PF00612.30	Myosin head (motor domain);; Myosin tail;; Myosin N-terminal SH3-like domain;; IQ calmodulin-binding motif
+TRINITY_DN26849_c0_g1	PF04525.15	LURP-one-related
+TRINITY_DN26978_c0_g1	PF00462.27	Glutaredoxin
+TRINITY_DN2724_c0_g1	PF01762.24;PF02434.19	Galactosyltransferase;; Fringe-like
+TRINITY_DN27396_c0_g1	PF03000.17;PF00651.34	NPH3 family;; BTB/POZ domain
+TRINITY_DN27396_c0_g2	PF03000.17	NPH3 family
+TRINITY_DN2746_c0_g1	PF13967.9;PF14703.9;PF02714.18	Late exocytosis, associated with Golgi transport;; Cytosolic domain of 10TM putative phosphate transporter;; Calcium-dependent channel, 7TM region, putative phosphate
+TRINITY_DN27707_c0_g1	PF00249.34	Myb-like DNA-binding domain
+TRINITY_DN27719_c0_g2	PF00201.21;PF04101.19	UDP-glucoronosyl and UDP-glucosyl transferase;; Glycosyltransferase family 28 C-terminal domain
+TRINITY_DN2774_c0_g1	PF00156.30	Phosphoribosyl transferase domain
+TRINITY_DN2775_c1_g1	PF01301.22;PF17834.4;PF02449.18	Glycosyl hydrolases family 35;; Beta-sandwich domain in beta galactosidase;; Beta-galactosidase
+TRINITY_DN2788_c0_g1	PF00544.22	Pectate lyase
+TRINITY_DN279_c1_g1	PF00069.28;PF07714.20;PF13855.9;PF12799.10;PF00560.36;PF08263.15;PF13516.9	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; Leucine rich repeat;; Leucine Rich repeats (2 copies);; Leucine Rich Repeat;; Leucine rich repeat N-terminal domain;; Leucine Rich repeat
+TRINITY_DN2804_c0_g1	PF00106.28;PF13561.9;PF08659.13	short chain dehydrogenase;; Enoyl-(Acyl carrier protein) reductase;; KR domain
+TRINITY_DN2806_c0_g1	PF05558.15	DREPP plasma membrane polypeptide
+TRINITY_DN28070_c0_g1	PF00463.24;PF13714.9	Isocitrate lyase family;; Phosphoenolpyruvate phosphomutase
+TRINITY_DN2843_c0_g1	PF03634.16	TCP family transcription factor
+TRINITY_DN28465_c0_g1	PF03018.17	Dirigent-like protein
+TRINITY_DN2853_c0_g1	PF14111.9;PF14392.9	Domain of unknown function (DUF4283);; Zinc knuckle
+TRINITY_DN2853_c0_g2	PF05056.15	Protein of unknown function (DUF674)
+TRINITY_DN2860_c0_g1	PF01145.28	SPFH domain / Band 7 family
+TRINITY_DN28900_c0_g1	PF00069.28;PF07714.20;PF12819.10;PF07714.20	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; Malectin-like domain;; Protein tyrosine and serine/threonine kinase
+TRINITY_DN2922_c0_g1	PF00403.29	Heavy-metal-associated domain
+TRINITY_DN2935_c0_g1	PF00257.22	Dehydrin
+TRINITY_DN29509_c0_g1	PF02042.18;PF00564.27	RWP-RK domain;; PB1 domain
+TRINITY_DN29554_c0_g1	PF13405.9;PF13833.9;PF13499.9;PF00036.35;PF13202.9	EF-hand domain;; EF-hand domain pair;; EF-hand domain pair;; EF hand;; EF hand
+TRINITY_DN29626_c0_g1	PF00400.35	WD domain, G-beta repeat
+TRINITY_DN2966_c0_g1	PF04674.15	Phosphate-induced protein 1 conserved region
+TRINITY_DN29713_c0_g1	PF01576.22	Myosin tail
+TRINITY_DN29727_c0_g1	PF00702.29	haloacid dehalogenase-like hydrolase
+TRINITY_DN29734_c0_g1	PF03767.17	HAD superfamily, subfamily IIIB (Acid phosphatase)
+TRINITY_DN29877_c0_g1	PF00009.30;PF03143.20;PF03144.28	Elongation factor Tu GTP binding domain;; Elongation factor Tu C-terminal domain;; Elongation factor Tu domain 2
+TRINITY_DN29877_c0_g2	PF00009.30;PF03143.20;PF03144.28	Elongation factor Tu GTP binding domain;; Elongation factor Tu C-terminal domain;; Elongation factor Tu domain 2
+TRINITY_DN29877_c0_g3	PF00009.30;PF03143.20;PF03144.28	Elongation factor Tu GTP binding domain;; Elongation factor Tu C-terminal domain;; Elongation factor Tu domain 2
+TRINITY_DN3017_c0_g2	PF01824.21;PF01348.24;PF00124.22	MatK/TrnK amino terminal region;; Type II intron maturase;; Photosynthetic reaction centre protein
+TRINITY_DN30338_c0_g1	PF00403.29	Heavy-metal-associated domain
+TRINITY_DN30469_c0_g1	PF03169.18	OPT oligopeptide transporter protein
+TRINITY_DN30553_c0_g1	PF03059.19	Nicotianamine synthase protein
+TRINITY_DN30584_c0_g1	PF00106.28;PF13561.9;PF08659.13;PF13460.9;PF01370.24	short chain dehydrogenase;; Enoyl-(Acyl carrier protein) reductase;; KR domain;; NAD(P)H-binding;; NAD dependent epimerase/dehydratase family
+TRINITY_DN30746_c0_g1	PF06203.17	CCT motif
+TRINITY_DN30808_c0_g1	PF00854.24	POT family
+TRINITY_DN31408_c0_g1	PF13259.9	Protein of unknown function (DUF4050)
+TRINITY_DN31629_c0_g2	PF00091.28;PF03953.20	Tubulin/FtsZ family, GTPase domain;; Tubulin C-terminal domain
+TRINITY_DN31629_c1_g1	PF00091.28;PF03953.20	Tubulin/FtsZ family, GTPase domain;; Tubulin C-terminal domain
+TRINITY_DN31674_c0_g1	PF00704.31	Glycosyl hydrolases family 18
+TRINITY_DN32247_c0_g1	PF03936.19;PF19086.3;PF01397.24;PF01397.24	Terpene synthase family, metal binding domain;; Terpene synthase family 2, C-terminal metal binding;; Terpene synthase, N-terminal domain;; Terpene synthase, N-terminal domain
+TRINITY_DN3230_c0_g1	PF00122.23;PF00702.29;PF00403.29;PF08282.15	E1-E2 ATPase;; haloacid dehalogenase-like hydrolase;; Heavy-metal-associated domain;; haloacid dehalogenase-like hydrolase
+TRINITY_DN3230_c0_g2	PF00122.23;PF00702.29;PF00403.29	E1-E2 ATPase;; haloacid dehalogenase-like hydrolase;; Heavy-metal-associated domain
+TRINITY_DN32447_c0_g1	PF14309.9	Domain of unknown function (DUF4378)
+TRINITY_DN3256_c0_g1	PF00069.28;PF07714.20;PF00036.35;PF13499.9;PF13405.9;PF13833.9;PF13202.9;PF14658.9;PF12763.10;PF10591.12	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; EF hand;; EF-hand domain pair;; EF-hand domain;; EF-hand domain pair;; EF hand;; EF-hand domain;; Cytoskeletal-regulatory complex EF hand;; Secreted protein acidic and rich in cysteine Ca binding region
+TRINITY_DN32714_c0_g1	PF00174.22;PF03404.19;PF00175.24;PF00970.27;PF00173.31	Oxidoreductase molybdopterin binding domain;; Mo-co oxidoreductase dimerisation domain;; Oxidoreductase NAD-binding domain;; Oxidoreductase FAD-binding domain;; Cytochrome b5-like Heme/Steroid binding domain
+TRINITY_DN3272_c0_g1	PF05726.16	Pirin C-terminal cupin domain
+TRINITY_DN32761_c0_g1	PF00135.31;PF20434.1;PF07859.16	Carboxylesterase family;; BD-FAE;; alpha/beta hydrolase fold
+TRINITY_DN3282_c0_g1	PF11744.11;PF13515.9;PF04632.15;PF01988.22	Aluminium activated malate transporter;; Fusaric acid resistance protein-like;; Fusaric acid resistance protein family;; VIT family
+TRINITY_DN12371_c0_g1	PF00992.23	Troponin
+TRINITY_DN12377_c0_g1	PF01852.22	START domain
+TRINITY_DN12388_c0_g1	PF04547.15	Calcium-activated chloride channel
+TRINITY_DN12389_c0_g1	PF00089.29	Trypsin
+TRINITY_DN12496_c0_g2	PF00854.24	POT family
+TRINITY_DN12496_c1_g1	PF00137.24	ATP synthase subunit C
+TRINITY_DN3301_c0_g1	PF02536.17	mTERF
+TRINITY_DN33053_c0_g1	PF14111.9	Domain of unknown function (DUF4283)
+TRINITY_DN33542_c0_g2	PF07690.19;PF00083.27;PF06779.17	Major Facilitator Superfamily;; Sugar (and other) transporter;; Uncharacterised MFS-type transporter YbfB
+TRINITY_DN3369_c0_g1	PF03763.16	Remorin, C-terminal region
+TRINITY_DN34202_c0_g1	PF12146.11	Serine aminopeptidase, S33
+TRINITY_DN34207_c0_g2	PF00240.26;PF01599.22;PF11976.11;PF14560.9	Ubiquitin family;; Ribosomal protein S27a;; Ubiquitin-2 like Rad60 SUMO-like;; Ubiquitin-like domain
+TRINITY_DN3436_c0_g1	PF00036.35;PF13499.9;PF13405.9;PF13202.9	EF hand;; EF-hand domain pair;; EF-hand domain;; EF hand
+TRINITY_DN34484_c0_g1	PF03171.23;PF14226.9	2OG-Fe(II) oxygenase superfamily;; non-haem dioxygenase in morphine synthesis N-terminal
+TRINITY_DN3464_c0_g2	PF09258.13	Glycosyl transferase family 64 domain
+TRINITY_DN3477_c0_g1	PF07944.15	Beta-L-arabinofuranosidase, GH127
+TRINITY_DN35107_c0_g1	PF00128.27	Alpha amylase, catalytic domain
+TRINITY_DN35157_c0_g1	PF00728.25;PF14845.9	Glycosyl hydrolase family 20, catalytic domain;; beta-acetyl hexosaminidase like
+TRINITY_DN35195_c0_g1	PF00647.22;PF02798.23;PF00043.28;PF13417.9;PF13410.9	Elongation factor 1 gamma, conserved domain;; Glutathione S-transferase, N-terminal domain;; Glutathione S-transferase, C-terminal domain;; Glutathione S-transferase, N-terminal domain;; Glutathione S-transferase, C-terminal domain
+TRINITY_DN35288_c0_g1	PF13602.9	Zinc-binding dehydrogenase
+TRINITY_DN3542_c0_g1	PF01490.21;PF03222.16	Transmembrane amino acid transporter protein;; Tryptophan/tyrosine permease family
+TRINITY_DN3566_c0_g2	PF14543.9;PF00026.26;PF14541.9	Xylanase inhibitor N-terminal;; Eukaryotic aspartyl protease;; Xylanase inhibitor C-terminal
+TRINITY_DN35766_c0_g2	PF14226.9	non-haem dioxygenase in morphine synthesis N-terminal
+TRINITY_DN35820_c0_g1	PF02469.25	Fasciclin domain
+TRINITY_DN359_c0_g2	PF05042.16	Caleosin related protein
+TRINITY_DN3603_c0_g1	PF07690.19	Major Facilitator Superfamily
+TRINITY_DN36352_c0_g1	PF00854.24	POT family
+TRINITY_DN3669_c0_g1	PF00862.22;PF00534.23;PF13692.9	Sucrose synthase;; Glycosyl transferases group 1;; Glycosyl transferases group 1
+TRINITY_DN366_c1_g1	PF03188.19	Eukaryotic cytochrome b561
+TRINITY_DN3725_c0_g2	PF08423.14;PF06745.16;PF13481.9	Rad51;; KaiC;; AAA domain
+TRINITY_DN37323_c0_g1	PF03492.18	SAM dependent carboxyl methyltransferase
+TRINITY_DN3764_c0_g2	PF14368.9;PF00234.25	Probable lipid transfer;; Protease inhibitor/seed storage/LTP family
+TRINITY_DN37795_c0_g1	PF07679.19;PF13927.9;PF00047.28;PF13895.9;PF00041.24;PF07686.20;PF08205.15;PF16706.8;PF16680.8;PF00018.31	Immunoglobulin I-set domain;; Immunoglobulin domain;; Immunoglobulin domain;; Immunoglobulin domain;; Fibronectin type III domain;; Immunoglobulin V-set domain;; CD80-like C2-set immunoglobulin domain;; Izumo-like Immunoglobulin domain;; T-cell surface glycoprotein CD3 delta chain;; SH3 domain
+TRINITY_DN38002_c0_g2	PF00270.32;PF00271.34;PF04851.18	DEAD/DEAH box helicase;; Helicase conserved C-terminal domain;; Type III restriction enzyme, res subunit
+TRINITY_DN3820_c0_g1	PF06203.17;PF00383.26	CCT motif;; Cytidine and deoxycytidylate deaminase zinc-binding region
+TRINITY_DN3824_c0_g1	PF00680.23	Viral RNA-dependent RNA polymerase
+TRINITY_DN3840_c0_g1	PF01650.21;PF01650.21	Peptidase C13 family;; Peptidase C13 family
+TRINITY_DN3875_c0_g2	PF05641.15	Agenet domain
+TRINITY_DN38983_c0_g1	PF13499.9;PF13405.9	EF-hand domain pair;; EF-hand domain
+TRINITY_DN3917_c1_g1	PF04752.15	ChaC-like protein
+TRINITY_DN3949_c0_g1	PF00083.27;PF07690.19	Sugar (and other) transporter;; Major Facilitator Superfamily
+TRINITY_DN3966_c0_g1	PF13178.9;PF00612.30	Protein of unknown function (DUF4005);; IQ calmodulin-binding motif
+TRINITY_DN39920_c0_g1	PF00155.24;PF12897.10	Aminotransferase class I and II;; Aspartate amino-transferase
+TRINITY_DN4031_c0_g1	PF00311.20;PF20434.1;PF00135.31;PF07859.16;PF00311.20;PF00311.20	Phosphoenolpyruvate carboxylase;; BD-FAE;; Carboxylesterase family;; alpha/beta hydrolase fold;; Phosphoenolpyruvate carboxylase;; Phosphoenolpyruvate carboxylase
+TRINITY_DN40464_c0_g1	PF07859.16;PF20434.1;PF10340.12	alpha/beta hydrolase fold;; BD-FAE;; Steryl acetyl hydrolase
+TRINITY_DN4047_c0_g1	PF06426.17;PF00132.27;PF14602.9	Serine acetyltransferase, N-terminal;; Bacterial transferase hexapeptide (six repeats);; Hexapeptide repeat of succinyl-transferase
+TRINITY_DN4122_c0_g1	PF00230.23	Major intrinsic protein
+TRINITY_DN4163_c0_g1	PF00931.25	NB-ARC domain
+TRINITY_DN4177_c0_g1	PF00657.25	GDSL-like Lipase/Acylhydrolase
+TRINITY_DN41999_c1_g1	PF05553.14	Cotton fibre expressed protein
+TRINITY_DN42018_c0_g1	PF06404.15	Phytosulfokine precursor protein (PSK)
+TRINITY_DN12607_c0_g1	PF05641.15	Agenet domain
+TRINITY_DN12693_c0_g1	PF00022.22	Actin
+TRINITY_DN12693_c2_g2	PF00022.22	Actin
+TRINITY_DN42081_c1_g1	PF00137.24	ATP synthase subunit C
+TRINITY_DN4256_c0_g2	PF00403.29	Heavy-metal-associated domain
+TRINITY_DN4258_c0_g1	PF01379.23;PF03900.18	Porphobilinogen deaminase, dipyromethane cofactor binding domain;; Porphobilinogen deaminase, C-terminal domain
+TRINITY_DN4327_c0_g1	PF04144.16	SCAMP family
+TRINITY_DN432_c0_g2	PF00261.23;PF12718.10	Tropomyosin;; Tropomyosin like
+TRINITY_DN432_c0_g3	PF00261.23;PF12718.10	Tropomyosin;; Tropomyosin like
+TRINITY_DN43394_c0_g1	PF00210.27	Ferritin-like domain
+TRINITY_DN4413_c1_g1	PF00107.29;PF13602.9;PF16884.8;PF16884.8	Zinc-binding dehydrogenase;; Zinc-binding dehydrogenase;; N-terminal domain of oxidoreductase;; N-terminal domain of oxidoreductase
+TRINITY_DN44144_c0_g1	PF05553.14;PF14364.9	Cotton fibre expressed protein;; Domain of unknown function (DUF4408)
+TRINITY_DN4447_c0_g1	PF13424.9;PF13176.9;PF00515.31;PF07719.20	Tetratricopeptide repeat;; Tetratricopeptide repeat;; Tetratricopeptide repeat;; Tetratricopeptide repeat
+TRINITY_DN44499_c0_g1	PF13855.9;PF12799.10;PF13306.9;PF00560.36;PF13516.9	Leucine rich repeat;; Leucine Rich repeats (2 copies);; BspA type Leucine rich repeat region (6 copies);; Leucine Rich Repeat;; Leucine Rich repeat
+TRINITY_DN4460_c0_g1	PF00722.24;PF06955.15	Glycosyl hydrolases family 16;; Xyloglucan endo-transglycosylase (XET) C-terminus
+TRINITY_DN45009_c0_g1	PF14497.9;PF02798.23;PF00043.28;PF13417.9	Glutathione S-transferase, C-terminal domain;; Glutathione S-transferase, N-terminal domain;; Glutathione S-transferase, C-terminal domain;; Glutathione S-transferase, N-terminal domain
+TRINITY_DN45234_c0_g3	PF03947.21;PF00181.26	Ribosomal Proteins L2, C-terminal domain;; Ribosomal Proteins L2, RNA binding domain
+TRINITY_DN4535_c0_g1	PF00122.23;PF00702.29;PF00690.29	E1-E2 ATPase;; haloacid dehalogenase-like hydrolase;; Cation transporter/ATPase, N-terminus
+TRINITY_DN4548_c0_g2	PF00085.23;PF13098.9	Thioredoxin;; Thioredoxin-like domain
+TRINITY_DN4556_c0_g1	PF00651.34	BTB/POZ domain
+TRINITY_DN45578_c0_g1	PF04043.18;PF01095.22;PF01095.22	Plant invertase/pectin methylesterase inhibitor;; Pectinesterase;; Pectinesterase
+TRINITY_DN4564_c1_g1	PF03953.20;PF00091.28	Tubulin C-terminal domain;; Tubulin/FtsZ family, GTPase domain
+TRINITY_DN4570_c0_g1	PF00010.29	Helix-loop-helix DNA-binding domain
+TRINITY_DN4590_c0_g1	PF02365.18	No apical meristem (NAM) protein
+TRINITY_DN4600_c0_g1	PF10237.12	Probable N6-adenine methyltransferase
+TRINITY_DN461_c0_g1	PF01699.27	Sodium/calcium exchanger protein
+TRINITY_DN4643_c1_g1	PF04511.18	Der1-like family
+TRINITY_DN46494_c0_g1	PF01485.24;PF00097.28	IBR domain, a half RING-finger domain;; Zinc finger, C3HC4 type (RING finger)
+TRINITY_DN46653_c0_g1	PF13855.9;PF13306.9;PF12799.10;PF13516.9;PF00560.36	Leucine rich repeat;; BspA type Leucine rich repeat region (6 copies);; Leucine Rich repeats (2 copies);; Leucine Rich repeat;; Leucine Rich Repeat
+TRINITY_DN47188_c0_g1	PF00069.28;PF13855.9;PF07714.20;PF12799.10;PF00560.36;PF03109.19;PF08263.15	Protein kinase domain;; Leucine rich repeat;; Protein tyrosine and serine/threonine kinase;; Leucine Rich repeats (2 copies);; Leucine Rich Repeat;; ABC1 atypical kinase-like domain;; Leucine rich repeat N-terminal domain
+TRINITY_DN4753_c0_g1	PF01439.21	Metallothionein
+TRINITY_DN4839_c0_g1	PF02115.20;PF02115.20	RHO protein GDP dissociation inhibitor;; RHO protein GDP dissociation inhibitor
+TRINITY_DN4852_c0_g1	PF03169.18	OPT oligopeptide transporter protein
+TRINITY_DN5036_c0_g2	PF11998.11	Low psii accumulation1 / Rep27
+TRINITY_DN5057_c1_g1	PF13640.9;PF00149.31	2OG-Fe(II) oxygenase superfamily;; Calcineurin-like phosphoesterase
+TRINITY_DN5098_c0_g1	PF00412.25	LIM domain
+TRINITY_DN511_c0_g1	PF06200.17	tify domain
+TRINITY_DN5138_c0_g1	PF00847.23	AP2 domain
+TRINITY_DN516_c0_g1	PF02225.25	PA domain
+TRINITY_DN5171_c0_g1	PF03492.18	SAM dependent carboxyl methyltransferase
+TRINITY_DN52024_c0_g1	PF00151.22	Lipase
+TRINITY_DN12778_c0_g1	PF00407.22	Pathogenesis-related protein Bet v 1 family
+TRINITY_DN1281_c0_g1	PF07727.17;PF13976.9;PF00665.29	Reverse transcriptase (RNA-dependent DNA polymerase);; GAG-pre-integrase domain;; Integrase core domain
+TRINITY_DN5286_c0_g1	PF00504.24	Chlorophyll A-B binding protein
+TRINITY_DN5295_c0_g1	PF00191.23;PF00191.23	Annexin;; Annexin
+TRINITY_DN53273_c0_g2	PF14226.9;PF03171.23	non-haem dioxygenase in morphine synthesis N-terminal;; 2OG-Fe(II) oxygenase superfamily
+TRINITY_DN53464_c0_g1	PF00217.22;PF02807.18	ATP:guanido phosphotransferase, C-terminal catalytic domain;; ATP:guanido phosphotransferase, N-terminal domain
+TRINITY_DN5354_c0_g1	PF01040.21	UbiA prenyltransferase family
+TRINITY_DN5367_c0_g1	PF01061.27;PF00005.30;PF08370.14;PF19055.3;PF13304.9;PF14510.9;PF00004.32	ABC-2 type transporter;; ABC transporter;; Plant PDR ABC transporter associated;; ABC-2 type transporter;; AAA domain, putative AbiEii toxin, Type IV TA system;; ABC-transporter N-terminal;; ATPase family associated with various cellular activities (AAA)
+TRINITY_DN536_c1_g1	PF13855.9;PF12799.10;PF00069.28;PF07714.20;PF08263.15;PF00560.36;PF07714.20	Leucine rich repeat;; Leucine Rich repeats (2 copies);; Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; Leucine rich repeat N-terminal domain;; Leucine Rich Repeat;; Protein tyrosine and serine/threonine kinase
+TRINITY_DN5387_c0_g2	PF05691.15;PF05691.15	Raffinose synthase or seed imbibition protein Sip1;; Raffinose synthase or seed imbibition protein Sip1
+TRINITY_DN5403_c1_g1	PF01553.24	Acyltransferase
+TRINITY_DN5410_c0_g1	PF14547.9;PF14368.9;PF00234.25	Hydrophobic seed protein;; Probable lipid transfer;; Protease inhibitor/seed storage/LTP family
+TRINITY_DN5427_c0_g1	PF01501.23;PF01501.23	Glycosyl transferase family 8;; Glycosyl transferase family 8
+TRINITY_DN5460_c0_g1	PF02182.20;PF00856.31;PF05033.19	SAD/SRA domain;; SET domain;; Pre-SET motif
+TRINITY_DN548_c0_g2	PF00069.28;PF07714.20;PF01453.27;PF08276.14	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; D-mannose binding lectin;; PAN-like domain
+TRINITY_DN55419_c0_g1	PF00067.25	Cytochrome P450
+TRINITY_DN554_c0_g1	PF00481.24	Protein phosphatase 2C
+TRINITY_DN55747_c0_g1	PF00884.26;PF01663.25	Sulfatase;; Type I phosphodiesterase / nucleotide pyrophosphatase
+TRINITY_DN56684_c0_g2	PF00293.31	NUDIX domain
+TRINITY_DN5671_c0_g1	PF00122.23;PF00702.29;PF00690.29	E1-E2 ATPase;; haloacid dehalogenase-like hydrolase;; Cation transporter/ATPase, N-terminus
+TRINITY_DN5675_c0_g1	PF01370.24	NAD dependent epimerase/dehydratase family
+TRINITY_DN5682_c0_g2	PF00847.23	AP2 domain
+TRINITY_DN5684_c0_g1	PF00680.23;PF00910.25;PF00073.23;PF08762.13;PF00915.23	Viral RNA-dependent RNA polymerase;; RNA helicase;; picornavirus capsid protein;; CRPV capsid protein like;; Calicivirus coat protein
+TRINITY_DN5696_c0_g3	PF03760.18	Late embryogenesis abundant (LEA) group 1
+TRINITY_DN5701_c0_g1	PF04749.20	PLAC8 family
+TRINITY_DN57333_c0_g2	PF15868.8	Transcription activator MBF2
+TRINITY_DN5741_c0_g1	PF01554.21	MatE
+TRINITY_DN5742_c0_g1	PF00069.28;PF07714.20;PF03109.19	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; ABC1 atypical kinase-like domain
+TRINITY_DN57457_c0_g1	PF00135.31;PF20434.1;PF07859.16	Carboxylesterase family;; BD-FAE;; alpha/beta hydrolase fold
+TRINITY_DN575_c0_g2	PF00069.28;PF07714.20	Protein kinase domain;; Protein tyrosine and serine/threonine kinase
+TRINITY_DN5825_c0_g1	PF00069.28;PF07714.20;PF01453.27	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; D-mannose binding lectin
+TRINITY_DN5843_c0_g1	PF06200.17;PF09425.13	tify domain;; Jas motif
+TRINITY_DN58454_c0_g1	PF07690.19	Major Facilitator Superfamily
+TRINITY_DN5851_c0_g2	PF02309.19	AUX/IAA family
+TRINITY_DN5851_c2_g1	PF03106.18	WRKY DNA -binding domain
+TRINITY_DN5866_c0_g1	PF00481.24	Protein phosphatase 2C
+TRINITY_DN5900_c0_g1	PF07727.17;PF13976.9;PF00665.29;PF14244.9;PF03732.20	Reverse transcriptase (RNA-dependent DNA polymerase);; GAG-pre-integrase domain;; Integrase core domain;; gag-polypeptide of LTR copia-type;; Retrotransposon gag protein
+TRINITY_DN5924_c0_g1	PF00255.22;PF08534.13;PF00578.24	Glutathione peroxidase;; Redoxin;; AhpC/TSA family
+TRINITY_DN5994_c0_g1	PF07173.15	Glycine-rich domain-containing protein-like
+TRINITY_DN60105_c0_g2	PF00036.35;PF13202.9;PF13499.9;PF13405.9;PF13833.9;PF10591.12;PF12763.10	EF hand;; EF hand;; EF-hand domain pair;; EF-hand domain;; EF-hand domain pair;; Secreted protein acidic and rich in cysteine Ca binding region;; Cytoskeletal-regulatory complex EF hand
+TRINITY_DN6064_c0_g1	PF00004.32;PF17862.4;PF05496.15;PF07728.17	ATPase family associated with various cellular activities (AAA);; AAA+ lid domain;; Holliday junction DNA helicase RuvB P-loop domain;; AAA domain (dynein-related subfamily)
+TRINITY_DN6133_c0_g1	PF00490.24	Delta-aminolevulinic acid dehydratase
+TRINITY_DN614_c2_g1	PF02365.18	No apical meristem (NAM) protein
+TRINITY_DN6162_c0_g2	PF02212.21	Dynamin GTPase effector domain
+TRINITY_DN6210_c0_g1	PF13460.9	NAD(P)H-binding
+TRINITY_DN6230_c0_g1	PF00262.21	Calreticulin family
+TRINITY_DN6263_c0_g1	PF07821.15;PF00128.27	Alpha-amylase C-terminal beta-sheet domain;; Alpha amylase, catalytic domain
+TRINITY_DN6281_c0_g3	PF00447.20	HSF-type DNA-binding
+TRINITY_DN634_c0_g1	PF00069.28;PF07714.20;PF00582.29	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; Universal stress protein family
+TRINITY_DN6356_c0_g2	PF00137.24	ATP synthase subunit C
+TRINITY_DN6393_c0_g1	PF00067.25	Cytochrome P450
+TRINITY_DN12981_c0_g1	PF00230.23	Major intrinsic protein
+TRINITY_DN13004_c0_g1	PF00305.22	Lipoxygenase
+TRINITY_DN13018_c0_g1	PF07679.19;PF13927.9;PF13895.9;PF00047.28;PF08205.15;PF07686.20	Immunoglobulin I-set domain;; Immunoglobulin domain;; Immunoglobulin domain;; Immunoglobulin domain;; CD80-like C2-set immunoglobulin domain;; Immunoglobulin V-set domain
+TRINITY_DN130638_c0_g1	PF00083.27;PF07690.19	Sugar (and other) transporter;; Major Facilitator Superfamily
+TRINITY_DN6467_c0_g1	PF13639.9	Ring finger domain
+TRINITY_DN6518_c0_g1	PF03982.16	Diacylglycerol acyltransferase
+TRINITY_DN6546_c0_g2	PF04146.18	YT521-B-like domain
+TRINITY_DN6601_c0_g1	PF00282.22	Pyridoxal-dependent decarboxylase conserved domain
+TRINITY_DN6608_c0_g2	PF00285.24;PF00549.22;PF13607.9;PF02629.22	Citrate synthase, C-terminal domain;; CoA-ligase;; Succinyl-CoA ligase like flavodoxin domain;; CoA binding domain
+TRINITY_DN6636_c0_g1	PF01190.20	Pollen protein Ole e 1 like
+TRINITY_DN6649_c0_g1	PF04576.18	Zein-binding
+TRINITY_DN66805_c0_g1	PF13326.9	Photosystem II Pbs27
+TRINITY_DN6681_c0_g1	PF00076.25	RNA recognition motif. (a.k.a. RRM, RBD, or RNP domain)
+TRINITY_DN6706_c0_g1	PF01494.22;PF13450.9;PF00498.29	FAD binding domain;; NAD(P)-binding Rossmann-like domain;; FHA domain
+TRINITY_DN6754_c0_g1	PF00924.21	Mechanosensitive ion channel
+TRINITY_DN6760_c0_g1	PF01738.21	Dienelactone hydrolase family
+TRINITY_DN6805_c1_g1	PF00081.25;PF02777.21	Iron/manganese superoxide dismutases, alpha-hairpin domain;; Iron/manganese superoxide dismutases, C-terminal domain
+TRINITY_DN68449_c1_g1	PF00333.23;PF03719.18	Ribosomal protein S5, N-terminal domain;; Ribosomal protein S5, C-terminal domain
+TRINITY_DN6857_c0_g1	PF00664.26;PF00005.30;PF01926.26;PF01935.20	ABC transporter transmembrane region;; ABC transporter;; 50S ribosome-binding GTPase;; Helicase HerA, central domain
+TRINITY_DN68719_c0_g1	PF12776.10	Myb/SANT-like DNA-binding domain
+TRINITY_DN6882_c0_g1	PF01344.28;PF13964.9;PF13418.9;PF13415.9	Kelch motif;; Kelch motif;; Galactose oxidase, central domain;; Galactose oxidase, central domain
+TRINITY_DN6882_c1_g1	PF01040.21	UbiA prenyltransferase family
+TRINITY_DN68991_c0_g1	PF00400.35	WD domain, G-beta repeat
+TRINITY_DN6934_c1_g1	PF02365.18	No apical meristem (NAM) protein
+TRINITY_DN6944_c0_g1	PF00194.24	Eukaryotic-type carbonic anhydrase
+TRINITY_DN6970_c0_g1	PF00168.33;PF10358.12	C2 domain;; N-terminal C2 in EEIG1 and EHBP1 proteins
+TRINITY_DN6971_c0_g1	PF06974.16;PF06974.16	WS/DGAT C-terminal domain;; WS/DGAT C-terminal domain
+TRINITY_DN69_c0_g1	PF00083.27;PF07690.19	Sugar (and other) transporter;; Major Facilitator Superfamily
+TRINITY_DN7010_c0_g1	PF00081.25	Iron/manganese superoxide dismutases, alpha-hairpin domain
+TRINITY_DN7010_c0_g2	PF02777.21	Iron/manganese superoxide dismutases, C-terminal domain
+TRINITY_DN7020_c0_g1	PF01657.20;PF00069.28;PF07714.20;PF07714.20	Salt stress response/antifungal;; Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; Protein tyrosine and serine/threonine kinase
+TRINITY_DN7020_c0_g2	PF01657.20;PF07714.20;PF00069.28;PF07714.20	Salt stress response/antifungal;; Protein tyrosine and serine/threonine kinase;; Protein kinase domain;; Protein tyrosine and serine/threonine kinase
+TRINITY_DN7117_c0_g1	PF06404.15	Phytosulfokine precursor protein (PSK)
+TRINITY_DN7126_c2_g2	PF00083.27;PF07690.19	Sugar (and other) transporter;; Major Facilitator Superfamily
+TRINITY_DN71822_c0_g1	PF00122.23;PF00689.24;PF00690.29;PF00702.29;PF13246.9;PF08282.15;PF12710.10	E1-E2 ATPase;; Cation transporting ATPase, C-terminus;; Cation transporter/ATPase, N-terminus;; haloacid dehalogenase-like hydrolase;; Cation transport ATPase (P-type);; haloacid dehalogenase-like hydrolase;; haloacid dehalogenase-like hydrolase
+TRINITY_DN72044_c0_g1	PF02485.24	Core-2/I-Branching enzyme
+TRINITY_DN723_c0_g1	PF00862.22;PF00534.23;PF13692.9	Sucrose synthase;; Glycosyl transferases group 1;; Glycosyl transferases group 1
+TRINITY_DN7268_c0_g1	PF00892.23	EamA-like transporter family
+TRINITY_DN7369_c0_g2	PF00083.27;PF07690.19	Sugar (and other) transporter;; Major Facilitator Superfamily
+TRINITY_DN74547_c0_g1	PF01048.23	Phosphorylase superfamily
+TRINITY_DN7469_c0_g1	PF00641.21	Zn-finger in Ran binding protein and others
+TRINITY_DN75050_c0_g1	PF14497.9;PF02798.23;PF00043.28;PF13417.9	Glutathione S-transferase, C-terminal domain;; Glutathione S-transferase, N-terminal domain;; Glutathione S-transferase, C-terminal domain;; Glutathione S-transferase, N-terminal domain
+TRINITY_DN7543_c0_g1	PF01169.22	Uncharacterized protein family UPF0016
+TRINITY_DN7551_c0_g1	PF03283.16;PF03283.16	Pectinacetylesterase;; Pectinacetylesterase
+TRINITY_DN7616_c0_g1	PF00012.23;PF06723.16	Hsp70 protein;; MreB/Mbl protein
+TRINITY_DN7618_c0_g1	PF15929.8	Myofilin
+TRINITY_DN7649_c0_g1	PF01419.20	Jacalin-like lectin domain
+TRINITY_DN7672_c0_g2	PF00201.21	UDP-glucoronosyl and UDP-glucosyl transferase
+TRINITY_DN76824_c0_g1	PF00170.24;PF07716.18	bZIP transcription factor;; Basic region leucine zipper
+TRINITY_DN7692_c0_g1	PF08590.13	Domain of unknown function (DUF1771)
+TRINITY_DN7713_c0_g1	PF00201.21	UDP-glucoronosyl and UDP-glucosyl transferase
+TRINITY_DN7735_c0_g3	PF00234.25;PF14368.9	Protease inhibitor/seed storage/LTP family;; Probable lipid transfer
+TRINITY_DN7766_c0_g1	PF16913.8	Purine nucleobase transmembrane transport
+TRINITY_DN77_c0_g2	PF02866.21;PF00056.26	lactate/malate dehydrogenase, alpha/beta C-terminal domain;; lactate/malate dehydrogenase, NAD binding domain
+TRINITY_DN7816_c2_g1	PF06813.16	Nodulin-like
+TRINITY_DN7843_c1_g2	PF00153.30	Mitochondrial carrier protein
+TRINITY_DN7961_c0_g1	PF03169.18	OPT oligopeptide transporter protein
+TRINITY_DN7973_c0_g1	PF13905.9;PF13905.9;PF03107.19	Thioredoxin-like;; Thioredoxin-like;; C1 domain
+TRINITY_DN8087_c0_g1	PF00892.23	EamA-like transporter family
+TRINITY_DN81326_c0_g1	PF13855.9	Leucine rich repeat
+TRINITY_DN81990_c0_g1	PF00089.29;PF13365.9	Trypsin;; Trypsin-like peptidase domain
+TRINITY_DN82051_c0_g1	PF00067.25	Cytochrome P450
+TRINITY_DN8256_c0_g1	PF04481.15	Protein of unknown function (DUF561)
+TRINITY_DN8259_c0_g1	PF08417.15;PF00355.29;PF19112.3	Pheophorbide a oxygenase;; Rieske [2Fe-2S] domain;; Vanillate O-demethylase oxygenase C-terminal domain
+TRINITY_DN8346_c0_g2	PF00931.25	NB-ARC domain
+TRINITY_DN8355_c0_g1	PF04185.17	Phosphoesterase family
+TRINITY_DN8373_c0_g1	PF02902.22;PF02902.22;PF03004.17	Ulp1 protease family, C-terminal catalytic domain;; Ulp1 protease family, C-terminal catalytic domain;; Plant transposase (Ptta/En/Spm family)
+TRINITY_DN8382_c0_g2	PF00069.28;PF07714.20;PF00008.30;PF07645.18;PF13947.9;PF12662.10;PF08488.14	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; EGF-like domain;; Calcium-binding EGF domain;; Wall-associated receptor kinase galacturonan-binding;; Complement Clr-like EGF-like;; Wall-associated kinase
+TRINITY_DN83971_c0_g1	PF00318.23;PF16122.8	Ribosomal protein S2;; 40S ribosomal protein SA C-terminus
+TRINITY_DN8424_c0_g1	PF13839.9;PF14416.9	GDSL/SGNH-like Acyl-Esterase family found in Pmr5 and Cas1p;; PMR5 N terminal Domain
+TRINITY_DN8427_c0_g1	PF03732.20;PF13650.9	Retrotransposon gag protein;; Aspartyl protease
+TRINITY_DN8435_c0_g1	PF03647.16;PF14244.9	Transmembrane proteins 14C;; gag-polypeptide of LTR copia-type
+TRINITY_DN8476_c0_g1	PF00067.25	Cytochrome P450
+TRINITY_DN856_c0_g2	PF00650.23	CRAL/TRIO domain
+TRINITY_DN86175_c0_g2	PF00067.25	Cytochrome P450
+TRINITY_DN8653_c0_g1	PF01734.25	Patatin-like phospholipase
+TRINITY_DN8687_c0_g1	PF08241.15;PF13649.9;PF13489.9;PF13847.9;PF02353.23;PF08242.15;PF01209.21	Methyltransferase domain;; Methyltransferase domain;; Methyltransferase domain;; Methyltransferase domain;; Mycolic acid cyclopropane synthetase;; Methyltransferase domain;; ubiE/COQ5 methyltransferase family
+TRINITY_DN870_c0_g1	PF00916.23;PF01740.24	Sulfate permease family;; STAS domain
+TRINITY_DN8721_c0_g1	PF13833.9	EF-hand domain pair
+TRINITY_DN8805_c1_g1	PF03330.21	Lytic transglycolase
+TRINITY_DN880_c0_g1	PF00854.24	POT family
+TRINITY_DN8839_c0_g1	PF07168.14	Ureide permease
+TRINITY_DN8859_c0_g1	PF07724.17	AAA domain (Cdc48 subfamily)
+TRINITY_DN8872_c0_g1	PF13041.9;PF12854.10;PF01535.23;PF13812.9;PF17177.7;PF10037.12	PPR repeat family;; PPR repeat;; PPR repeat;; Pentatricopeptide repeat domain;; Pentacotripeptide-repeat region of PRORP;; Mitochondrial 28S ribosomal protein S27
+TRINITY_DN88967_c0_g1	PF00704.31	Glycosyl hydrolases family 18
+TRINITY_DN89278_c0_g1	PF03760.18	Late embryogenesis abundant (LEA) group 1
+TRINITY_DN8931_c0_g1	PF01094.31;PF13458.9;PF00060.29;PF00497.23	Receptor family ligand binding region;; Periplasmic binding protein;; Ligand-gated ion channel;; Bacterial extracellular solute-binding proteins, family 3
+TRINITY_DN9006_c0_g1	PF01535.23;PF13041.9;PF12854.10;PF13812.9;PF20431.1;PF17177.7;PF14559.9;PF13428.9;PF13176.9	PPR repeat;; PPR repeat family;; PPR repeat;; Pentatricopeptide repeat domain;; E motif;; Pentacotripeptide-repeat region of PRORP;; Tetratricopeptide repeat;; Tetratricopeptide repeat;; Tetratricopeptide repeat
+TRINITY_DN90142_c0_g1	PF00573.25;PF14374.9	Ribosomal protein L4/L1 family;; 60S ribosomal protein L4 C-terminal domain
+TRINITY_DN9016_c0_g1	PF07714.20;PF00069.28;PF00954.23;PF01453.27;PF08276.14;PF03109.19	Protein tyrosine and serine/threonine kinase;; Protein kinase domain;; S-locus glycoprotein domain;; D-mannose binding lectin;; PAN-like domain;; ABC1 atypical kinase-like domain
+TRINITY_DN9109_c0_g1	PF08392.15;PF08541.13;PF02797.18	FAE1/Type III polyketide synthase-like protein;; 3-Oxoacyl-[acyl-carrier-protein (ACP)] synthase III C terminal;; Chalcone and stilbene synthases, C-terminal domain
+TRINITY_DN91184_c0_g1	PF00274.22	Fructose-bisphosphate aldolase class-I
+TRINITY_DN13330_c0_g1	PF00262.21	Calreticulin family
+TRINITY_DN13425_c0_g1	PF00083.27;PF07690.19;PF00083.27	Sugar (and other) transporter;; Major Facilitator Superfamily;; Sugar (and other) transporter
+TRINITY_DN9193_c0_g1	PF00069.28;PF07714.20;PF01453.27;PF00954.23;PF00024.29	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; D-mannose binding lectin;; S-locus glycoprotein domain;; PAN domain
+TRINITY_DN9382_c0_g1	PF08212.15;PF00061.26	Lipocalin-like domain;; Lipocalin / cytosolic fatty-acid binding protein family
+TRINITY_DN9443_c0_g1	PF02535.25	ZIP Zinc transporter
+TRINITY_DN95065_c0_g1	PF00135.31;PF20434.1;PF07859.16	Carboxylesterase family;; BD-FAE;; alpha/beta hydrolase fold
+TRINITY_DN9533_c0_g1	PF06757.16	Insect allergen related repeat, nitrile-specifier detoxification
+TRINITY_DN9754_c0_g1	PF02576.20	RimP N-terminal domain
+TRINITY_DN97716_c0_g1	PF01027.23	Inhibitor of apoptosis-promoting Bax1
+TRINITY_DN9860_c0_g1	PF02535.25;PF02535.25	ZIP Zinc transporter;; ZIP Zinc transporter
+TRINITY_DN9888_c0_g1	PF13442.9	Cytochrome C oxidase, cbb3-type, subunit III
+TRINITY_DN10181_c0_g1	PF13460.9;PF05368.16;PF01370.24;PF01073.22;PF07993.15;PF02719.18	NAD(P)H-binding;; NmrA-like family;; NAD dependent epimerase/dehydratase family;; 3-beta hydroxysteroid dehydrogenase/isomerase family;; Male sterility protein;; Polysaccharide biosynthesis protein
+TRINITY_DN10194_c0_g2	PF12357.11;PF00614.25;PF00168.33;PF13091.9	Phospholipase D C terminal;; Phospholipase D Active site motif;; C2 domain;; PLD-like domain
+TRINITY_DN10203_c0_g1	PF04398.15	Protein of unknown function, DUF538
+TRINITY_DN10278_c0_g1	PF00335.23	Tetraspanin family
+TRINITY_DN10282_c0_g1	PF04720.15	PDDEXK-like family of unknown function
+TRINITY_DN1032_c2_g1	PF00892.23	EamA-like transporter family
+TRINITY_DN103324_c0_g1	PF00153.30	Mitochondrial carrier protein
+TRINITY_DN10349_c0_g1	PF13976.9;PF00665.29;PF14223.9;PF07727.17	GAG-pre-integrase domain;; Integrase core domain;; gag-polypeptide of LTR copia-type;; Reverse transcriptase (RNA-dependent DNA polymerase)
+TRINITY_DN103582_c0_g1	PF00249.34;PF13921.9	Myb-like DNA-binding domain;; Myb-like DNA-binding domain
+TRINITY_DN13704_c0_g1	PF06136.16	Protein SOSEKI, plant
+TRINITY_DN13808_c0_g1	PF00069.28;PF07714.20;PF03109.19	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; ABC1 atypical kinase-like domain
+TRINITY_DN13816_c0_g1	PF14547.9;PF14368.9;PF00234.25	Hydrophobic seed protein;; Probable lipid transfer;; Protease inhibitor/seed storage/LTP family
+TRINITY_DN13848_c0_g1	PF01039.25;PF06833.14	Carboxyl transferase domain;; Malonate decarboxylase gamma subunit (MdcE)
+TRINITY_DN13893_c0_g1	PF00171.25;PF00171.25	Aldehyde dehydrogenase family;; Aldehyde dehydrogenase family
+TRINITY_DN13905_c0_g1	PF00071.25;PF08477.16;PF00025.24;PF01926.26;PF04670.15	Ras family;; Ras of Complex, Roc, domain of DAPkinase;; ADP-ribosylation factor family;; 50S ribosome-binding GTPase;; Gtr1/RagA G protein conserved region
+TRINITY_DN13956_c0_g1	PF00724.23	NADH:flavin oxidoreductase / NADH oxidase family
+TRINITY_DN13981_c0_g1	PF04727.16	ELMO/CED-12 family
+TRINITY_DN14024_c0_g1	PF01764.28;PF18117.4	Lipase (class 3);; Enhanced disease susceptibility 1 protein EP domain
+TRINITY_DN1407_c0_g1	PF02362.24;PF07496.18	B3 DNA binding domain;; CW-type Zinc Finger
+TRINITY_DN14144_c0_g1	PF02453.20	Reticulon
+TRINITY_DN14225_c0_g1	PF00128.27	Alpha amylase, catalytic domain
+TRINITY_DN14241_c0_g1	PF14368.9;PF00234.25	Probable lipid transfer;; Protease inhibitor/seed storage/LTP family
+TRINITY_DN14251_c0_g1	PF01190.20	Pollen protein Ole e 1 like
+TRINITY_DN14293_c0_g1	PF14368.9;PF00234.25	Probable lipid transfer;; Protease inhibitor/seed storage/LTP family
+TRINITY_DN14468_c0_g1	PF00225.26;PF11995.11;PF16796.8	Kinesin motor domain;; Domain of unknown function (DUF3490);; Microtubule binding
+TRINITY_DN1458_c0_g1	PF00069.28;PF07714.20;PF13947.9	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; Wall-associated receptor kinase galacturonan-binding
+TRINITY_DN1458_c0_g2	PF00069.28;PF07714.20;PF13947.9	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; Wall-associated receptor kinase galacturonan-binding
+TRINITY_DN1471_c0_g2	PF00320.30	GATA zinc finger
+TRINITY_DN1481_c0_g3	PF07983.16	X8 domain
+TRINITY_DN14857_c0_g1	PF03514.17	GRAS domain family
+TRINITY_DN1488_c0_g1	PF12732.10;PF20421.1;PF12699.10;PF12699.10	YtxH-like protein;; DHR-2, Lobe C;; phiKZ-like phage internal head proteins;; phiKZ-like phage internal head proteins
+TRINITY_DN14944_c0_g1	PF00240.26;PF11976.11;PF14560.9;PF18396.4;PF13881.9;PF10790.12;PF18037.4;PF10302.12;PF11069.11;PF06234.15;PF11545.11;PF02821.19;PF20147.2;PF13860.9;PF06427.14;PF18036.4;PF12977.10;PF10549.12;PF17957.4;PF17529.5;PF17967.4	Ubiquitin family;; Ubiquitin-2 like Rad60 SUMO-like;; Ubiquitin-like domain;; TANK binding kinase 1 ubiquitin-like domain;; Ubiquitin-2 like Rad60 SUMO-like;; Protein of Unknown function (DUF2604);; Ubiquitin-like domain;; DSC E3 ubiquitin ligase complex subunit 3, ubiquitin-like domain;; Cilia- and flagella-associated protein 298;; Toluene-4-monooxygenase system protein B (TmoB);; Cell surface heme-binding protein Shp;; Staphylokinase/Streptokinase family;; Crinkler effector protein N-terminal domain;; FlgD Ig-like domain;; UDP-glucose:Glycoprotein Glucosyltransferase;; Ubiquitin-like domain;; Domain of Unknown Function with PDB structure (DUF3861);; ORF11CD3 domain;; Bacterial Ig domain;; Family of unknown function (DUF5450);; Pullulanase N2 domain
+TRINITY_DN14991_c4_g1	PF01015.21	Ribosomal S3Ae family
+TRINITY_DN149_c0_g2	PF00230.23	Major intrinsic protein
+TRINITY_DN15061_c0_g1	PF00481.24	Protein phosphatase 2C
+TRINITY_DN15098_c0_g1	PF12796.10;PF13637.9;PF11834.11;PF00520.34;PF00023.33;PF13857.9;PF13606.9;PF00027.32;PF07885.19	Ankyrin repeats (3 copies);; Ankyrin repeats (many copies);; KHA, dimerisation domain of potassium ion channel;; Ion transport protein;; Ankyrin repeat;; Ankyrin repeats (many copies);; Ankyrin repeat;; Cyclic nucleotide-binding domain;; Ion channel
+TRINITY_DN15160_c0_g1	PF13855.9;PF12799.10;PF00560.36;PF08263.15;PF13516.9	Leucine rich repeat;; Leucine Rich repeats (2 copies);; Leucine Rich Repeat;; Leucine rich repeat N-terminal domain;; Leucine Rich repeat
+TRINITY_DN15161_c0_g1	PF00583.28;PF13673.10;PF13508.10;PF08445.13	Acetyltransferase (GNAT) family;; Acetyltransferase (GNAT) domain;; Acetyltransferase (GNAT) domain;; FR47-like protein
+TRINITY_DN1521_c2_g1	PF12796.10;PF00023.33;PF13637.9;PF13857.9;PF13606.9;PF00004.32	Ankyrin repeats (3 copies);; Ankyrin repeat;; Ankyrin repeats (many copies);; Ankyrin repeats (many copies);; Ankyrin repeat;; ATPase family associated with various cellular activities (AAA)
+TRINITY_DN1529_c0_g1	PF00069.28;PF07714.20;PF12799.10;PF13855.9;PF00560.36;PF09415.13	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; Leucine Rich repeats (2 copies);; Leucine rich repeat;; Leucine Rich Repeat;; CENP-S associating Centromere protein X
+TRINITY_DN15315_c0_g1	PF00246.27;PF02244.19	Zinc carboxypeptidase;; Carboxypeptidase activation peptide
+TRINITY_DN15365_c0_g1	PF00403.29	Heavy-metal-associated domain
+TRINITY_DN15380_c0_g1	PF00011.24;PF17886.4	Hsp20/alpha crystallin family;; HSP20-like domain found in ArsA
+TRINITY_DN154812_c0_g1	PF00578.24;PF10417.12	AhpC/TSA family;; C-terminal domain of 1-Cys peroxiredoxin
+TRINITY_DN1569_c1_g1	PF00004.32;PF17862.4;PF07728.17	ATPase family associated with various cellular activities (AAA);; AAA+ lid domain;; AAA domain (dynein-related subfamily)
+TRINITY_DN10395_c0_g1	PF05553.14	Cotton fibre expressed protein
+TRINITY_DN10407_c0_g3	PF01357.24;PF03330.21;PF00168.33	Expansin C-terminal domain;; Lytic transglycolase;; C2 domain
+TRINITY_DN10460_c0_g1	PF00293.31	NUDIX domain
+TRINITY_DN10467_c0_g1	PF13952.9	Domain of unknown function (DUF4216)
+TRINITY_DN10528_c0_g1	PF01915.25;PF00933.24;PF00933.24	Glycosyl hydrolase family 3 C-terminal domain;; Glycosyl hydrolase family 3 N terminal domain;; Glycosyl hydrolase family 3 N terminal domain
+TRINITY_DN15815_c0_g1	PF13450.9;PF00890.27	NAD(P)-binding Rossmann-like domain;; FAD binding domain
+TRINITY_DN1586_c2_g1	PF00012.23	Hsp70 protein
+TRINITY_DN15891_c0_g1	PF00891.21;PF08100.14	O-methyltransferase domain;; Dimerisation domain
+TRINITY_DN16011_c0_g1	PF00089.29;PF13365.9	Trypsin;; Trypsin-like peptidase domain
+TRINITY_DN16088_c0_g2	PF00134.26;PF02984.22	Cyclin, N-terminal domain;; Cyclin, C-terminal domain
+TRINITY_DN16127_c0_g1	PF00201.21	UDP-glucoronosyl and UDP-glucosyl transferase
+TRINITY_DN16204_c0_g1	PF01607.27	Chitin binding Peritrophin-A domain
+TRINITY_DN1623_c0_g1	PF00636.29;PF14622.9;PF03368.17;PF00271.34;PF14709.10;PF00270.32;PF04851.18;PF00035.29;PF02170.25	Ribonuclease III domain;; Ribonuclease-III-like;; Dicer dimerisation domain;; Helicase conserved C-terminal domain;; double strand RNA binding domain from DEAD END PROTEIN 1;; DEAD/DEAH box helicase;; Type III restriction enzyme, res subunit;; Double-stranded RNA binding motif;; PAZ domain
+TRINITY_DN1624_c1_g3	PF04520.16	Senescence regulator
+TRINITY_DN162747_c0_g1	PF00241.23	Cofilin/tropomyosin-type actin-binding protein
+TRINITY_DN16338_c0_g1	PF01370.24;PF01073.22;PF16363.8;PF07993.15;PF13460.9;PF05368.16	NAD dependent epimerase/dehydratase family;; 3-beta hydroxysteroid dehydrogenase/isomerase family;; GDP-mannose 4,6 dehydratase;; Male sterility protein;; NAD(P)H-binding;; NmrA-like family
+TRINITY_DN16383_c0_g1	PF00335.23	Tetraspanin family
+TRINITY_DN1645_c0_g1	PF00230.23	Major intrinsic protein
+TRINITY_DN16558_c0_g1	PF02535.25	ZIP Zinc transporter
+TRINITY_DN16740_c0_g1	PF00083.27;PF07690.19	Sugar (and other) transporter;; Major Facilitator Superfamily
+TRINITY_DN16900_c0_g1	PF03760.18	Late embryogenesis abundant (LEA) group 1
+TRINITY_DN17117_c0_g1	PF04398.15	Protein of unknown function, DUF538
+TRINITY_DN17291_c0_g1	PF00487.27	Fatty acid desaturase
+TRINITY_DN17303_c0_g1	PF02309.19	AUX/IAA family
+TRINITY_DN17397_c0_g1	PF00168.33	C2 domain
+TRINITY_DN17525_c0_g2	PF00297.25	Ribosomal protein L3
+TRINITY_DN17693_c0_g1	PF02958.23;PF07914.14;PF01636.26	Ecdysteroid kinase-like family;; Uncharacterized oxidoreductase dhs-27;; Phosphotransferase enzyme family
+TRINITY_DN17705_c0_g1	PF01433.23;PF11838.11;PF17900.4	Peptidase family M1 domain;; ERAP1-like C-terminal domain;; Peptidase M1 N-terminal domain
+TRINITY_DN17745_c0_g1	PF14226.9;PF03171.23	non-haem dioxygenase in morphine synthesis N-terminal;; 2OG-Fe(II) oxygenase superfamily
+TRINITY_DN1778_c0_g1	PF12894.10;PF08596.13	Anaphase-promoting complex subunit 4 WD40 domain;; Lethal giant larvae(Lgl) like, C-terminal
+TRINITY_DN17795_c0_g1	PF00153.30	Mitochondrial carrier protein
+TRINITY_DN17963_c0_g1	PF05605.15;PF14571.9	Drought induced 19 protein (Di19), zinc-binding;; Stress-induced protein Di19, C-terminal
+TRINITY_DN1796_c0_g1	PF00171.25	Aldehyde dehydrogenase family
+TRINITY_DN17983_c1_g1	PF00168.33	C2 domain
+TRINITY_DN18012_c0_g1	PF03131.20	bZIP Maf transcription factor
+TRINITY_DN10591_c0_g1	PF00107.29;PF08240.15	Zinc-binding dehydrogenase;; Alcohol dehydrogenase GroES-like domain
+TRINITY_DN1060_c0_g1	PF00083.27;PF07690.19	Sugar (and other) transporter;; Major Facilitator Superfamily
+TRINITY_DN10638_c0_g1	PF00069.28;PF07714.20;PF01453.27;PF00954.23	Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; D-mannose binding lectin;; S-locus glycoprotein domain
+TRINITY_DN10676_c0_g1	PF13301.9	Protein of unknown function (DUF4079)
+TRINITY_DN10714_c0_g1	PF00083.27;PF07690.19	Sugar (and other) transporter;; Major Facilitator Superfamily
+TRINITY_DN185621_c0_g1	PF00083.27;PF07690.19	Sugar (and other) transporter;; Major Facilitator Superfamily
+TRINITY_DN18620_c0_g1	PF07714.20;PF00069.28;PF13855.9;PF12799.10;PF08263.15;PF13516.9	Protein tyrosine and serine/threonine kinase;; Protein kinase domain;; Leucine rich repeat;; Leucine Rich repeats (2 copies);; Leucine rich repeat N-terminal domain;; Leucine Rich repeat
+TRINITY_DN18656_c0_g1	PF00400.35;PF13570.9	WD domain, G-beta repeat;; PQQ-like domain
+TRINITY_DN186_c0_g2	PF14226.9;PF03171.23	non-haem dioxygenase in morphine synthesis N-terminal;; 2OG-Fe(II) oxygenase superfamily
+TRINITY_DN18952_c0_g1	PF00307.34;PF00402.21	Calponin homology (CH) domain;; Calponin family repeat
+TRINITY_DN10769_c0_g1	PF02893.23	GRAM domain
+TRINITY_DN10786_c1_g1	PF00188.29	Cysteine-rich secretory protein family
+TRINITY_DN108189_c0_g1	PF02866.21;PF00056.26	lactate/malate dehydrogenase, alpha/beta C-terminal domain;; lactate/malate dehydrogenase, NAD binding domain
+TRINITY_DN10830_c0_g1	PF00514.26;PF04564.18	Armadillo/beta-catenin-like repeat;; U-box domain
+TRINITY_DN10842_c0_g1	PF00012.23;PF06723.16;PF10712.12	Hsp70 protein;; MreB/Mbl protein;; NAD-specific glutamate dehydrogenase
+TRINITY_DN19186_c1_g1	PF00407.22	Pathogenesis-related protein Bet v 1 family
+TRINITY_DN19218_c0_g1	PF00168.33	C2 domain
+TRINITY_DN192650_c0_g1	PF01607.27	Chitin binding Peritrophin-A domain
+TRINITY_DN193_c0_g2	PF00182.22;PF00187.22	Chitinase class I;; Chitin recognition protein
+TRINITY_DN19425_c0_g1	PF16884.8	N-terminal domain of oxidoreductase
+TRINITY_DN19448_c0_g2	PF02466.22	Tim17/Tim22/Tim23/Pmp24 family
+TRINITY_DN10932_c0_g1	PF00514.26	Armadillo/beta-catenin-like repeat
+TRINITY_DN10978_c0_g1	PF00141.26	Peroxidase
+TRINITY_DN10992_c0_g1	PF00067.25	Cytochrome P450
+TRINITY_DN10997_c0_g1	PF03321.16	GH3 auxin-responsive promoter
+TRINITY_DN11000_c0_g1	PF03407.19	Nucleotide-diphospho-sugar transferase
+TRINITY_DN11042_c0_g1	PF05899.15	EutQ-like cupin domain
+TRINITY_DN19572_c0_g1	PF00089.29	Trypsin
+TRINITY_DN19640_c0_g1	PF00307.34;PF00402.21	Calponin homology (CH) domain;; Calponin family repeat
+TRINITY_DN1967_c0_g1	PF00112.26;PF08246.15;PF00112.26	Papain family cysteine protease;; Cathepsin propeptide inhibitor domain (I29);; Papain family cysteine protease
+TRINITY_DN19789_c0_g1	PF00151.22	Lipase
+TRINITY_DN19932_c0_g1	PF13855.9;PF00069.28;PF07714.20;PF12799.10;PF08263.15;PF00560.36	Leucine rich repeat;; Protein kinase domain;; Protein tyrosine and serine/threonine kinase;; Leucine Rich repeats (2 copies);; Leucine rich repeat N-terminal domain;; Leucine Rich Repeat
+TRINITY_DN1996_c0_g2	PF07714.20;PF00069.28;PF13855.9;PF08263.15	Protein tyrosine and serine/threonine kinase;; Protein kinase domain;; Leucine rich repeat;; Leucine rich repeat N-terminal domain
+TRINITY_DN19988_c0_g1	PF00089.29;PF13365.9	Trypsin;; Trypsin-like peptidase domain
+TRINITY_DN199997_c0_g1	PF00230.23	Major intrinsic protein
+TRINITY_DN111099_c0_g1	PF13456.9	Reverse transcriptase-like
+TRINITY_DN11120_c0_g1	PF02620.20	Large ribosomal RNA subunit accumulation protein YceD
+TRINITY_DN11226_c0_g1	PF03055.18	Retinal pigment epithelial membrane protein
+TRINITY_DN20139_c0_g1	PF02704.17	Gibberellin regulated protein
+TRINITY_DN20169_c0_g1	PF06747.16	CHCH domain
+TRINITY_DN20213_c0_g1	PF14309.9;PF12552.11;PF14383.9	Domain of unknown function (DUF4378);; Protein of unknown function (DUF3741);; DUF761-associated sequence motif
+TRINITY_DN2035_c2_g1	PF00009.30;PF03764.21;PF00679.27;PF14492.9;PF03144.28;PF01926.26	Elongation factor Tu GTP binding domain;; Elongation factor G, domain IV;; Elongation factor G C-terminus;; Elongation Factor G, domain III;; Elongation factor Tu domain 2;; 50S ribosome-binding GTPase
+TRINITY_DN20637_c0_g1	PF03171.23;PF14226.9	2OG-Fe(II) oxygenase superfamily;; non-haem dioxygenase in morphine synthesis N-terminal
+TRINITY_DN11282_c0_g1	PF07690.19	Major Facilitator Superfamily
+TRINITY_DN11360_c0_g2	PF09265.13;PF01565.26	Cytokinin dehydrogenase 1, FAD and cytokinin binding;; FAD binding domain
+TRINITY_DN20713_c0_g2	PF00230.23	Major intrinsic protein
+TRINITY_DN207562_c0_g1	PF00297.25	Ribosomal protein L3
+TRINITY_DN20819_c0_g1	PF00112.26;PF08246.15	Papain family cysteine protease;; Cathepsin propeptide inhibitor domain (I29)
+TRINITY_DN20937_c0_g1	PF03145.19	Seven in absentia protein family
+TRINITY_DN209551_c0_g1	PF00062.23	C-type lysozyme/alpha-lactalbumin family
+TRINITY_DN2106_c1_g1	PF00756.23;PF00326.24;PF01738.21	Putative esterase;; Prolyl oligopeptidase family;; Dienelactone hydrolase family
+TRINITY_DN21080_c0_g1	PF00561.23;PF12697.10;PF12146.11	alpha/beta hydrolase fold;; Alpha/beta hydrolase family;; Serine aminopeptidase, S33
+TRINITY_DN2118_c0_g1	PF01679.20	Proteolipid membrane potential modulator
+TRINITY_DN11475_c0_g1	PF00954.23;PF01453.27;PF08276.14;PF07714.20;PF00069.28	S-locus glycoprotein domain;; D-mannose binding lectin;; PAN-like domain;; Protein tyrosine and serine/threonine kinase;; Protein kinase domain
+TRINITY_DN11508_c0_g1	PF03055.18	Retinal pigment epithelial membrane protein
+TRINITY_DN11552_c0_g1	PF02259.26;PF00454.30;PF08064.16;PF02260.23	FAT domain;; Phosphatidylinositol 3- and 4-kinase;; UME (NUC010) domain;; FATC domain
+TRINITY_DN11575_c0_g2	PF00085.23;PF13098.9	Thioredoxin;; Thioredoxin-like domain
+TRINITY_DN11583_c0_g1	PF00067.25	Cytochrome P450
+TRINITY_DN11603_c0_g1	PF00445.21;PF00445.21	Ribonuclease T2 family;; Ribonuclease T2 family
+TRINITY_DN212916_c0_g1	PF00900.23;PF16121.8;PF08071.15;PF01479.28;PF00467.32	Ribosomal family S4e;; 40S ribosomal protein S4 C-terminus;; RS4NT (NUC023) domain;; S4 domain;; KOW motif
+TRINITY_DN21428_c0_g1	PF03106.18	WRKY DNA -binding domain
+TRINITY_DN2145_c0_g1	PF04535.15	Casparian strip membrane protein domain
+TRINITY_DN21563_c0_g1	PF00339.32;PF02752.25	Arrestin (or S-antigen), N-terminal domain;; Arrestin (or S-antigen), C-terminal domain
+TRINITY_DN21574_c0_g1	PF00071.25;PF08477.16;PF00025.24;PF01926.26	Ras family;; Ras of Complex, Roc, domain of DAPkinase;; ADP-ribosylation factor family;; 50S ribosome-binding GTPase
+TRINITY_DN21592_c0_g1	PF05691.15	Raffinose synthase or seed imbibition protein Sip1
+TRINITY_DN216288_c0_g1	PF11901.11	Protein of unknown function (DUF3421)
+TRINITY_DN216404_c0_g1	PF03392.16	Insect pheromone-binding family, A10/OS-D

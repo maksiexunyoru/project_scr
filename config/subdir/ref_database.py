@@ -2,11 +2,11 @@ def type_database(config_path, species_input):
     species_file = species_input.upper()
 
     base_path_dict = {
-        'nr_nt': '/share/work/database/blastdb/nr_splited',
-        'TrEMBL': '/share/work/database/blastdb/trembl_splited',
-        'kegg_keep_pathway': '/share/work/database/kegg_kobas3/kegg_database/pathways_',
-        'Kegg': '/share/work/database/kegg_kobas3/kegg_database/kegg_divide',
-        'String': '/share/work/database/STRING/latest'
+        'nr_nt': '/share/backup01/database/blastdb/nr_splited',
+        'TrEMBL': '/share/backup01/database/blastdb/trembl_splited',
+        'kegg_keep_pathway': '/share/backup01/database/kegg_kobas3/kegg_database/pathways_',
+        'Kegg': '/share/backup01/database/kegg_kobas3/kegg_database/kegg_divide',
+        'String': '/share/backup01/database/STRING/latest'
     }
     species_mapping = {
     'nr_nt': {'ARC': 'UNA', 'BCT': 'BCT', 'HUM': 'PRI', 'INV': 'INV', 'MAM': 'MAM', 'PHG': 'PHG', 'PLN': 'PLN', 'FUN': 'PLN', 'PRI': 'PRI', 'ROD': 'ROD', 'VRL': 'VRL', 'VRT': 'VRT', 'SYN': 'SYN', 'UNA': 'UNA', 'ENV': 'ENV'},
@@ -31,22 +31,22 @@ def type_database(config_path, species_input):
                             f.write(f"TrEMBL    {base_path_dict[key]}/uniprot_trembl_{full_name}.fasta\n")
                         else:
                             f.write("TrEMBL    /share/nas2/database/uniprot/knowledgebase/current/complete/uniprot_trembl.fasta\n")
-                        f.write(f"Swissprot    /share/work/database/blastdb/swissprot/uniprot_sprot.fasta\n")
+                        f.write(f"Swissprot    /share/backup01/database/blastdb/swissprot/uniprot_sprot.fasta\n")
                     elif key == 'String' and full_name:
                         f.write(f"string_actions    {base_path_dict[key]}/{full_name}_actions.txt\n")
                         f.write(f"string_links    {base_path_dict[key]}/{full_name}_links.txt\n")
                         f.write(f"string_sequences    {base_path_dict[key]}/{full_name}_sequences.fa\n")
                         if full_name == 'PLN' or full_name == 'FUN':
-                            f.write(f"TF_sequences    /share/work/database/blastdb/transcription_factors/PLN_protein.sequences.fa\n")
+                            f.write(f"TF_sequences    /share/backup01/database/blastdb/transcription_factors/PLN_protein.sequences.fa\n")
                             f.write(f"CNCI_type    pl\n")
                         else:
-                            f.write(f"TF_sequences    /share/work/database/blastdb/transcription_factors/MAM_protein.sequences.fa\n")
+                            f.write(f"TF_sequences    /share/backup01/database/blastdb/transcription_factors/MAM_protein.sequences.fa\n")
                             f.write(f"CNCI_type    ve\n\n\n")
                     elif key == 'Kegg' and full_name:
                         f.write(f"{key}    {base_path_dict[key]}/{full_name}.fa\n")
-                        f.write(f"Pfam    /share/work/database/blastdb/pfam/Pfam-A.hmm\n")
-                        f.write(f"Cog    /share/work/database/blastdb/cog/myva\n")
-                        f.write(f"Kog    /share/work/database/blastdb/kog/kyva\n")
+                        f.write(f"Pfam    /share/backup01/database/blastdb/pfam/Pfam-A.hmm\n")
+                        f.write(f"Cog    /share/backup01/database/blastdb/cog/myva\n")
+                        f.write(f"Kog    /share/backup01/database/blastdb/kog/kyva\n")
                     elif key == 'kegg_keep_pathway' and full_name != 'n':
                         f.write(f"{key}   {base_path_dict[key]}{full_name}.txt\n")
 

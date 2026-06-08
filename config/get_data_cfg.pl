@@ -45,10 +45,10 @@ Usage:
   -o	<str>	output file [default data.cfg]
   -m	<str>   If your file grouping is part of the sample name
   		enter this parameter and enter the symbol of your split point
-  -type <str>	choose clean or raw data (and amp data)[default clean]
+  -type <str>	choose clean or raw or volcano data (and amp data)[default clean]
 		
 Example:
-perl $0 -idlist id.txt -id /share/nas1/DATA/zx-20171118-4 -m - -type raw 
+perl $0 -idlist id.txt -id /share/nas1/DATA/zx-20171118-4 -type raw -m -
 
 USAGE
 	print $usage;
@@ -59,7 +59,7 @@ USAGE
 my%sample_id_check=();
 $o||="data.cfg";
 $id=abs_path($id);
-$type||="clean";
+$type||="raw";
 $idlist||="id.txt";
 my %reportID=();
 if ($m){
@@ -152,32 +152,98 @@ sub read_directory {
     my ($dir) = @_;
     opendir(my $dh, $dir) || die "Error opening directory $dir: $!";
     while (my $filename = readdir($dh)) {
-        next if $filename =~ /^\.\.?$/;  # Skip "." and ".." directories
+        next if ($type ne "clean" and $filename eq "bak");
+        next if $filename =~ /^\.\.?$/;
         my $filepath = "$dir/$filename";
         if (-d $filepath) {
-            read_directory($filepath);  # Recurse into subdirectory
-        } else {
+            read_directory($filepath);
+        } elsif ($type eq "volcano") {
             for my $s (keys %{$sample{sample}}){
-                if ($filename =~ /${sample{sample}{$s}{mName}}/){
-                    my $filename_cut = $filename;
-                    $filename_cut =~ s/${sample{sample}{$s}{mName}}//;
-                    if ($type eq "amp" && $filename =~ /\.fq|\.fastq/){
-                        if ($filename_cut =~ /raw_1/){
-                            $sample{sample}{$s}{fq1} = $filepath;
-                        } elsif ($filename_cut =~ /raw_2/){
-                            $sample{sample}{$s}{fq2} = $filepath;
-                        }
-                    }elsif ($type eq "clean" && $filename =~ /\.clean.fq|\.clean.fastq/){
-                        process_filename($s, $filename_cut, $filepath);
-                    }elsif ($type eq "raw" && $filename =~ /\.fq|\.fastq/){
-                        process_filename($s, $filename_cut, $filepath);
+                my $mName = $sample{sample}{$s}{mName};
+                if ($filename =~ /\Q$mName\E_combined_R[12]\.fastq\.gz$/) {
+                    print "$filename\n";
+                    process_filename_with_cut($s, $filename, $filepath, $type);
+                }
+            }    
+        } elsif ($type ne "amp") {
+            for my $s (keys %{$sample{sample}}){
+                my $mName = $sample{sample}{$s}{mName};
+                if ($mName =~ /^\d+$/){
+                    if ($filename =~ /(^|[^0-9])\Q$mName\E(?=[._](R?[12])[._].*(\.gz|\.fq|\.fastq)$)/){
+                        print "The sample name is pure digital\n";
+                        print "$filename\n";
+                        process_filename_with_cut($s, $filename, $filepath, $type);
+                    }
+                } elsif ($mName =~ /[\W_]/){
+                    if ($filename =~ /(?:^|[-_])\Q$mName\E(?=[._](R?[12])[._].*(\.gz|\.fq|\.fastq)$)/){
+                        print "The sample name contains special characters\n";
+                        print "$filename\n";
+                        process_filename_with_cut($s, $filename, $filepath, $type);
+                    }
+                } else {
+                    if ($filename =~ /\b\Q$mName\E(?=_(R?[12])[._].*(\.gz|\.fq|\.fastq)$)/){
+                        print "$filename\n";                 
+                        process_filename_with_cut($s, $filename, $filepath, $type);
                     }
                 }
             }
+        } elsif ($type eq "amp") {
+            for my $s (keys %{$sample{sample}}){
+                my $mName = $sample{sample}{$s}{mName};
+                if ($mName =~ /^\d+$/){
+                    if ($filename =~ /(^|[^0-9])\Q$mName\E(?=[._](raw_[12]|R[12])[._].*(\.gz|\.fq|\.fastq)$)/){
+                        print "The sample name is pure digital\n";
+                        print "$filename\n";
+                        process_filename_with_cut($s, $filename, $filepath, $type);
+                    }
+                } elsif ($mName =~ /[\W_]/){
+                    if ($filename =~ /\Q$mName\E(?=[._](raw_[12]|R[12])[._].*(\.gz|\.fq|\.fastq)$)/){
+                        print "The sample name contains special characters\n";
+                        print "$filename\n";
+                        process_filename_with_cut($s, $filename, $filepath, $type);
+                    }
+                } else {
+                    # print "$mName\t$filename\n";
+                    if ($filename =~ /(?<![a-zA-Z0-9])\Q$mName\E(?=[._](raw_[12]|R[12])[._].*(\.gz|\.fq|\.fastq)$)/){
+                        print "$filename\n";                 
+                        process_filename_with_cut($s, $filename, $filepath, $type);
+                    }
+                }
+            }
+
+        } else {
+            print "The type is not correct\n";
         }
     }
     closedir($dh);
 }
+
+
+sub process_filename_with_cut {
+    my ($s, $filename, $filepath, $type) = @_;
+    my $filename_cut = $filename;
+    $filename_cut =~ s/\Q${sample{sample}{$s}{mName}}\E//;
+
+    if ($type eq "amp" && $filename =~ /\.fq|\.fastq/){
+        if ($filename_cut =~ /raw_1/ or $filename_cut =~ /R1/){
+            $sample{sample}{$s}{fq1} = $filepath;
+        } elsif ($filename_cut =~ /raw_2/ or $filename_cut =~ /R2/){
+            $sample{sample}{$s}{fq2} = $filepath;
+        }
+    } elsif ($type eq "clean" && $filename =~ /\.clean.fq|\.clean.fastq/ && $filename =~ /\.(q|gz)$/){
+        process_filename($s, $filename_cut, $filepath);
+    } elsif ($type eq "raw" && $filename =~ /\.fq|\.fastq/ && $filename =~ /\.(q|gz)$/){
+        process_filename($s, $filename_cut, $filepath);
+    } elsif ($type eq "volcano" && $filename =~ /\.fq|\.fastq/ && $filename =~ /\.(q|gz)$/){
+        process_filename($s, $filename_cut, $filepath);
+    }
+}
+
+
+
+
+
+
 
 
 

@@ -1,5 +1,6 @@
 ### parameter ###########################
 data_type raw    # cleantags (single fq) or raw(paired fq)
+circos_cutoff 0.01
 
 # rare OTU filter percent
 

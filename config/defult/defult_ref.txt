@@ -1,10 +1,12 @@
+# adapter
+adapter5    ACACTCTTTCCCTACACGACGCTCTTCCGATCT
+adapter3    GATCGGAAGAGCACACGTCTGAACTCCAGTCAC
+
 ### read_info ###########################
 # quality shift for different plotform [optional] [default 33]
 Q   33
 read_len    150
 
-# data_type cleanData #cleanData rawData
-data_type   cleanData
 
 # RNA-Seq library type: fr-unstranded (default), fr-firststrand, or fr-secondstrand
 Lib_type    fr-unstranded
@@ -21,7 +23,7 @@ Insert_size 40
 Queue_type2 all.q
 
 # computational memory 
-Memory  20G
+Memory  30G
 
 
 ### SNP analysis ###########################

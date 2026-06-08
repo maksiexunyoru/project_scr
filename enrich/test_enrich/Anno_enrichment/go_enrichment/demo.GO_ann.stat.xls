@@ -1,0 +1,55 @@
+#GO_classify1	GO_classify2	All Unigene	DEG Unigene
+#Total_gene		21101	294
+cellular component	extracellular region	164	8
+cellular component	cell	8176	73
+cellular component	nucleoid	22	0
+cellular component	membrane	6770	122
+cellular component	virion	44	0
+cellular component	cell junction	53	4
+cellular component	membrane-enclosed lumen	492	0
+cellular component	protein-containing complex	3142	13
+cellular component	organelle	5900	49
+cellular component	extracellular region part	17	1
+cellular component	organelle part	2893	23
+cellular component	virion part	44	0
+cellular component	membrane part	5491	104
+cellular component	cell part	8122	69
+cellular component	supramolecular complex	105	4
+molecular function	catalytic activity	9954	148
+molecular function	structural molecule activity	1008	12
+molecular function	transporter activity	1087	38
+molecular function	binding	9787	118
+molecular function	antioxidant activity	142	6
+molecular function	protein tag	8	1
+molecular function	protein folding chaperone	4	0
+molecular function	translation regulator activity	291	4
+molecular function	nutrient reservoir activity	13	1
+molecular function	molecular transducer activity	48	0
+molecular function	molecular function regulator	300	3
+molecular function	molecular carrier activity	3	0
+molecular function	transcription regulator activity	357	4
+molecular function	small molecule sensor activity	60	0
+molecular function	cargo adaptor activity	2	0
+biological process	reproduction	246	3
+biological process	cell killing	6	0
+biological process	immune system process	22	0
+biological process	metabolic process	10634	132
+biological process	cell population proliferation	1	1
+biological process	cellular process	9407	113
+biological process	carbon utilization	11	0
+biological process	nitrogen utilization	5	0
+biological process	reproductive process	238	3
+biological process	biological adhesion	7	0
+biological process	signaling	547	5
+biological process	multicellular organismal process	147	2
+biological process	developmental process	275	2
+biological process	growth	70	0
+biological process	locomotion	5	0
+biological process	pigmentation	1	0
+biological process	rhythmic process	3	0
+biological process	response to stimulus	1531	20
+biological process	localization	2924	59
+biological process	multi-organism process	95	1
+biological process	biological regulation	3001	28
+biological process	cellular component organization or biogenesis	1769	13
+biological process	detoxification	154	6

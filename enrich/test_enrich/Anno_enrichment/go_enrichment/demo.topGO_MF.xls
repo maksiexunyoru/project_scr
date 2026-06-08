@@ -1,0 +1,888 @@
+GO.ID	Term	Annotated	Significant	Expected	KS
+GO:0000981	sequence-specific DNA binding RNA polymerase II transcription factor activity	127	0	1.79	1.8e-07
+GO:0050660	flavin adenine dinucleotide binding	232	1	3.27	3.0e-05
+GO:0004866	endopeptidase inhibitor activity	6	0	0.08	0.00083
+GO:0005200	structural constituent of cytoskeleton	44	3	0.62	0.00122
+GO:0016903	oxidoreductase activity, acting on the aldehyde or oxo group of donors	144	2	2.03	0.00243
+GO:0005262	calcium channel activity	17	0	0.24	0.00256
+GO:0015926	glucosidase activity	35	0	0.49	0.00256
+GO:0031386	protein tag	8	1	0.11	0.00289
+GO:1901981	phosphatidylinositol phosphate binding	27	0	0.38	0.00339
+GO:0044877	protein-containing complex binding	154	0	2.17	0.00363
+GO:0002161	aminoacyl-tRNA editing activity	19	0	0.27	0.00474
+GO:0015930	glutamate synthase activity	12	0	0.17	0.00552
+GO:0140657	ATP-dependent activity	704	16	9.91	0.00604
+GO:0004527	exonuclease activity	57	0	0.8	0.00635
+GO:0046915	transition metal ion transmembrane transporter activity	22	0	0.31	0.00650
+GO:0140030	modification-dependent protein binding	13	0	0.18	0.00783
+GO:0000104	succinate dehydrogenase activity	10	0	0.14	0.00821
+GO:0003779	actin binding	94	0	1.32	0.00842
+GO:0004540	ribonuclease activity	72	2	1.01	0.01011
+GO:0030234	enzyme regulator activity	230	2	3.24	0.01098
+GO:0004030	aldehyde dehydrogenase [NAD(P)+] activity	11	0	0.15	0.01175
+GO:0045735	nutrient reservoir activity	13	1	0.18	0.01198
+GO:0016149	translation release factor activity, codon specific	22	0	0.31	0.01228
+GO:0003774	motor activity	82	1	1.15	0.01252
+GO:0004521	endoribonuclease activity	45	2	0.63	0.01299
+GO:0016040	glutamate synthase (NADH) activity	7	0	0.1	0.01476
+GO:0016620	oxidoreductase activity, acting on the aldehyde or oxo group of donors, NAD or NADP as acceptor	112	2	1.58	0.01489
+GO:0004822	isoleucine-tRNA ligase activity	7	0	0.1	0.01571
+GO:0004549	tRNA-specific ribonuclease activity	12	0	0.17	0.01687
+GO:0045181	glutamate synthase activity, NAD(P)H as acceptor	10	0	0.14	0.01781
+GO:0098772	molecular function regulator activity	253	3	3.56	0.01903
+GO:0016875	ligase activity, forming carbon-oxygen bonds	143	1	2.01	0.01965
+GO:0004812	aminoacyl-tRNA ligase activity	143	1	2.01	0.01965
+GO:0008177	succinate dehydrogenase (ubiquinone) activity	9	0	0.13	0.02129
+GO:0003995	acyl-CoA dehydrogenase activity	36	0	0.51	0.02202
+GO:0004365	glyceraldehyde-3-phosphate dehydrogenase (NAD+) (phosphorylating) activity	14	0	0.2	0.02259
+GO:0032266	phosphatidylinositol-3-phosphate binding	18	0	0.25	0.02261
+GO:0017056	structural constituent of nuclear pore	19	0	0.27	0.02425
+GO:0008484	sulfuric ester hydrolase activity	6	0	0.08	0.02455
+GO:0008408	3'-5' exonuclease activity	29	0	0.41	0.02466
+GO:0008079	translation termination factor activity	27	0	0.38	0.02550
+GO:0003747	translation release factor activity	27	0	0.38	0.02550
+GO:0102483	scopolin beta-glucosidase activity	9	0	0.13	0.02573
+GO:0016684	oxidoreductase activity, acting on peroxide as acceptor	112	2	1.58	0.02629
+GO:0004659	prenyltransferase activity	24	2	0.34	0.02725
+GO:0016410	N-acyltransferase activity	83	2	1.17	0.02776
+GO:0015081	sodium ion transmembrane transporter activity	22	0	0.31	0.02828
+GO:0016160	amylase activity	15	1	0.21	0.02844
+GO:0016407	acetyltransferase activity	94	3	1.32	0.02845
+GO:0016877	ligase activity, forming carbon-sulfur bonds	52	0	0.73	0.02848
+GO:0016413	O-acetyltransferase activity	14	1	0.2	0.02890
+GO:0003723	RNA binding	742	7	10.45	0.02924
+GO:0008169	C-methyltransferase activity	13	0	0.18	0.02963
+GO:1902936	phosphatidylinositol bisphosphate binding	8	0	0.11	0.02988
+GO:0008238	exopeptidase activity	109	1	1.53	0.03089
+GO:0004096	catalase activity	22	0	0.31	0.03142
+GO:0005381	iron ion transmembrane transporter activity	6	0	0.08	0.03216
+GO:0001965	G-protein alpha-subunit binding	7	0	0.1	0.03261
+GO:0016813	hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amidines	16	0	0.23	0.03285
+GO:0016887	ATPase activity	205	1	2.89	0.03287
+GO:0042887	amide transmembrane transporter activity	13	0	0.18	0.03468
+GO:1904680	peptide transmembrane transporter activi...	10	0	0.14	0.03495
+GO:0008422	beta-glucosidase activity	13	0	0.18	0.03566
+GO:0016891	endoribonuclease activity, producing 5'-phosphomonoesters	22	1	0.31	0.03577
+GO:0008641	small protein activating enzyme activity	31	0	0.44	0.03724
+GO:0016624	oxidoreductase activity, acting on the aldehyde or oxo group of donors, disulfide as acceptor	26	0	0.37	0.03734
+GO:0004061	arylformamidase activity	11	0	0.15	0.03785
+GO:0016709	oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, NAD(P)H as one donor, and incorporation of one atom of oxygen	54	2	0.76	0.03872
+GO:0050661	NADP binding	107	0	1.51	0.03914
+GO:0004601	peroxidase activity	100	2	1.41	0.03963
+GO:0004672	protein kinase activity	947	17	13.34	0.04000
+GO:0030599	pectinesterase activity	22	1	0.31	0.04250
+GO:0045330	aspartyl esterase activity	22	1	0.31	0.04250
+GO:0042626	ATPase activity, coupled to transmembrane movement of substances	278	10	3.91	0.04274
+GO:0003824	catalytic activity	9878	147	139.1	0.04429
+GO:0043891	glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating) activity	18	0	0.25	0.04595
+GO:0004448	isocitrate dehydrogenase activity	15	0	0.21	0.04600
+GO:0016209	antioxidant activity	142	6	2	0.04637
+GO:0016742	hydroxymethyl-, formyl- and related transferase activity	22	0	0.31	0.04836
+GO:0015440	peptide-transporting ATPase activity	9	0	0.13	0.04889
+GO:0015431	glutathione S-conjugate-exporting ATPase activity	9	0	0.13	0.04889
+GO:0044604	phytochelatin transmembrane transporter ATPase activity	9	0	0.13	0.04889
+GO:0015127	bilirubin transmembrane transporter activity	9	0	0.13	0.04889
+GO:0004372	glycine hydroxymethyltransferase activity	15	0	0.21	0.04916
+GO:0070008	serine-type exopeptidase activity	31	1	0.44	0.04924
+GO:0004749	ribose phosphate diphosphokinase activity	7	0	0.1	0.04936
+GO:0004738	pyruvate dehydrogenase activity	16	0	0.23	0.05072
+GO:0004573	mannosyl-oligosaccharide glucosidase activity	7	0	0.1	0.05122
+GO:0016746	transferase activity, transferring acyl groups	338	7	4.76	0.05213
+GO:0016796	exonuclease activity, active with either ribo- or deoxyribonucleic acids and producing 5'-phosphomonoesters	25	0	0.35	0.05403
+GO:0030248	cellulose binding	6	0	0.08	0.05470
+GO:0140359	ABC-type transporter activity	17	0	0.24	0.05522
+GO:0042162	telomeric DNA binding	8	0	0.11	0.05554
+GO:0004185	serine-type carboxypeptidase activity	22	0	0.31	0.05749
+GO:1901567	fatty acid derivative binding	16	0	0.23	0.05760
+GO:0120227	acyl-CoA binding	16	0	0.23	0.05760
+GO:0000062	fatty-acyl-CoA binding	16	0	0.23	0.05760
+GO:0008271	secondary active sulfate transmembrane transporter activity	16	1	0.23	0.06045
+GO:0004519	endonuclease activity	97	3	1.37	0.06175
+GO:0000386	second spliceosomal transesterification activity	6	0	0.08	0.06282
+GO:0005092	GDP-dissociation inhibitor activity	18	1	0.25	0.06437
+GO:0005085	guanyl-nucleotide exchange factor activity	16	0	0.23	0.06625
+GO:0016491	oxidoreductase activity	2158	39	30.39	0.06742
+GO:0015293	symporter activity	26	2	0.37	0.06743
+GO:0015294	solute:cation symporter activity	26	2	0.37	0.06743
+GO:0019899	enzyme binding	85	0	1.2	0.06800
+GO:1990837	sequence-specific double-stranded DNA bi...	31	0	0.44	0.06804
+GO:0016701	oxidoreductase activity, acting on single donors with incorporation of molecular oxygen	73	3	1.03	0.06806
+GO:0030570	pectate lyase activity	17	0	0.24	0.06839
+GO:0016837	carbon-oxygen lyase activity, acting on polysaccharides	17	0	0.24	0.06839
+GO:0009975	cyclase activity	7	0	0.1	0.06989
+GO:0022804	active transmembrane transporter activity	524	15	7.38	0.07041
+GO:0030623	U5 snRNA binding	10	0	0.14	0.07084
+GO:0016787	hydrolase activity	2803	50	39.47	0.07138
+GO:0008080	N-acetyltransferase activity	73	2	1.03	0.07225
+GO:1901682	sulfur compound transmembrane transporter activity	29	1	0.41	0.07460
+GO:0097157	pre-mRNA intronic binding	6	0	0.08	0.07568
+GO:0030620	U2 snRNA binding	6	0	0.08	0.07568
+GO:0030619	U1 snRNA binding	6	0	0.08	0.07568
+GO:0051539	4 iron, 4 sulfur cluster binding	92	0	1.3	0.07633
+GO:0052689	carboxylic ester hydrolase activity	80	3	1.13	0.07667
+GO:0005310	dicarboxylic acid transmembrane transporter activity	12	0	0.17	0.07784
+GO:0015291	secondary active transmembrane transporter activity	150	5	2.11	0.07849
+GO:0016639	oxidoreductase activity, acting on the CH-NH2 group of donors, NAD or NADP as acceptor	16	0	0.23	0.07881
+GO:0015145	monosaccharide transmembrane transporter activity	8	2	0.11	0.08321
+GO:0015149	hexose transmembrane transporter activity	8	2	0.11	0.08321
+GO:0016773	phosphotransferase activity, alcohol group as acceptor	1139	17	16.04	0.08355
+GO:0031369	translation initiation factor binding	26	0	0.37	0.08452
+GO:0016874	ligase activity	564	4	7.94	0.08531
+GO:0004518	nuclease activity	170	3	2.39	0.08724
+GO:0000175	3'-5'-exoribonuclease activity	16	0	0.23	0.08803
+GO:0035091	phosphatidylinositol binding	72	0	1.01	0.08832
+GO:0004591	oxoglutarate dehydrogenase (succinyl-transferring) activity	8	0	0.11	0.08917
+GO:0004725	protein tyrosine phosphatase activity	30	0	0.42	0.09022
+GO:0017069	snRNA binding	27	0	0.38	0.09069
+GO:1901681	sulfur compound binding	53	0	0.75	0.09085
+GO:0008374	O-acyltransferase activity	43	2	0.61	0.09232
+GO:0051538	3 iron, 4 sulfur cluster binding	7	0	0.1	0.09334
+GO:0005261	cation channel activity	78	1	1.1	0.09367
+GO:0019829	cation-transporting ATPase activity	155	9	2.18	0.09465
+GO:0018576	catechol 1,2-dioxygenase activity	7	0	0.1	0.09529
+GO:0019114	catechol dioxygenase activity	7	0	0.1	0.09529
+GO:0004532	exoribonuclease activity	22	0	0.31	0.09625
+GO:0016896	exoribonuclease activity, producing 5'-phosphomonoesters	22	0	0.31	0.09625
+GO:0015179	L-amino acid transmembrane transporter activity	12	0	0.17	0.09713
+GO:0004180	carboxypeptidase activity	43	0	0.61	0.09760
+GO:0031072	heat shock protein binding	27	0	0.38	0.10060
+GO:0008378	galactosyltransferase activity	31	3	0.44	0.10158
+GO:0008092	cytoskeletal protein binding	167	1	2.35	0.10247
+GO:0004134	4-alpha-glucanotransferase activity	8	0	0.11	0.10372
+GO:0015252	hydrogen ion channel activity	43	0	0.61	0.10451
+GO:0046933	proton-transporting ATP synthase activity, rotational mechanism	43	0	0.61	0.10451
+GO:0070181	small ribosomal subunit rRNA binding	12	1	0.17	0.10785
+GO:0031490	chromatin DNA binding	6	0	0.08	0.10974
+GO:0140034	methylation-dependent protein binding	6	0	0.08	0.10974
+GO:0035064	methylated histone binding	6	0	0.08	0.10974
+GO:0004499	N,N-dimethylaniline monooxygenase activity	31	0	0.44	0.11107
+GO:0015098	molybdate ion transmembrane transporter activity	7	0	0.1	0.11291
+GO:0008097	5S rRNA binding	16	0	0.23	0.11297
+GO:0016161	beta-amylase activity	9	0	0.13	0.11515
+GO:0005215	transporter activity	1144	38	16.11	0.11628
+GO:0004181	metallocarboxypeptidase activity	12	0	0.17	0.11693
+GO:0046982	protein heterodimerization activity	92	0	1.3	0.11835
+GO:0008509	anion transmembrane transporter activity	106	1	1.49	0.11878
+GO:0017111	nucleoside-triphosphatase activity	470	10	6.62	0.11887
+GO:0016849	phosphorus-oxygen lyase activity	10	1	0.14	0.12048
+GO:0004832	valine-tRNA ligase activity	7	0	0.1	0.12112
+GO:0004617	phosphoglycerate dehydrogenase activity	9	0	0.13	0.12123
+GO:0015275	stretch-activated, cation-selective, calcium channel activity	6	0	0.08	0.12179
+GO:0140135	mechanosensitive cation channel activity	6	0	0.08	0.12179
+GO:0031491	nucleosome binding	7	0	0.1	0.12369
+GO:0017070	U6 snRNA binding	15	0	0.21	0.12391
+GO:0008496	mannan endo-1,6-alpha-mannosidase activity	8	0	0.11	0.12401
+GO:0046912	transferase activity, transferring acyl groups, acyl groups converted into alkyl on transfer	30	1	0.42	0.12469
+GO:0042802	identical protein binding	97	1	1.37	0.12568
+GO:0003993	acid phosphatase activity	28	4	0.39	0.12597
+GO:0016635	oxidoreductase activity, acting on the CH-CH group of donors, quinone or related compound as acceptor	15	0	0.21	0.12665
+GO:0051119	sugar transmembrane transporter activity	9	2	0.13	0.12691
+GO:0004697	protein kinase C activity	7	0	0.1	0.12865
+GO:0004535	poly(A)-specific ribonuclease activity	7	0	0.1	0.12873
+GO:0001664	G-protein coupled receptor binding	12	0	0.17	0.12898
+GO:0005506	iron ion binding	292	6	4.11	0.13044
+GO:0004739	pyruvate dehydrogenase (acetyl-transferring) activity	14	0	0.2	0.13088
+GO:0004556	alpha-amylase activity	6	1	0.08	0.13165
+GO:0000009	alpha-1,6-mannosyltransferase activity	6	0	0.08	0.13173
+GO:0008047	enzyme activator activity	89	0	1.25	0.13283
+GO:0016301	kinase activity	1370	18	19.29	0.13312
+GO:0005319	lipid transporter activity	14	0	0.2	0.13427
+GO:0003777	microtubule motor activity	47	1	0.66	0.13502
+GO:0004029	aldehyde dehydrogenase (NAD) activity	6	0	0.08	0.13727
+GO:0008199	ferric iron binding	9	0	0.13	0.14014
+GO:0060589	nucleoside-triphosphatase regulator activity	87	1	1.23	0.14095
+GO:0030695	GTPase regulator activity	87	1	1.23	0.14095
+GO:0005249	voltage-gated potassium channel activity	6	0	0.08	0.14099
+GO:0060090	binding, bridging	60	0	0.84	0.14594
+GO:0030674	protein binding, bridging	60	0	0.84	0.14594
+GO:0004751	ribose-5-phosphate isomerase activity	7	0	0.1	0.14646
+GO:0031683	G-protein beta/gamma-subunit complex binding	20	0	0.28	0.14861
+GO:0022853	active ion transmembrane transporter activity	282	12	3.97	0.14912
+GO:0008553	hydrogen-exporting ATPase activity, phosphorylative mechanism	22	4	0.31	0.14937
+GO:0019900	kinase binding	34	0	0.48	0.15011
+GO:0019901	protein kinase binding	34	0	0.48	0.15011
+GO:0016778	diphosphotransferase activity	10	0	0.14	0.15291
+GO:0016886	ligase activity, forming phosphoric ester bonds	13	0	0.18	0.15484
+GO:0004144	diacylglycerol O-acyltransferase activity	6	1	0.08	0.15698
+GO:0046923	ER retention sequence binding	10	0	0.14	0.16025
+GO:0008425	2-polyprenyl-6-methoxy-1,4-benzoquinone methyltransferase activity	6	0	0.08	0.16050
+GO:0030580	quinone cofactor methyltransferase activity	6	0	0.08	0.16050
+GO:0016702	oxidoreductase activity, acting on single donors with incorporation of molecular oxygen, incorporation of two atoms of oxygen	55	2	0.77	0.16212
+GO:0016818	hydrolase activity, acting on acid anhydrides, in phosphorus-containing anhydrides	513	10	7.22	0.16506
+GO:0005515	protein binding	947	8	13.34	0.16614
+GO:0008514	organic anion transmembrane transporter activity	44	0	0.62	0.16720
+GO:0019843	rRNA binding	124	2	1.75	0.16750
+GO:0004379	glycylpeptide N-tetradecanoyltransferase activity	8	0	0.11	0.16957
+GO:0019107	myristoyltransferase activity	8	0	0.11	0.16957
+GO:0042625	ATPase activity, coupled to transmembrane movement of ions	60	2	0.84	0.17058
+GO:0044769	ATPase activity, coupled to transmembrane movement of ions, rotational mechanism	60	2	0.84	0.17058
+GO:0070567	cytidylyltransferase activity	8	0	0.11	0.17104
+GO:0050997	quaternary ammonium group binding	26	0	0.37	0.17292
+GO:0030976	thiamine pyrophosphate binding	26	0	0.37	0.17292
+GO:0004813	alanine-tRNA ligase activity	10	0	0.14	0.17697
+GO:0003682	chromatin binding	53	0	0.75	0.17836
+GO:0015078	hydrogen ion transmembrane transporter activity	248	9	3.49	0.17968
+GO:0004449	isocitrate dehydrogenase (NAD+) activity	7	0	0.1	0.18196
+GO:0010277	chlorophyllide a oxygenase [overall] activity	6	1	0.08	0.18569
+GO:0016462	pyrophosphatase activity	508	10	7.15	0.18584
+GO:0003688	DNA replication origin binding	11	0	0.15	0.18587
+GO:0030246	carbohydrate binding	146	2	2.06	0.18816
+GO:0008556	potassium-transporting ATPase activity	8	0	0.11	0.18905
+GO:0019208	phosphatase regulator activity	10	0	0.14	0.19010
+GO:0016157	sucrose synthase activity	22	1	0.31	0.19296
+GO:0016705	oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen	270	6	3.8	0.19318
+GO:0015631	tubulin binding	67	1	0.94	0.19416
+GO:0001067	regulatory region nucleic acid binding	17	0	0.24	0.19447
+GO:0016893	endonuclease activity, active with either ribo- or deoxyribonucleic acids and producing 5'-phosphomonoesters	31	1	0.44	0.19574
+GO:0017025	TBP-class protein binding	11	0	0.15	0.19600
+GO:0071949	FAD binding	31	0	0.44	0.19770
+GO:0016783	sulfurtransferase activity	19	0	0.27	0.19929
+GO:0051015	actin filament binding	22	0	0.31	0.20417
+GO:0003690	double-stranded DNA binding	74	0	1.04	0.20495
+GO:0034212	peptide N-acetyltransferase activity	37	1	0.52	0.20578
+GO:0016721	oxidoreductase activity, acting on superoxide radicals as acceptor	15	3	0.21	0.20710
+GO:0004784	superoxide dismutase activity	15	3	0.21	0.20710
+GO:0016810	hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds	132	0	1.86	0.20750
+GO:0015217	ADP transmembrane transporter activity	7	0	0.1	0.20994
+GO:0005347	ATP transmembrane transporter activity	7	0	0.1	0.20994
+GO:0010997	anaphase-promoting complex binding	8	0	0.11	0.21173
+GO:0003729	mRNA binding	64	1	0.9	0.21187
+GO:0004129	cytochrome-c oxidase activity	28	0	0.39	0.21277
+GO:0016675	oxidoreductase activity, acting on a heme group of donors	28	0	0.39	0.21277
+GO:0005484	SNAP receptor activity	35	0	0.49	0.21508
+GO:0004450	isocitrate dehydrogenase (NADP+) activity	8	0	0.11	0.21529
+GO:0016817	hydrolase activity, acting on acid anhydrides	517	10	7.28	0.21556
+GO:0046961	proton-transporting ATPase activity, rotational mechanism	56	2	0.79	0.21803
+GO:0015605	organophosphate ester transmembrane transporter activity	14	0	0.2	0.21875
+GO:0015399	primary active transmembrane transporter activity	373	10	5.25	0.21937
+GO:0004100	chitin synthase activity	10	0	0.14	0.21970
+GO:0004857	enzyme inhibitor activity	54	1	0.76	0.22240
+GO:0008409	5'-3' exonuclease activity	13	0	0.18	0.22440
+GO:0015491	cation:cation antiporter activity	21	0	0.3	0.22553
+GO:0005355	glucose transmembrane transporter activity	7	2	0.1	0.23262
+GO:0031177	phosphopantetheine binding	36	0	0.51	0.23885
+GO:0004829	threonine-tRNA ligase activity	11	0	0.15	0.23951
+GO:0004360	glutamine-fructose-6-phosphate transaminase (isomerizing) activity	8	0	0.11	0.24016
+GO:0070548	L-glutamine aminotransferase activity	8	0	0.11	0.24016
+GO:0009678	hydrogen-translocating pyrophosphatase activity	86	6	1.21	0.24019
+GO:0008519	ammonium transmembrane transporter activity	7	1	0.1	0.24035
+GO:0004674	protein serine/threonine kinase activity	538	10	7.58	0.24144
+GO:0070063	RNA polymerase binding	10	0	0.14	0.24412
+GO:0043175	RNA polymerase core enzyme binding	10	0	0.14	0.24412
+GO:0000993	RNA polymerase II core binding	10	0	0.14	0.24412
+GO:0001098	basal transcription machinery binding	10	0	0.14	0.24412
+GO:0001099	basal RNA polymerase II transcription machinery binding	10	0	0.14	0.24412
+GO:0016411	acylglycerol O-acyltransferase activity	10	1	0.14	0.24492
+GO:0005451	monovalent cation:proton antiporter activity	16	0	0.23	0.24508
+GO:0004826	phenylalanine-tRNA ligase activity	14	0	0.2	0.24558
+GO:0004497	monooxygenase activity	259	6	3.65	0.24563
+GO:0016712	oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen	14	0	0.2	0.24730
+GO:0005102	receptor binding	16	1	0.23	0.24784
+GO:0016790	thiolester hydrolase activity	16	1	0.23	0.24866
+GO:0061733	peptide-lysine-N-acetyltransferase activ...	25	1	0.35	0.24935
+GO:0004402	histone acetyltransferase activity	25	1	0.35	0.24935
+GO:0016782	transferase activity, transferring sulfur-containing groups	28	0	0.39	0.24955
+GO:0005342	organic acid transmembrane transporter activity	90	0	1.27	0.25035
+GO:0046943	carboxylic acid transmembrane transporter activity	90	0	1.27	0.25035
+GO:0008381	mechanically-gated ion channel activity	8	0	0.11	0.25114
+GO:0022843	voltage-gated cation channel activity	8	0	0.11	0.25408
+GO:0022857	transmembrane transporter activity	956	24	13.46	0.25590
+GO:0051082	unfolded protein binding	167	2	2.35	0.25772
+GO:0016765	transferase activity, transferring alkyl or aryl (other than methyl) groups	104	4	1.46	0.25788
+GO:0016780	phosphotransferase activity, for other substituted phosphate groups	21	0	0.3	0.26002
+GO:0005543	phospholipid binding	95	1	1.34	0.26023
+GO:0016769	transferase activity, transferring nitrogenous groups	76	0	1.07	0.26100
+GO:0008483	transaminase activity	76	0	1.07	0.26100
+GO:0000976	transcription regulatory region sequence-specific DNA binding	15	0	0.21	0.26101
+GO:0016835	carbon-oxygen lyase activity	148	2	2.08	0.26105
+GO:0047268	galactinol-raffinose galactosyltransferase activity	9	1	0.13	0.26146
+GO:0030145	manganese ion binding	21	0	0.3	0.26212
+GO:0016892	endoribonuclease activity, producing 3'-phosphomonoesters	8	0	0.11	0.26683
+GO:0000213	tRNA-intron endonuclease activity	8	0	0.11	0.26683
+GO:0090599	alpha-glucosidase activity	13	0	0.18	0.26941
+GO:0051540	metal cluster binding	196	1	2.76	0.27043
+GO:0051536	iron-sulfur cluster binding	196	1	2.76	0.27043
+GO:0003684	damaged DNA binding	25	0	0.35	0.27277
+GO:0016842	amidine-lyase activity	10	0	0.14	0.27800
+GO:0016811	hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amides	47	0	0.66	0.27804
+GO:0016788	hydrolase activity, acting on ester bonds	649	15	9.14	0.27876
+GO:0015385	sodium:proton antiporter activity	12	0	0.17	0.27958
+GO:0005048	signal sequence binding	25	0	0.35	0.28359
+GO:0016747	transferase activity, transferring acyl groups other than amino-acyl groups	264	5	3.72	0.28462
+GO:0005315	inorganic phosphate transmembrane transporter activity	24	1	0.34	0.28957
+GO:0004514	nicotinate-nucleotide diphosphorylase (carboxylating) activity	7	0	0.1	0.29000
+GO:0048027	mRNA 5'-UTR binding	9	0	0.13	0.29091
+GO:0015295	solute:proton symporter activity	18	2	0.25	0.29202
+GO:0032440	2-alkenal reductase [NAD(P)] activity	13	1	0.18	0.29224
+GO:0004655	porphobilinogen synthase activity	6	1	0.08	0.29298
+GO:0016427	tRNA (cytosine) methyltransferase activity	7	0	0.1	0.29517
+GO:0004747	ribokinase activity	10	0	0.14	0.29725
+GO:0003950	NAD+ ADP-ribosyltransferase activity	7	0	0.1	0.29995
+GO:0015368	calcium:cation antiporter activity	12	0	0.17	0.30010
+GO:0015369	calcium:proton antiporter activity	12	0	0.17	0.30010
+GO:0015116	sulfate transmembrane transporter activity	19	1	0.27	0.30141
+GO:0022890	inorganic cation transmembrane transporter activity	456	15	6.42	0.30157
+GO:0000977	RNA polymerase II regulatory region sequence-specific DNA binding	14	0	0.2	0.30187
+GO:0140101	catalytic activity, acting on a tRNA	205	1	2.89	0.30261
+GO:0015215	nucleotide transmembrane transporter activity	11	0	0.15	0.30466
+GO:0004612	phosphoenolpyruvate carboxykinase (ATP) activity	6	0	0.08	0.30948
+GO:0016278	lysine N-methyltransferase activity	28	2	0.39	0.31086
+GO:0016279	protein-lysine N-methyltransferase activity	28	2	0.39	0.31086
+GO:0016846	carbon-sulfur lyase activity	34	0	0.48	0.31146
+GO:0019202	amino acid kinase activity	6	0	0.08	0.31571
+GO:0004318	enoyl-[acyl-carrier-protein] reductase (NADH) activity	6	0	0.08	0.31673
+GO:0003678	DNA helicase activity	9	0	0.13	0.31693
+GO:0016878	acid-thiol ligase activity	21	0	0.3	0.31825
+GO:0022832	voltage-gated channel activity	24	0	0.34	0.32496
+GO:0005244	voltage-gated ion channel activity	24	0	0.34	0.32496
+GO:0061659	small conjugating protein ligase activity	31	0	0.44	0.32612
+GO:0061630	ubiquitin protein ligase activity	31	0	0.44	0.32612
+GO:0008324	cation transmembrane transporter activity	482	15	6.79	0.32613
+GO:0004834	tryptophan synthase activity	11	0	0.15	0.32707
+GO:0008135	translation factor activity, nucleic acid binding	282	4	3.97	0.33068
+GO:0015662	ATPase activity, coupled to transmembrane movement of ions, phosphorylative mechanism	65	5	0.92	0.33279
+GO:0140358	P-type transmembrane transporter activit...	65	5	0.92	0.33279
+GO:0031625	ubiquitin protein ligase binding	33	0	0.46	0.33284
+GO:0044389	small conjugating protein ligase binding	33	0	0.46	0.33284
+GO:0008017	microtubule binding	57	1	0.8	0.33479
+GO:0000030	mannosyltransferase activity	18	0	0.25	0.33647
+GO:0000987	core promoter proximal region sequence-specific DNA binding	11	0	0.15	0.33709
+GO:0000978	RNA polymerase II core promoter proximal region sequence-specific DNA binding	11	0	0.15	0.33709
+GO:0003697	single-stranded DNA binding	27	0	0.38	0.33709
+GO:0004602	glutathione peroxidase activity	14	1	0.2	0.33737
+GO:0140098	catalytic activity, acting on RNA	418	3	5.89	0.34005
+GO:0016703	oxidoreductase activity, acting on single donors with incorporation of molecular oxygen, incorporation of one atom of oxygen (internal monooxygenases or internal mixed function oxidases)	14	1	0.2	0.34008
+GO:0016774	phosphotransferase activity, carboxyl group as acceptor	15	0	0.21	0.34083
+GO:0016628	oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor	42	2	0.59	0.34093
+GO:0051139	metal ion:proton antiporter activity	19	0	0.27	0.34113
+GO:0004550	nucleoside diphosphate kinase activity	12	0	0.17	0.34317
+GO:0008239	dipeptidyl-peptidase activity	9	0	0.13	0.34439
+GO:0003727	single-stranded RNA binding	19	0	0.27	0.34828
+GO:0004418	hydroxymethylbilane synthase activity	6	1	0.08	0.34873
+GO:0015216	purine nucleotide transmembrane transporter activity	10	0	0.14	0.34962
+GO:0000295	adenine nucleotide transmembrane transporter activity	10	0	0.14	0.34962
+GO:0016772	transferase activity, transferring phosphorus-containing groups	1670	18	23.52	0.35131
+GO:0042277	peptide binding	35	0	0.49	0.35228
+GO:0016597	amino acid binding	50	0	0.7	0.35371
+GO:0022821	potassium ion antiporter activity	7	0	0.1	0.35619
+GO:0015386	potassium:proton antiporter activity	7	0	0.1	0.35619
+GO:0030515	snoRNA binding	18	0	0.25	0.35765
+GO:0018024	histone-lysine N-methyltransferase activity	23	1	0.32	0.35973
+GO:0004427	inorganic diphosphatase activity	14	0	0.2	0.36425
+GO:0004849	uridine kinase activity	8	0	0.11	0.36442
+GO:0016748	succinyltransferase activity	7	0	0.1	0.36545
+GO:0016653	oxidoreductase activity, acting on NAD(P)H, heme protein as acceptor	23	0	0.32	0.36789
+GO:0043130	ubiquitin binding	23	0	0.32	0.36835
+GO:0004525	ribonuclease III activity	9	1	0.13	0.36995
+GO:0032296	double-stranded RNA-specific ribonuclease activity	9	1	0.13	0.36995
+GO:0008793	aromatic-amino-acid:2-oxoglutarate aminotransferase activity	10	0	0.14	0.37206
+GO:0080130	L-phenylalanine:2-oxoglutarate aminotransferase activity	10	0	0.14	0.37206
+GO:0070546	L-phenylalanine aminotransferase activity	10	0	0.14	0.37206
+GO:0090079	translation regulator activity, nucleic acid binding	290	4	4.08	0.37235
+GO:0017176	phosphatidylinositol N-acetylglucosaminyltransferase activity	7	0	0.1	0.37281
+GO:0051787	misfolded protein binding	8	0	0.11	0.37411
+GO:0008138	protein tyrosine/serine/threonine phosphatase activity	17	0	0.24	0.37456
+GO:0004048	anthranilate phosphoribosyltransferase activity	6	0	0.08	0.37459
+GO:0004069	L-aspartate:2-oxoglutarate aminotransferase activity	11	0	0.15	0.37561
+GO:0016722	oxidoreductase activity, oxidizing metal ions	6	0	0.08	0.37918
+GO:0042393	histone binding	34	2	0.48	0.37923
+GO:0016829	lyase activity	418	7	5.89	0.38295
+GO:0008235	metalloexopeptidase activity	31	0	0.44	0.38361
+GO:0045182	translation regulator activity	291	4	4.1	0.38548
+GO:0052866	phosphatidylinositol phosphate phosphatase activity	6	0	0.08	0.38589
+GO:0004088	carbamoyl-phosphate synthase (glutamine-hydrolyzing) activity	6	0	0.08	0.38649
+GO:0005346	purine ribonucleotide transmembrane transporter activity	9	0	0.13	0.38839
+GO:0022836	gated channel activity	37	0	0.52	0.39194
+GO:0000179	rRNA (adenine-N6,N6-)-dimethyltransferase activity	6	0	0.08	0.39288
+GO:0016433	rRNA (adenine) methyltransferase activity	6	0	0.08	0.39288
+GO:0005385	zinc ion transmembrane transporter activity	9	0	0.13	0.39469
+GO:0140296	general transcription initiation factor ...	15	0	0.21	0.39824
+GO:0016863	intramolecular oxidoreductase activity, transposing C=C bonds	8	1	0.11	0.39861
+GO:0016812	hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in cyclic amides	9	0	0.13	0.39904
+GO:0003924	GTPase activity	260	9	3.66	0.39912
+GO:0010181	FMN binding	94	1	1.32	0.39979
+GO:0016405	CoA-ligase activity	17	0	0.24	0.40011
+GO:0008094	DNA-dependent ATPase activity	28	1	0.39	0.40706
+GO:0016740	transferase activity	3421	46	48.17	0.40717
+GO:0008236	serine-type peptidase activity	161	1	2.27	0.40821
+GO:0017171	serine hydrolase activity	161	1	2.27	0.40821
+GO:0019139	cytokinin dehydrogenase activity	6	1	0.08	0.40898
+GO:0015318	inorganic solute uptake transmembrane transporter activity	561	17	7.9	0.41383
+GO:0005198	structural molecule activity	1008	12	14.19	0.41665
+GO:0004555	alpha,alpha-trehalase activity	7	0	0.1	0.42010
+GO:0015927	trehalase activity	7	0	0.1	0.42010
+GO:0001883	purine nucleoside binding	6	0	0.08	0.42153
+GO:0032550	purine ribonucleoside binding	6	0	0.08	0.42153
+GO:0004347	glucose-6-phosphate isomerase activity	13	0	0.18	0.42355
+GO:0008237	metallopeptidase activity	132	0	1.86	0.42389
+GO:0046914	transition metal ion binding	1469	19	20.69	0.42459
+GO:0016894	endonuclease activity, active with either ribo- or deoxyribonucleic acids and producing 3'-phosphomonoesters	9	0	0.13	0.42544
+GO:0015075	ion transmembrane transporter activity	600	16	8.45	0.42703
+GO:0016763	transferase activity, transferring pentosyl groups	42	1	0.59	0.42847
+GO:0061134	peptidase regulator activity	11	0	0.15	0.42987
+GO:0030151	molybdenum ion binding	14	1	0.2	0.43733
+GO:0005471	ATP:ADP antiporter activity	6	0	0.08	0.43754
+GO:0015095	magnesium ion transmembrane transporter activity	22	0	0.31	0.44194
+GO:0003785	actin monomer binding	8	0	0.11	0.44329
+GO:0016168	chlorophyll binding	45	1	0.63	0.44524
+GO:0046429	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase activity	6	0	0.08	0.44531
+GO:0052592	oxidoreductase activity, acting on CH or CH2 groups, with an iron-sulfur protein as acceptor	6	0	0.08	0.44531
+GO:0004611	phosphoenolpyruvate carboxykinase activity	11	0	0.15	0.44657
+GO:0016781	phosphotransferase activity, paired acceptors	7	0	0.1	0.44691
+GO:0008134	transcription factor binding	16	0	0.23	0.44750
+GO:0008276	protein methyltransferase activity	40	2	0.56	0.44844
+GO:0033218	amide binding	103	0	1.45	0.44933
+GO:0015079	potassium ion transmembrane transporter activity	57	0	0.8	0.45097
+GO:0004020	adenylylsulfate kinase activity	8	0	0.11	0.45245
+GO:0016307	phosphatidylinositol phosphate kinase activity	32	0	0.45	0.45412
+GO:0033743	peptide-methionine (R)-S-oxide reductase activity	6	0	0.08	0.45453
+GO:0003714	transcription corepressor activity	8	0	0.11	0.45747
+GO:0004407	histone deacetylase activity	8	0	0.11	0.45747
+GO:0016799	hydrolase activity, hydrolyzing N-glycosyl compounds	13	1	0.18	0.45865
+GO:0051087	chaperone binding	16	0	0.23	0.46139
+GO:0008289	lipid binding	175	2	2.46	0.46573
+GO:0019200	carbohydrate kinase activity	42	0	0.59	0.46748
+GO:0015932	nucleobase-containing compound transmembrane transporter activity	28	0	0.39	0.46962
+GO:0004831	tyrosine-tRNA ligase activity	8	0	0.11	0.47018
+GO:0030247	polysaccharide binding	26	0	0.37	0.47068
+GO:0004112	cyclic-nucleotide phosphodiesterase activity	6	0	0.08	0.47253
+GO:0005402	cation:sugar symporter activity	16	2	0.23	0.47499
+GO:0005351	sugar:proton symporter activity	16	2	0.23	0.47499
+GO:0008375	acetylglucosaminyltransferase activity	51	0	0.72	0.47506
+GO:0004709	MAP kinase kinase kinase activity	9	0	0.13	0.47750
+GO:0030983	mismatched DNA binding	15	0	0.21	0.48801
+GO:0004371	glycerone kinase activity	6	0	0.08	0.48903
+GO:0003830	beta-1,4-mannosylglycoprotein 4-beta-N-acetylglucosaminyltransferase activity	7	0	0.1	0.49007
+GO:2001070	starch binding	9	0	0.13	0.49290
+GO:0019842	vitamin binding	240	2	3.38	0.49317
+GO:0003954	NADH dehydrogenase activity	41	0	0.58	0.49317
+GO:0033926	glycopeptide alpha-N-acetylgalactosaminidase activity	7	0	0.1	0.49365
+GO:0019783	small conjugating protein-specific protease activity	32	0	0.45	0.49440
+GO:0051213	dioxygenase activity	101	3	1.42	0.49637
+GO:0009982	pseudouridine synthase activity	16	0	0.23	0.49644
+GO:0003951	NAD+ kinase activity	9	0	0.13	0.49778
+GO:0016762	xyloglucan:xyloglucosyl transferase activity	14	1	0.2	0.49857
+GO:0005267	potassium channel activity	12	0	0.17	0.49860
+GO:0070006	metalloaminopeptidase activity	16	0	0.23	0.49950
+GO:0016289	CoA hydrolase activity	9	0	0.13	0.49997
+GO:0016614	oxidoreductase activity, acting on CH-OH group of donors	304	3	4.28	0.50304
+GO:0004722	protein serine/threonine phosphatase activity	54	2	0.76	0.50624
+GO:0004298	threonine-type endopeptidase activity	59	0	0.83	0.50662
+GO:0070003	threonine-type peptidase activity	59	0	0.83	0.50662
+GO:0008810	cellulase activity	7	0	0.1	0.50785
+GO:0016002	sulfite reductase activity	7	0	0.1	0.50807
+GO:0004783	sulfite reductase (NADPH) activity	7	0	0.1	0.50807
+GO:0016646	oxidoreductase activity, acting on the CH-NH group of donors, NAD or NADP as acceptor	18	0	0.25	0.51425
+GO:0043531	ADP binding	31	0	0.44	0.51463
+GO:0008198	ferrous iron binding	7	0	0.1	0.51883
+GO:0046524	sucrose-phosphate synthase activity	14	0	0.2	0.52150
+GO:0003735	structural constituent of ribosome	866	9	12.19	0.52227
+GO:0004571	mannosyl-oligosaccharide 1,2-alpha-mannosidase activity	11	0	0.15	0.52538
+GO:0015924	mannosyl-oligosaccharide mannosidase activity	11	0	0.15	0.52538
+GO:0003917	DNA topoisomerase type I activity	7	0	0.1	0.52724
+GO:0003857	3-hydroxyacyl-CoA dehydrogenase activity	13	0	0.18	0.52892
+GO:0004396	hexokinase activity	8	0	0.11	0.52901
+GO:0005536	glucose binding	8	0	0.11	0.52901
+GO:0008878	glucose-1-phosphate adenylyltransferase activity	11	0	0.15	0.53090
+GO:0004133	glycogen debranching enzyme activity	10	0	0.14	0.53121
+GO:0003860	3-hydroxyisobutyryl-CoA hydrolase activity	7	0	0.1	0.53267
+GO:0004084	branched-chain-amino-acid transaminase activity	6	0	0.08	0.53433
+GO:0031409	pigment binding	12	0	0.17	0.53630
+GO:0043021	ribonucleoprotein complex binding	87	0	1.23	0.53743
+GO:0004128	cytochrome-b5 reductase activity, acting on NAD(P)H	7	0	0.1	0.53840
+GO:0003997	acyl-CoA oxidase activity	7	0	0.1	0.53997
+GO:0016836	hydro-lyase activity	121	2	1.7	0.54032
+GO:0003872	6-phosphofructokinase activity	13	0	0.18	0.54151
+GO:0072341	modified amino acid binding	43	0	0.61	0.54405
+GO:0015035	protein disulfide oxidoreductase activity	74	4	1.04	0.54419
+GO:0030276	clathrin binding	8	0	0.11	0.54456
+GO:0000155	phosphorelay sensor kinase activity	60	0	0.84	0.54557
+GO:0140299	small molecule sensor activity	60	0	0.84	0.54557
+GO:0016634	oxidoreductase activity, acting on the CH-CH group of donors, oxygen as acceptor	16	0	0.23	0.54604
+GO:0008312	7S RNA binding	13	0	0.18	0.54661
+GO:0016741	transferase activity, transferring one-carbon groups	300	3	4.22	0.54733
+GO:0004553	hydrolase activity, hydrolyzing O-glycosyl compounds	346	2	4.87	0.55154
+GO:0032182	small conjugating protein binding	25	0	0.35	0.55168
+GO:0019213	deacetylase activity	11	0	0.15	0.55386
+GO:0016421	CoA carboxylase activity	17	0	0.24	0.55490
+GO:0003989	acetyl-CoA carboxylase activity	17	0	0.24	0.55490
+GO:0061483	sulfinylpropanyl adenylate synthase	6	0	0.08	0.55519
+GO:0016888	endodeoxyribonuclease activity, producing 5'-phosphomonoesters	9	0	0.13	0.55674
+GO:0003843	1,3-beta-D-glucan synthase activity	24	0	0.34	0.55757
+GO:0016627	oxidoreductase activity, acting on the CH-CH group of donors	131	2	1.84	0.55780
+GO:0003743	translation initiation factor activity	162	0	2.28	0.55785
+GO:0004565	beta-galactosidase activity	21	0	0.3	0.55977
+GO:1901505	carbohydrate derivative transporter activity	26	0	0.37	0.56261
+GO:0015450	P-P-bond-hydrolysis-driven protein transmembrane transporter activity	16	0	0.23	0.56473
+GO:0046873	metal ion transmembrane transporter activity	186	3	2.62	0.56596
+GO:0003755	peptidyl-prolyl cis-trans isomerase activity	82	0	1.15	0.56662
+GO:0030291	protein serine/threonine kinase inhibitor activity	7	0	0.1	0.56716
+GO:0004816	asparagine-tRNA ligase activity	7	0	0.1	0.56784
+GO:0003852	2-isopropylmalate synthase activity	7	0	0.1	0.56982
+GO:0004462	lactoylglutathione lyase activity	9	0	0.13	0.57077
+GO:0017150	tRNA dihydrouridine synthase activity	8	0	0.11	0.57334
+GO:0106413	dihydrouridine synthase activity	8	0	0.11	0.57334
+GO:0015036	disulfide oxidoreductase activity	76	4	1.07	0.57644
+GO:0048029	monosaccharide binding	19	1	0.27	0.57829
+GO:0015297	antiporter activity	82	1	1.15	0.57992
+GO:0004506	squalene monooxygenase activity	6	0	0.08	0.58053
+GO:0003883	CTP synthase activity	10	0	0.14	0.58226
+GO:0018580	nitronate monooxygenase activity	7	0	0.1	0.58330
+GO:0008186	RNA-dependent ATPase activity	14	1	0.2	0.58398
+GO:0046906	tetrapyrrole binding	354	7	4.98	0.58842
+GO:0000049	tRNA binding	21	0	0.3	0.58885
+GO:0016645	oxidoreductase activity, acting on the CH-NH group of donors	27	1	0.38	0.58975
+GO:0140103	catalytic activity, acting on a glycopro...	17	0	0.24	0.59002
+GO:0004830	tryptophan-tRNA ligase activity	6	1	0.08	0.59151
+GO:0004622	lysophospholipase activity	9	0	0.13	0.59211
+GO:0005338	nucleotide-sugar transmembrane transporter activity	6	0	0.08	0.59262
+GO:0015171	amino acid transmembrane transporter activity	67	0	0.94	0.59269
+GO:0000287	magnesium ion binding	170	0	2.39	0.59512
+GO:0008172	S-methyltransferase activity	9	0	0.13	0.59522
+GO:0070290	N-acylphosphatidylethanolamine-specific phospholipase D activity	11	1	0.15	0.60065
+GO:0003978	UDP-glucose 4-epimerase activity	7	0	0.1	0.60090
+GO:0070717	poly-purine tract binding	6	0	0.08	0.60423
+GO:0008143	poly(A) binding	6	0	0.08	0.60423
+GO:0016838	carbon-oxygen lyase activity, acting on phosphates	9	0	0.13	0.60450
+GO:0016857	racemase and epimerase activity, acting on carbohydrates and derivatives	22	0	0.31	0.60520
+GO:0004122	cystathionine beta-synthase activity	6	0	0.08	0.60645
+GO:0033764	steroid dehydrogenase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor	7	0	0.1	0.60685
+GO:0042132	fructose 1,6-bisphosphate 1-phosphatase activity	8	0	0.11	0.60822
+GO:0016832	aldehyde-lyase activity	19	0	0.27	0.61064
+GO:0032555	purine ribonucleotide binding	2989	44	42.09	0.61118
+GO:0051766	inositol trisphosphate kinase activity	7	0	0.1	0.61165
+GO:0008170	N-methyltransferase activity	50	2	0.7	0.61169
+GO:0003994	aconitate hydratase activity	19	0	0.27	0.61237
+GO:0009916	alternative oxidase activity	6	0	0.08	0.61554
+GO:0019238	cyclohydrolase activity	14	0	0.2	0.61656
+GO:0043178	alcohol binding	11	0	0.15	0.61722
+GO:0140318	protein transporter activity	17	0	0.24	0.61828
+GO:0022884	macromolecule transmembrane transporter activity	17	0	0.24	0.61828
+GO:0008320	protein transmembrane transporter activity	17	0	0.24	0.61828
+GO:0020037	heme binding	306	6	4.31	0.61883
+GO:0005544	calcium-dependent phospholipid binding	12	1	0.17	0.61883
+GO:0016861	intramolecular oxidoreductase activity, interconverting aldoses and ketoses	46	0	0.65	0.61910
+GO:0050136	NADH dehydrogenase (quinone) activity	38	0	0.54	0.61974
+GO:0003955	NAD(P)H dehydrogenase (quinone) activity	38	0	0.54	0.61974
+GO:0008137	NADH dehydrogenase (ubiquinone) activity	38	0	0.54	0.61974
+GO:0046983	protein dimerization activity	223	1	3.14	0.62018
+GO:0046556	alpha-L-arabinofuranosidase activity	7	0	0.1	0.62201
+GO:0004075	biotin carboxylase activity	26	0	0.37	0.62282
+GO:0003909	DNA ligase activity	8	0	0.11	0.62418
+GO:0017076	purine nucleotide binding	2996	44	42.19	0.62716
+GO:0016651	oxidoreductase activity, acting on NAD(P)H	90	0	1.27	0.62776
+GO:0035639	purine ribonucleoside triphosphate binding	2941	44	41.41	0.62793
+GO:0003958	NADPH-hemoprotein reductase activity	16	0	0.23	0.62971
+GO:0015103	inorganic anion transmembrane transporter activity	55	1	0.77	0.63165
+GO:0003887	DNA-directed DNA polymerase activity	22	0	0.31	0.63251
+GO:0004596	peptide alpha-N-acetyltransferase activity	12	0	0.17	0.63351
+GO:0031406	carboxylic acid binding	28	1	0.39	0.63396
+GO:0030060	L-malate dehydrogenase activity	15	2	0.21	0.63618
+GO:0004568	chitinase activity	11	0	0.15	0.63954
+GO:0042054	histone methyltransferase activity	26	1	0.37	0.64275
+GO:0004616	phosphogluconate dehydrogenase (decarboxylating) activity	14	0	0.2	0.64444
+GO:0051537	2 iron, 2 sulfur cluster binding	52	1	0.73	0.64448
+GO:0004860	protein kinase inhibitor activity	8	0	0.11	0.64500
+GO:0019210	kinase inhibitor activity	8	0	0.11	0.64500
+GO:0019001	guanyl nucleotide binding	470	11	6.62	0.64590
+GO:0005525	GTP binding	470	11	6.62	0.64590
+GO:0032561	guanyl ribonucleotide binding	470	11	6.62	0.64590
+GO:0016775	phosphotransferase activity, nitrogenous group as acceptor	61	0	0.86	0.64608
+GO:0004673	protein histidine kinase activity	61	0	0.86	0.64608
+GO:0003876	AMP deaminase activity	7	0	0.1	0.64803
+GO:0047623	adenosine-phosphate deaminase activity	7	0	0.1	0.64803
+GO:0046857	oxidoreductase activity, acting on other nitrogenous compounds as donors, with NAD or NADP as acceptor	8	1	0.11	0.64945
+GO:0019199	transmembrane receptor protein kinase activity	10	0	0.14	0.64954
+GO:0009055	electron carrier activity	187	2	2.63	0.65310
+GO:0016757	transferase activity, transferring glycosyl groups	519	10	7.31	0.65404
+GO:0004177	aminopeptidase activity	43	0	0.61	0.65429
+GO:0101005	deubiquitinase activity	30	0	0.42	0.65450
+GO:0004843	ubiquitin-specific protease activity	30	0	0.42	0.65450
+GO:0004386	helicase activity	140	2	1.97	0.65530
+GO:0004559	alpha-mannosidase activity	36	0	0.51	0.65821
+GO:0005216	ion channel activity	118	1	1.66	0.65991
+GO:0004420	hydroxymethylglutaryl-CoA reductase (NADPH) activity	10	0	0.14	0.66137
+GO:0004175	endopeptidase activity	333	2	4.69	0.66219
+GO:0061135	endopeptidase regulator activity	8	0	0.11	0.66330
+GO:0008270	zinc ion binding	1062	10	14.95	0.66364
+GO:0008168	methyltransferase activity	281	3	3.96	0.66417
+GO:0016859	cis-trans isomerase activity	84	0	1.18	0.66530
+GO:0004609	phosphatidylserine decarboxylase activity	9	0	0.13	0.66534
+GO:0015267	channel activity	123	2	1.73	0.66729
+GO:0022803	passive transmembrane transporter activity	123	2	1.73	0.66729
+GO:0005488	binding	9581	116	134.92	0.66767
+GO:0000149	SNARE binding	17	0	0.24	0.66772
+GO:0005096	GTPase activator activity	54	0	0.76	0.66826
+GO:0050897	cobalt ion binding	7	0	0.1	0.67083
+GO:0051920	peroxiredoxin activity	19	0	0.27	0.67186
+GO:0004364	glutathione transferase activity	12	0	0.17	0.67315
+GO:0036002	pre-mRNA binding	13	0	0.18	0.67398
+GO:0016868	intramolecular transferase activity, phosphotransferases	17	0	0.24	0.67425
+GO:0004312	fatty acid synthase activity	19	0	0.27	0.67651
+GO:0043546	molybdopterin cofactor binding	6	1	0.08	0.67958
+GO:0043177	organic acid binding	74	1	1.04	0.68176
+GO:0019203	carbohydrate phosphatase activity	17	0	0.24	0.68798
+GO:0008194	UDP-glycosyltransferase activity	186	1	2.62	0.68849
+GO:0015923	mannosidase activity	41	0	0.58	0.68894
+GO:0031418	L-ascorbic acid binding	11	1	0.15	0.69109
+GO:0004470	malic enzyme activity	27	0	0.38	0.69318
+GO:0003854	3-beta-hydroxy-delta5-steroid dehydrogenase activity	6	0	0.08	0.69357
+GO:0016864	intramolecular oxidoreductase activity, transposing S-S bonds	20	0	0.28	0.69778
+GO:0003756	protein disulfide isomerase activity	20	0	0.28	0.69778
+GO:0005094	Rho GDP-dissociation inhibitor activity	6	1	0.08	0.69849
+GO:0016661	oxidoreductase activity, acting on other nitrogenous compounds as donors	12	1	0.17	0.69960
+GO:0016798	hydrolase activity, acting on glycosyl bonds	402	4	5.66	0.70013
+GO:0140096	catalytic activity, acting on a protein	2277	33	32.06	0.70125
+GO:0004650	polygalacturonase activity	17	0	0.24	0.70256
+GO:0032553	ribonucleotide binding	3082	45	43.4	0.70572
+GO:0016717	oxidoreductase activity, acting on paired donors, with oxidation of a pair of donors resulting in the reduction of molecular oxygen to two molecules of water	19	0	0.27	0.70625
+GO:0016758	transferase activity, transferring hexosyl groups	379	7	5.34	0.70848
+GO:0008443	phosphofructokinase activity	21	0	0.3	0.70981
+GO:0033558	protein deacetylase activity	9	0	0.13	0.71072
+GO:0019104	DNA N-glycosylase activity	8	0	0.11	0.71204
+GO:0004148	dihydrolipoyl dehydrogenase activity	8	0	0.11	0.71656
+GO:0015144	carbohydrate transmembrane transporter activity	24	2	0.34	0.72044
+GO:0016885	ligase activity, forming carbon-carbon bonds	24	0	0.34	0.72080
+GO:0032559	adenyl ribonucleotide binding	2533	33	35.67	0.72343
+GO:0005527	macrolide binding	8	0	0.11	0.72679
+GO:0030554	adenyl nucleotide binding	2539	33	35.75	0.73381
+GO:0008081	phosphoric diester hydrolase activity	59	1	0.83	0.73398
+GO:0008649	rRNA methyltransferase activity	15	0	0.21	0.73582
+GO:0140102	catalytic activity, acting on a rRNA	15	0	0.21	0.73582
+GO:0004471	malate dehydrogenase (decarboxylating) (NAD+) activity	26	0	0.37	0.73660
+GO:0008121	ubiquinol-cytochrome-c reductase activity	17	0	0.24	0.73817
+GO:0004367	glycerol-3-phosphate dehydrogenase [NAD+] activity	6	0	0.08	0.73843
+GO:0047952	glycerol-3-phosphate dehydrogenase [NAD(P)+] activity	6	0	0.08	0.73843
+GO:0004888	transmembrane signaling receptor activity	18	0	0.25	0.74060
+GO:0005524	ATP binding	2485	33	34.99	0.74074
+GO:0016409	palmitoyltransferase activity	27	0	0.38	0.74143
+GO:0015453	oxidoreduction-driven active transmembrane transporter activity	86	0	1.21	0.74494
+GO:0033293	monocarboxylic acid binding	13	0	0.18	0.74591
+GO:0004252	serine-type endopeptidase activity	108	1	1.52	0.74887
+GO:0003849	3-deoxy-7-phosphoheptulonate synthase activity	12	0	0.17	0.75054
+GO:0016854	racemase and epimerase activity	28	0	0.39	0.75339
+GO:0009374	biotin binding	7	0	0.1	0.75614
+GO:0004736	pyruvate carboxylase activity	7	0	0.1	0.75614
+GO:0016615	malate dehydrogenase activity	44	2	0.62	0.75653
+GO:0019206	nucleoside kinase activity	11	0	0.15	0.75787
+GO:0016418	S-acetyltransferase activity	6	0	0.08	0.75823
+GO:0016901	oxidoreductase activity, acting on the CH-OH group of donors, quinone or similar compound as acceptor	8	0	0.11	0.75914
+GO:0004368	glycerol-3-phosphate dehydrogenase activity	6	0	0.08	0.75994
+GO:0052590	sn-glycerol-3-phosphate:ubiquinone oxidoreductase activity	6	0	0.08	0.75994
+GO:0052591	sn-glycerol-3-phosphate:ubiquinone-8 oxidoreductase activity	6	0	0.08	0.75994
+GO:0016841	ammonia-lyase activity	14	0	0.2	0.76345
+GO:0035251	UDP-glucosyltransferase activity	113	1	1.59	0.76503
+GO:0030170	pyridoxal phosphate binding	156	1	2.2	0.76505
+GO:0070279	vitamin B6 binding	156	1	2.2	0.76505
+GO:0019239	deaminase activity	23	0	0.32	0.76542
+GO:0001671	ATPase activator activity	13	0	0.18	0.76815
+GO:0140677	molecular function activator activity	13	0	0.18	0.76815
+GO:0004190	aspartic-type endopeptidase activity	61	1	0.86	0.76816
+GO:0015101	organic cation transmembrane transporter activity	8	0	0.11	0.76917
+GO:0008889	glycerophosphodiester phosphodiesterase activity	7	0	0.1	0.76928
+GO:0009881	photoreceptor activity	13	0	0.18	0.76989
+GO:0004332	fructose-bisphosphate aldolase activity	12	0	0.17	0.76990
+GO:0070001	aspartic-type peptidase activity	62	1	0.87	0.77144
+GO:0097367	carbohydrate derivative binding	3124	45	43.99	0.77161
+GO:0051903	S-(hydroxymethyl)glutathione dehydrogenase activity	8	0	0.11	0.77288
+GO:0004693	cyclin-dependent protein serine/threonine kinase activity	7	0	0.1	0.77483
+GO:0097472	cyclin-dependent protein kinase activity	7	0	0.1	0.77483
+GO:0016655	oxidoreductase activity, acting on NAD(P)H, quinone or similar compound as acceptor	43	0	0.61	0.77652
+GO:0030414	peptidase inhibitor activity	8	0	0.11	0.77670
+GO:0004842	ubiquitin-protein transferase activity	172	2	2.42	0.77864
+GO:0016866	intramolecular transferase activity	48	0	0.68	0.77946
+GO:0048038	quinone binding	22	0	0.31	0.77985
+GO:0016860	intramolecular oxidoreductase activity	75	1	1.06	0.78119
+GO:0004478	methionine adenosyltransferase activity	16	0	0.23	0.78156
+GO:0004197	cysteine-type endopeptidase activity	24	0	0.34	0.78386
+GO:0016725	oxidoreductase activity, acting on CH or CH2 groups	17	0	0.24	0.78464
+GO:0004351	glutamate decarboxylase activity	7	1	0.1	0.78471
+GO:1901363	heterocyclic compound binding	6689	75	94.19	0.78547
+GO:0004620	phospholipase activity	37	1	0.52	0.78591
+GO:0043022	ribosome binding	56	0	0.79	0.78861
+GO:0004815	aspartate-tRNA ligase activity	7	0	0.1	0.78923
+GO:0008897	holo-[acyl-carrier-protein] synthase activity	8	0	0.11	0.78964
+GO:0038023	signaling receptor activity	34	0	0.48	0.79135
+GO:0000166	nucleotide binding	4067	52	57.27	0.79179
+GO:1901265	nucleoside phosphate binding	4067	52	57.27	0.79179
+GO:0140640	catalytic activity, acting on a nucleic ...	664	5	9.35	0.79577
+GO:0001882	nucleoside binding	34	0	0.48	0.79625
+GO:0070569	uridylyltransferase activity	17	0	0.24	0.79713
+GO:0008234	cysteine-type peptidase activity	88	2	1.24	0.79782
+GO:0016833	oxo-acid-lyase activity	16	1	0.23	0.79879
+GO:0016667	oxidoreductase activity, acting on a sulfur group of donors	123	4	1.73	0.79949
+GO:0001054	RNA polymerase I activity	14	0	0.2	0.80036
+GO:0097159	organic cyclic compound binding	6693	75	94.25	0.80173
+GO:0004629	phospholipase C activity	8	0	0.11	0.80210
+GO:0004435	phosphatidylinositol phospholipase C activity	8	0	0.11	0.80210
+GO:0004019	adenylosuccinate synthase activity	9	0	0.13	0.80326
+GO:0043023	ribosomal large subunit binding	15	0	0.21	0.80485
+GO:0008308	voltage-gated anion channel activity	13	0	0.18	0.80614
+GO:0005253	anion channel activity	13	0	0.18	0.80614
+GO:0051748	UTP-monosaccharide-1-phosphate uridylyltransferase activity	6	0	0.08	0.80788
+GO:0003983	UTP:glucose-1-phosphate uridylyltransferase activity	6	0	0.08	0.80788
+GO:0015298	solute:cation antiporter activity	44	0	0.62	0.80910
+GO:0015299	solute:proton antiporter activity	44	0	0.62	0.80910
+GO:0015108	chloride transmembrane transporter activity	9	0	0.13	0.81254
+GO:0005254	chloride channel activity	9	0	0.13	0.81254
+GO:0005247	voltage-gated chloride channel activity	9	0	0.13	0.81254
+GO:0004645	phosphorylase activity	20	0	0.28	0.81618
+GO:0000404	heteroduplex DNA loop binding	6	0	0.08	0.81653
+GO:0004222	metalloendopeptidase activity	71	0	1	0.81745
+GO:0016538	cyclin-dependent protein serine/threonine kinase regulator activity	10	0	0.14	0.81924
+GO:0004824	lysine-tRNA ligase activity	12	0	0.17	0.81984
+GO:0004630	phospholipase D activity	10	1	0.14	0.81985
+GO:0016814	hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in cyclic amidines	25	0	0.35	0.82083
+GO:0016791	phosphatase activity	255	7	3.59	0.82189
+GO:0019706	protein-cysteine S-palmitoyltransferase activity	25	0	0.35	0.82223
+GO:0019707	protein-cysteine S-acyltransferase activity	25	0	0.35	0.82223
+GO:0016671	oxidoreductase activity, acting on a sulfur group of donors, disulfide as acceptor	31	0	0.44	0.82254
+GO:0016760	cellulose synthase (UDP-forming) activity	36	0	0.51	0.82457
+GO:0016759	cellulose synthase activity	36	0	0.51	0.82457
+GO:0003746	translation elongation factor activity	111	4	1.56	0.82566
+GO:0004370	glycerol kinase activity	7	0	0.1	0.82618
+GO:0060089	molecular transducer activity	38	0	0.54	0.82644
+GO:0004618	phosphoglycerate kinase activity	8	0	0.11	0.82985
+GO:0016706	oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, 2-oxoglutarate as one donor, and incorporation of one atom each of oxygen into both donors	8	0	0.11	0.83056
+GO:0070566	adenylyltransferase activity	27	0	0.38	0.83174
+GO:0050308	sugar-phosphatase activity	12	0	0.17	0.83192
+GO:0046872	metal ion binding	3044	47	42.87	0.83202
+GO:0004066	asparagine synthase (glutamine-hydrolyzing) activity	9	0	0.13	0.83265
+GO:0046527	glucosyltransferase activity	130	2	1.83	0.83344
+GO:0008061	chitin binding	12	0	0.17	0.83524
+GO:0015205	nucleobase transmembrane transporter activity	7	0	0.1	0.83799
+GO:0015925	galactosidase activity	32	0	0.45	0.84088
+GO:0008233	peptidase activity	642	4	9.04	0.84333
+GO:0003938	IMP dehydrogenase activity	7	0	0.1	0.84458
+GO:0008757	S-adenosylmethionine-dependent methyltransferase activity	111	3	1.56	0.84521
+GO:0051287	NAD binding	143	0	2.01	0.84718
+GO:0003677	DNA binding	1019	5	14.35	0.84797
+GO:0004807	triose-phosphate isomerase activity	11	0	0.15	0.84999
+GO:0004176	ATP-dependent peptidase activity	15	0	0.21	0.85169
+GO:0004781	sulfate adenylyltransferase (ATP) activity	9	0	0.13	0.85291
+GO:0004779	sulfate adenylyltransferase activity	9	0	0.13	0.85291
+GO:0042803	protein homodimerization activity	40	1	0.56	0.85328
+GO:0016840	carbon-nitrogen lyase activity	29	0	0.41	0.85478
+GO:0015085	calcium ion transmembrane transporter activity	66	1	0.93	0.85549
+GO:0042578	phosphoric ester hydrolase activity	325	8	4.58	0.85707
+GO:0032549	ribonucleoside binding	33	0	0.46	0.85932
+GO:0005509	calcium ion binding	247	7	3.48	0.86061
+GO:0008568	microtubule-severing ATPase activity	10	1	0.14	0.86063
+GO:0016853	isomerase activity	323	2	4.55	0.86118
+GO:0016417	S-acyltransferase activity	39	0	0.55	0.86388
+GO:0070180	large ribosomal subunit rRNA binding	12	0	0.17	0.86452
+GO:0003964	RNA-directed DNA polymerase activity	32	0	0.45	0.86519
+GO:0004683	calmodulin-dependent protein kinase activity	7	0	0.1	0.86623
+GO:0003700	sequence-specific DNA binding transcription factor activity	323	3	4.55	0.86813
+GO:0019207	kinase regulator activity	35	0	0.49	0.86974
+GO:0008175	tRNA methyltransferase activity	23	0	0.32	0.87114
+GO:0019787	small conjugating protein transferase activity	179	2	2.52	0.87159
+GO:0008173	RNA methyltransferase activity	49	0	0.69	0.87424
+GO:0060590	ATPase regulator activity	6	0	0.08	0.87447
+GO:0000774	adenyl-nucleotide exchange factor activity	6	0	0.08	0.87447
+GO:0030627	pre-mRNA 5'-splice site binding	6	0	0.08	0.87552
+GO:0043169	cation binding	3079	47	43.36	0.87587
+GO:0004089	carbonate dehydratase activity	13	1	0.18	0.87838
+GO:0016830	carbon-carbon lyase activity	128	2	1.8	0.88038
+GO:0019205	nucleobase-containing compound kinase activity	41	0	0.58	0.88218
+GO:0003918	DNA topoisomerase type II (ATP-hydrolyzing) activity	9	0	0.13	0.88247
+GO:0032135	DNA insertion or deletion binding	8	0	0.11	0.88272
+GO:0019825	oxygen binding	6	0	0.08	0.88714
+GO:0016298	lipase activity	46	1	0.65	0.88824
+GO:0005337	nucleoside transmembrane transporter activity	10	0	0.14	0.89019
+GO:0016776	phosphotransferase activity, phosphate group as acceptor	32	0	0.45	0.89073
+GO:0004619	phosphoglycerate mutase activity	6	0	0.08	0.89151
+GO:0016616	oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor	218	2	3.07	0.89227
+GO:0004143	diacylglycerol kinase activity	9	0	0.13	0.89374
+GO:0016899	oxidoreductase activity, acting on the CH-OH group of donors, oxygen as acceptor	8	0	0.11	0.89514
+GO:0003968	RNA-directed RNA polymerase activity	7	0	0.1	0.89578
+GO:0005528	FK506 binding	7	0	0.1	0.89805
+GO:0004536	deoxyribonuclease activity	17	0	0.24	0.89826
+GO:0005507	copper ion binding	75	2	1.06	0.89844
+GO:0015038	glutathione disulfide oxidoreductase activity	7	0	0.1	0.89891
+GO:0004345	glucose-6-phosphate dehydrogenase activity	8	0	0.11	0.90040
+GO:0043565	sequence-specific DNA binding	184	1	2.59	0.90041
+GO:0003712	transcription cofactor activity	30	1	0.42	0.90211
+GO:0008131	primary amine oxidase activity	9	0	0.13	0.90335
+GO:0016229	steroid dehydrogenase activity	12	0	0.17	0.90358
+GO:0000217	DNA secondary structure binding	9	0	0.13	0.90515
+GO:0016668	oxidoreductase activity, acting on a sulfur group of donors, NAD(P) as acceptor	31	0	0.44	0.90617
+GO:0034062	RNA polymerase activity	108	0	1.52	0.90718
+GO:0097747	RNA polymerase activity	108	0	1.52	0.90718
+GO:0019887	protein kinase regulator activity	34	0	0.48	0.90732
+GO:0008171	O-methyltransferase activity	29	0	0.41	0.91034
+GO:0004828	serine-tRNA ligase activity	7	0	0.1	0.91191
+GO:0004373	glycogen (starch) synthase activity	8	0	0.11	0.91252
+GO:0043168	anion binding	3516	48	49.51	0.91372
+GO:0003724	RNA helicase activity	9	0	0.13	0.91559
+GO:0140110	transcription regulator activity	353	4	4.97	0.91751
+GO:0003984	acetolactate synthase activity	8	0	0.11	0.91939
+GO:0047262	polygalacturonate 4-alpha-galacturonosyltransferase activity	14	0	0.2	0.92127
+GO:0004721	phosphoprotein phosphatase activity	160	3	2.25	0.92304
+GO:0003899	DNA-directed RNA polymerase activity	101	0	1.42	0.92304
+GO:0034061	DNA polymerase activity	54	0	0.76	0.92432
+GO:0070403	NAD+ binding	11	0	0.15	0.92824
+GO:0043167	ion binding	6190	90	87.17	0.92853
+GO:0036094	small molecule binding	4372	54	61.57	0.93772
+GO:0016641	oxidoreductase activity, acting on the CH-NH2 group of donors, oxygen as acceptor	22	1	0.31	0.93872
+GO:0004557	alpha-galactosidase activity	11	0	0.15	0.94049
+GO:0016779	nucleotidyltransferase activity	257	0	3.62	0.94309
+GO:0004634	phosphopyruvate hydratase activity	9	0	0.13	0.94351
+GO:0016744	transferase activity, transferring aldehyde or ketonic groups	19	0	0.27	0.94367
+GO:0003873	6-phosphofructo-2-kinase activity	8	0	0.11	0.94525
+GO:0030371	translation repressor activity	8	0	0.11	0.94548
+GO:0000900	translation repressor activity, nucleic acid binding	8	0	0.11	0.94548
+GO:0003730	mRNA 3'-UTR binding	8	0	0.11	0.94548
+GO:0004806	triglyceride lipase activity	6	0	0.08	0.94697
+GO:0003916	DNA topoisomerase activity	15	0	0.21	0.94886
+GO:0047134	protein-disulfide reductase activity	13	0	0.18	0.95198
+GO:0043015	gamma-tubulin binding	7	0	0.1	0.95314
+GO:0004707	MAP kinase activity	22	0	0.31	0.95502
+GO:0008184	glycogen phosphorylase activity	15	0	0.21	0.95545
+GO:0016730	oxidoreductase activity, acting on iron-sulfur proteins as donors	8	0	0.11	0.95586
+GO:0052692	raffinose alpha-galactosidase activity	8	0	0.11	0.95637
+GO:0016308	1-phosphatidylinositol-4-phosphate 5-kinase activity	16	0	0.23	0.95659
+GO:0016831	carboxy-lyase activity	90	1	1.27	0.95706
+GO:0004713	protein tyrosine kinase activity	13	0	0.18	0.95944
+GO:0005388	calcium-transporting ATPase activity	37	1	0.52	0.96120
+GO:0016731	oxidoreductase activity, acting on iron-sulfur proteins as donors, NAD or NADP as acceptor	7	0	0.1	0.96128
+GO:0016642	oxidoreductase activity, acting on the CH-NH2 group of donors, disulfide as acceptor	11	0	0.15	0.96297
+GO:0004375	glycine dehydrogenase (decarboxylating) activity	11	0	0.15	0.96297
+GO:0016682	oxidoreductase activity, acting on diphenols and related substances as donors, oxygen as acceptor	18	0	0.25	0.96352
+GO:0008028	monocarboxylic acid transmembrane transporter activity	13	0	0.18	0.96448
+GO:0016822	hydrolase activity, acting on acid carbon-carbon bonds	6	0	0.08	0.96626
+GO:0016823	hydrolase activity, acting on acid carbon-carbon bonds, in ketonic substances	6	0	0.08	0.96626
+GO:0016679	oxidoreductase activity, acting on diphenols and related substances as donors	39	0	0.55	0.97132
+GO:0004579	dolichyl-diphosphooligosaccharide-protein glycotransferase activity	14	0	0.2	0.97174
+GO:0031420	alkali metal ion binding	16	0	0.23	0.97177
+GO:0004743	pyruvate kinase activity	16	0	0.23	0.97177
+GO:0030955	potassium ion binding	16	0	0.23	0.97177
+GO:0003906	DNA-(apurinic or apyrimidinic site) lyase activity	9	0	0.13	0.97354
+GO:0016638	oxidoreductase activity, acting on the CH-NH2 group of donors	51	1	0.72	0.97480
+GO:0016884	carbon-nitrogen ligase activity, with glutamine as amido-N-donor	47	0	0.66	0.97559
+GO:0004791	thioredoxin-disulfide reductase activity	6	0	0.08	0.97755
+GO:0004733	pyridoxamine-phosphate oxidase activity	8	0	0.11	0.97921
+GO:0004013	adenosylhomocysteinase activity	8	0	0.11	0.98005
+GO:0016802	trialkylsulfonium hydrolase activity	8	0	0.11	0.98005
+GO:0016726	oxidoreductase activity, acting on CH or CH2 groups, NAD or NADP as acceptor	6	0	0.08	0.98126
+GO:0140097	catalytic activity, acting on DNA	135	1	1.9	0.98191
+GO:0003676	nucleic acid binding	2660	20	37.46	0.98372
+GO:0008479	queuine tRNA-ribosyltransferase activity	6	0	0.08	0.98378
+GO:0016879	ligase activity, forming carbon-nitrogen bonds	150	0	2.11	0.98417
+GO:0004097	catechol oxidase activity	6	0	0.08	0.98639
+GO:0004576	oligosaccharyl transferase activity	26	0	0.37	0.98871
+GO:0016872	intramolecular lyase activity	6	0	0.08	0.99010
+GO:0005516	calmodulin binding	30	0	0.42	0.99133
+GO:0003713	transcription coactivator activity	12	0	0.17	0.99155
+GO:0050145	nucleoside phosphate kinase activity	14	0	0.2	0.99228
+GO:0003922	GMP synthase (glutamine-hydrolyzing) activity	7	0	0.1	0.99241
+GO:0004017	adenylate kinase activity	10	0	0.14	0.99448
+GO:0004520	endodeoxyribonuclease activity	12	0	0.17	0.99694
+GO:0016881	acid-amino acid ligase activity	28	0	0.39	0.99705
+GO:0016423	tRNA (guanine) methyltransferase activity	7	0	0.1	0.99810
+GO:0016211	ammonia ligase activity	13	0	0.18	0.99815
+GO:0004356	glutamate-ammonia ligase activity	13	0	0.18	0.99815
+GO:0016880	acid-ammonia (or amide) ligase activity	13	0	0.18	0.99815
+GO:0019904	protein domain specific binding	28	0	0.39	0.99991
+GO:0016801	hydrolase activity, acting on ether bonds	12	0	0.17	1.00000
+GO:0003674	molecular_function	16120	227	227	1.00000

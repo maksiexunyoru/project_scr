@@ -6,7 +6,7 @@ python    /share/work/biosoft/python/Python-v2.7.11/bin/python
 qsubsge    /share/work/biosoft/tools/qsub-sge.pl
 tophat2    /share/work/biosoft/tophat/tophat-2.1.1/bin/tophat2
 cufflinksDir    /share/work/biosoft/cufflinks/cufflinks-2.2.1/
-samtools    /share/work/biosoft/samtools/samtools-1.3/samtools
+samtools    /share/work/biosoft/tools/samtools
 bedtools    /share/work/biosoft/bedtools/bedtools
 java    /share/work/biosoft/java/latest/bin/java
 picard    /share/work/biosoft/picard/picard.jar
@@ -16,4 +16,5 @@ stringtie    /share/work/biosoft/StringTie/stringtie-1.2.2.Linux_x86_64/stringti
 gffread    /share/work/biosoft/cufflinks/cufflinks-2.2.1/gffread
 GATK    /share/work/biosoft/GATK/3.6/GenomeAnalysisTK.jar
 gffcompare    /share/work/biosoft/cufflinks/cufflinks-2.2.1/gffcompare
-htseq_count    /share/work/biosoft/python/Python-v2.7.11/bin/htseq-count
+htseq_count    /share/work/biosoft/python/Python-v3.10.15/bin/htseq-count
+STAR /share/work/biosoft/STAR/latest/bin/Linux_x86_64_static/STAR

@@ -1,0 +1,161 @@
+#Gene name	Portein name in COG	E_value	Identity	Score	Organism	COG id	COG class defination	Function code	Functional categories	Function class defination
+TRINITY_DN2227_c0_g1	SPBC106.04	2.32e-78	125/205(60.98)	276	Spo	COG1816	Adenosine deaminase	[F]	METABOLISM	Nucleotide transport and metabolism 
+TRINITY_DN2281_c0_g1	SMc00680	9.63e-95	152/283(53.71)	295	Sme	COG1064	Zn-dependent alcohol dehydrogenases	[R]	POORLY CHARACTERIZED	General function prediction only 
+TRINITY_DN11799_c0_g2	Q0045	2.93e-147	221/399(55.39)	434	Sce	COG0843	Heme/copper-type cytochrome/quinol oxidases, subunit 1	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN11841_c0_g2	SSO1054	3.52e-83	151/328(46.04)	280	Sso	COG0004	Ammonia permease	[P]	METABOLISM	Inorganic ion transport and metabolism 
+TRINITY_DN2352_c0_g1	YJL095w	1.36e-12	67/232(28.88)	74	Sce	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN2356_c0_g1	YLL024c	1.13e-254	376/601(62.56)	719	Sce	COG0443	Molecular chaperone	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+TRINITY_DN2373_c0_g1	ECU04g1220	8.44e-40	79/188(42.02)	147	Ecu	COG0125	Thymidylate kinase	[F]	METABOLISM	Nucleotide transport and metabolism 
+TRINITY_DN2403_c0_g1	all1269	1.05e-65	105/171(61.40)	226	Nos	COG0180	Tryptophanyl-tRNA synthetase	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN24576_c0_g1	SPCC16C4.10	3.00e-43	96/257(37.35)	154	Spo	COG0363	6-phosphogluconolactonase/Glucosamine-6-phosphate isomerase/deaminase	[G]	METABOLISM	Carbohydrate transport and metabolism 
+TRINITY_DN12054_c0_g1	RSp0138	4.85e-51	135/386(34.97)	179	Rso	COG4677	Pectin methylesterase	[G]	METABOLISM	Carbohydrate transport and metabolism 
+TRINITY_DN12102_c1_g1	MT1439	1.38e-18	87/358(24.30)	90	MtC	COG2124	Cytochrome P450	[Q]	METABOLISM	Secondary metabolites biosynthesis, transport and catabolism 
+TRINITY_DN2479_c0_g1	all0278_1	1.10e-124	208/319(65.20)	391	Nos	COG1239	Mg-chelatase subunit ChlI	[H]	METABOLISM	Coenzyme transport and metabolism 
+TRINITY_DN26782_c0_g1	SPCC645.05c	6.51e-221	383/826(46.37)	704	Spo	COG5022	Myosin heavy chain	[Z]	CELLULAR PROCESSES AND SIGNALING	Cytoskeleton 
+TRINITY_DN2746_c0_g1	SPAC2G11.09	3.57e-17	67/249(26.91)	88	Spo	COG5594	Uncharacterized integral membrane protein	[S]	POORLY CHARACTERIZED	Function unknown 
+TRINITY_DN2774_c0_g1	HI1230	3.39e-48	81/155(52.26)	164	Hin	COG0503	Adenine/guanine phosphoribosyltransferases and related PRPP-binding proteins	[F]	METABOLISM	Nucleotide transport and metabolism 
+TRINITY_DN2788_c0_g1	CAC0804	6.86e-11	55/203(27.09)	66	Cac	COG3866	Pectate lyase	[G]	METABOLISM	Carbohydrate transport and metabolism 
+TRINITY_DN279_c1_g1	YKL139w	6.17e-08	55/206(26.70)	58	Sce	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN2804_c0_g1	all1743	6.50e-108	165/318(51.89)	332	Nos	COG1028	Dehydrogenases with different specificities (related to short-chain alcohol dehydrogenases)	[IQR]	--	--
+TRINITY_DN28070_c0_g1	YER065c	4.91e-190	267/532(50.19)	555	Sce	COG2224	Isocitrate lyase	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN28900_c0_g1	YJL095w	1.41e-17	81/319(25.39)	91	Sce	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN29727_c0_g1	MJ1226	2.73e-61	121/284(42.61)	208	Mja	COG0474	Cation transport ATPase	[P]	METABOLISM	Inorganic ion transport and metabolism 
+TRINITY_DN29877_c0_g1	YBR118w	5.32e-269	361/460(78.48)	743	Sce	COG5256	Translation elongation factor EF-1alpha (GTPase)	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN29877_c0_g2	YBR118w	1.48e-267	365/460(79.35)	748	Sce	COG5256	Translation elongation factor EF-1alpha (GTPase)	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN29877_c0_g3	YBR118w	5.39e-271	367/461(79.61)	748	Sce	COG5256	Translation elongation factor EF-1alpha (GTPase)	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN30584_c0_g1	FN1433	9.87e-29	85/256(33.20)	112	Fnu	COG4221	Short-chain alcohol dehydrogenase of unknown specificity	[R]	POORLY CHARACTERIZED	General function prediction only 
+TRINITY_DN31629_c0_g2	SPBC800.05c	1.10e-264	340/441(77.10)	728	Spo	COG5023	Tubulin	[Z]	CELLULAR PROCESSES AND SIGNALING	Cytoskeleton 
+TRINITY_DN31629_c1_g1	SPBC800.05c	8.98e-264	339/439(77.22)	727	Spo	COG5023	Tubulin	[Z]	CELLULAR PROCESSES AND SIGNALING	Cytoskeleton 
+TRINITY_DN3230_c0_g1	CAC3655	3.16e-190	353/844(41.82)	581	Cac	COG2217	Cation transport ATPase	[P]	METABOLISM	Inorganic ion transport and metabolism 
+TRINITY_DN3230_c0_g2	CAC3655	1.48e-186	354/847(41.79)	567	Cac	COG2217	Cation transport ATPase	[P]	METABOLISM	Inorganic ion transport and metabolism 
+TRINITY_DN3256_c0_g1	ECU01g0630	1.02e-29	89/276(32.25)	125	Ecu	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN32714_c0_g1	SPCC970.03	1.32e-43	98/259(37.84)	162	Spo	COG0543	2-polyprenylphenol hydroxylase and related flavodoxin oxidoreductases	[HC]	--	--
+TRINITY_DN3272_c0_g1	RSc0541	1.18e-18	57/153(37.25)	89	Rso	COG1741	Pirin-related protein	[R]	POORLY CHARACTERIZED	General function prediction only 
+TRINITY_DN33542_c0_g2	SMa1447	3.00e-33	81/242(33.47)	135	Sme	COG0477	Permeases of the major facilitator superfamily	[GEPR]	--	--
+TRINITY_DN34207_c0_g2	ECU02g1080	9.85e-57	99/145(68.28)	177	Ecu	COG5272	Ubiquitin	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+TRINITY_DN35107_c0_g1	DR1375	3.03e-98	191/521(36.66)	314	Dra	COG0366	Glycosidases	[G]	METABOLISM	Carbohydrate transport and metabolism 
+TRINITY_DN35195_c0_g1	SPAC29A4.02c	1.11e-50	145/438(33.11)	178	Spo	COG0625	Glutathione S-transferase	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+TRINITY_DN3669_c0_g1	all4985	6.45e-226	339/776(43.69)	662	Nos	COG0438	Glycosyltransferase	[M]	CELLULAR PROCESSES AND SIGNALING	Cell wall/membrane/envelope biogenesis 
+TRINITY_DN3725_c0_g2	APE0119	7.55e-39	102/268(38.06)	149	Ape	COG0468	RecA/RadA recombinase	[L]	INFORMATION STORAGE AND PROCESSING	Replication, recombination and repair 
+TRINITY_DN38002_c0_g2	YNL112w	1.77e-188	272/452(60.18)	546	Sce	COG0513	Superfamily II DNA and RNA helicases	[LKJ]	--	--
+TRINITY_DN3917_c1_g1	SMc00713	2.11e-20	57/174(32.76)	89	Sme	COG3703	Uncharacterized protein involved in cation transport	[P]	METABOLISM	Inorganic ion transport and metabolism 
+TRINITY_DN3949_c0_g1	BS_ywtG	3.90e-75	154/457(33.70)	249	Bsu	COG0477	Permeases of the major facilitator superfamily	[GEPR]	--	--
+TRINITY_DN39920_c0_g1	SPAC56E4.03	2.92e-60	140/467(29.98)	208	Spo	COG1167	Transcriptional regulators containing a DNA-binding HTH domain and an aminotransferase domain (MocR family) and their eukaryotic orthologs	[KE]	--	--
+TRINITY_DN4031_c0_g1	STM4119	4.87e-147	252/508(49.61)	484	Sty	COG2352	Phosphoenolpyruvate carboxylase	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN40464_c0_g1	DR1485	7.39e-20	82/268(30.60)	91	Dra	COG0657	Esterase/lipase	[I]	METABOLISM	Lipid transport and metabolism 
+TRINITY_DN4047_c0_g1	ECs4485	6.96e-74	128/265(48.30)	233	Ecs	COG1045	Serine acetyltransferase	[E]	METABOLISM	Amino acid transport and metabolism 
+TRINITY_DN12496_c1_g1	SPAC1B3.14	5.50e-52	114/156(73.08)	181	Spo	COG0636	F0F1-type ATP synthase, subunit c/Archaeal/vacuolar-type H+-ATPase, subunit K	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN42081_c1_g1	Q0130	5.96e-20	45/69(65.22)	84	Sce	COG0636	F0F1-type ATP synthase, subunit c/Archaeal/vacuolar-type H+-ATPase, subunit K	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN4258_c0_g1	mll4223	4.52e-88	154/307(50.16)	274	Mlo	COG0181	Porphobilinogen deaminase	[H]	METABOLISM	Coenzyme transport and metabolism 
+TRINITY_DN4413_c1_g1	SPAPB24D3.08c	1.14e-28	65/127(51.18)	120	Spo	COG2130	Putative NADP-dependent oxidoreductases	[R]	POORLY CHARACTERIZED	General function prediction only 
+TRINITY_DN45234_c0_g3	YFR031c-a	3.82e-136	178/248(71.77)	386	Sce	COG0090	Ribosomal protein L2	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN4531_c0_g1	YGR209c	1.07e-07	21/39(53.85)	52	Sce	COG0526	Thiol-disulfide isomerase and thioredoxins	[OC]	--	--
+TRINITY_DN4548_c0_g2	alr0052	3.31e-40	58/103(56.31)	137	Nos	COG0526	Thiol-disulfide isomerase and thioredoxins	[OC]	--	--
+TRINITY_DN4564_c1_g1	SPBC16A3.15c	2.79e-209	274/376(72.87)	586	Spo	COG5023	Tubulin	[Z]	CELLULAR PROCESSES AND SIGNALING	Cytoskeleton 
+TRINITY_DN47188_c0_g1	SPBC1604.14c	3.09e-15	65/191(34.03)	82	Spo	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN12693_c0_g1	SPBC32H8.12c	2.76e-248	340/374(90.91)	701	Spo	COG5277	Actin and related proteins	[Z]	CELLULAR PROCESSES AND SIGNALING	Cytoskeleton 
+TRINITY_DN12693_c2_g2	SPBC32H8.12c	1.13e-240	318/355(89.58)	659	Spo	COG5277	Actin and related proteins	[Z]	CELLULAR PROCESSES AND SIGNALING	Cytoskeleton 
+TRINITY_DN5354_c0_g1	slr1518	8.39e-52	117/289(40.48)	180	Syn	COG1575	1,4-dihydroxy-2-naphthoate octaprenyltransferase	[H]	METABOLISM	Coenzyme transport and metabolism 
+TRINITY_DN5367_c0_g1	ECU03g0390_1	1.33e-36	85/215(39.53)	142	Ecu	COG1131	ABC-type multidrug transport system, ATPase component	[V]	CELLULAR PROCESSES AND SIGNALING	Defense mechanisms 
+TRINITY_DN536_c1_g1	YNR031c_2	1.06e-06	51/167(30.54)	55	Sce	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN548_c0_g2	DR2518_1	1.51e-11	58/201(28.86)	68	Dra	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN55419_c0_g1	AGc2890	5.57e-22	88/357(24.65)	102	Atu	COG2124	Cytochrome P450	[Q]	METABOLISM	Secondary metabolites biosynthesis, transport and catabolism 
+TRINITY_DN554_c0_g1	YDL006w	1.04e-28	83/265(31.32)	118	Sce	COG0631	Serine/threonine protein phosphatase	[T]	CELLULAR PROCESSES AND SIGNALING	Signal transduction mechanisms 
+TRINITY_DN56684_c0_g2	ECU02g0230	2.11e-25	71/214(33.18)	105	Ecu	COG1443	Isopentenyldiphosphate isomerase	[I]	METABOLISM	Lipid transport and metabolism 
+TRINITY_DN5742_c0_g1	YDR507c	6.19e-25	79/279(28.32)	113	Sce	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN57457_c0_g1	BS_pnbA	4.07e-51	117/333(35.14)	185	Bsu	COG2272	Carboxylesterase type B	[I]	METABOLISM	Lipid transport and metabolism 
+TRINITY_DN575_c0_g2	CAC1728_1	3.71e-18	59/217(27.19)	88	Cac	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN5825_c0_g1	YNR031c_2	1.33e-09	63/233(27.04)	63	Sce	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN5924_c0_g1	CAC1570	3.64e-53	82/157(52.23)	176	Cac	COG0386	Glutathione peroxidase	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+TRINITY_DN6064_c0_g1	SPCC24B10.10c	6.15e-64	123/247(49.80)	223	Spo	COG0464	ATPases of the AAA+ class	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+TRINITY_DN6133_c0_g1	all4725	5.85e-103	163/312(52.24)	328	Nos	COG0113	Delta-aminolevulinic acid dehydratase	[H]	METABOLISM	Coenzyme transport and metabolism 
+TRINITY_DN6281_c0_g3	SPAC2E12.02.02	1.69e-11	32/59(54.24)	70	Spo	COG5169	Heat shock transcription factor	[K]	INFORMATION STORAGE AND PROCESSING	Transcription 
+TRINITY_DN634_c0_g1	YNL298w_2	7.34e-16	56/183(30.60)	80	Sce	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN6356_c0_g2	YEL027w	6.82e-42	76/131(58.02)	142	Sce	COG0636	F0F1-type ATP synthase, subunit c/Archaeal/vacuolar-type H+-ATPase, subunit K	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN6393_c0_g1	MT0144	3.45e-21	86/385(22.34)	99	MtC	COG2124	Cytochrome P450	[Q]	METABOLISM	Secondary metabolites biosynthesis, transport and catabolism 
+TRINITY_DN6601_c0_g1	sll1641	4.50e-123	173/321(53.89)	376	Syn	COG0076	Glutamate decarboxylase and related PLP-dependent proteins	[E]	METABOLISM	Amino acid transport and metabolism 
+TRINITY_DN6608_c0_g2	SPBC1703.07_1	4.38e-126	197/368(53.53)	384	Spo	COG0074	Succinyl-CoA synthetase, alpha subunit	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN6706_c0_g1	Rv1260	2.12e-09	85/337(25.22)	62	Mtu	COG0654	2-polyprenyl-6-methoxyphenol hydroxylase and related FAD-dependent oxidoreductases	[HC]	--	--
+TRINITY_DN6805_c1_g1	YHR008c	1.24e-16	35/60(58.33)	80	Sce	COG0605	Superoxide dismutase	[P]	METABOLISM	Inorganic ion transport and metabolism 
+TRINITY_DN68449_c1_g1	SPCC576.08c	4.50e-111	150/224(66.96)	323	Spo	COG0098	Ribosomal protein S5	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN6857_c0_g1	SPAC3F10.11c	2.47e-223	480/1293(37.12)	707	Spo	COG1132	ABC-type multidrug transport system, ATPase and permease components	[V]	CELLULAR PROCESSES AND SIGNALING	Defense mechanisms 
+TRINITY_DN6882_c1_g1	all4480	5.95e-134	189/300(63.00)	392	Nos	COG0382	4-hydroxybenzoate polyprenyltransferase and related prenyltransferases	[H]	METABOLISM	Coenzyme transport and metabolism 
+TRINITY_DN69_c0_g1	YML123c	5.52e-86	181/540(33.52)	283	Sce	COG0477	Permeases of the major facilitator superfamily	[GEPR]	--	--
+TRINITY_DN7010_c0_g1	alr2938	6.00e-16	40/72(55.56)	75	Nos	COG0605	Superoxide dismutase	[P]	METABOLISM	Inorganic ion transport and metabolism 
+TRINITY_DN7010_c0_g2	slr1516	1.23e-37	71/124(57.26)	134	Syn	COG0605	Superoxide dismutase	[P]	METABOLISM	Inorganic ion transport and metabolism 
+TRINITY_DN7020_c0_g1	YPR161c	1.92e-09	47/165(28.48)	63	Sce	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN7126_c2_g2	STM4418	1.40e-41	130/480(27.08)	159	Sty	COG0477	Permeases of the major facilitator superfamily	[GEPR]	--	--
+TRINITY_DN71822_c0_g1	BS_yloB	6.21e-159	349/985(35.43)	499	Bsu	COG0474	Cation transport ATPase	[P]	METABOLISM	Inorganic ion transport and metabolism 
+TRINITY_DN723_c0_g1	all4985	5.38e-240	343/722(47.51)	699	Nos	COG0438	Glycosyltransferase	[M]	CELLULAR PROCESSES AND SIGNALING	Cell wall/membrane/envelope biogenesis 
+TRINITY_DN7275_c1_g1	SPAC26F1.13c	2.91e-13	34/53(64.15)	76	Spo	COG0495	Leucyl-tRNA synthetase	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN7369_c0_g2	L140856	3.67e-55	140/455(30.77)	197	Lla	COG0477	Permeases of the major facilitator superfamily	[GEPR]	--	--
+TRINITY_DN74547_c0_g1	lin2067	2.15e-82	137/275(49.82)	254	Lin	COG0005	Purine nucleoside phosphorylase	[F]	METABOLISM	Nucleotide transport and metabolism 
+TRINITY_DN7616_c0_g1	SPCC1739.13	0.0	476/649(73.34)	922	Spo	COG0443	Molecular chaperone	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+TRINITY_DN130638_c0_g1	YBR241c	2.53e-40	123/420(29.29)	157	Sce	COG0477	Permeases of the major facilitator superfamily	[GEPR]	--	--
+TRINITY_DN77_c0_g2	YPO3516	7.82e-100	181/315(57.46)	309	Ype	COG0039	Malate/lactate dehydrogenases	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN8259_c0_g1	alr4354	7.37e-69	129/368(35.05)	233	Nos	COG4638	Phenylpropionate dioxygenase and related ring-hydroxylating dioxygenases, large terminal subunit	[PR]	--	--
+TRINITY_DN8382_c0_g2	ECU11g1500	7.73e-13	64/224(28.57)	71	Ecu	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN83971_c0_g1	SPAPJ698.02c	1.09e-88	130/207(62.80)	268	Spo	COG0052	Ribosomal protein S2	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN8653_c0_g1	all2302	6.78e-29	102/322(31.68)	120	Nos	COG3621	Patatin	[R]	POORLY CHARACTERIZED	General function prediction only 
+TRINITY_DN8687_c0_g1	alr1803	1.74e-85	145/286(50.70)	266	Nos	COG0500	SAM-dependent methyltransferases	[QR]	--	--
+TRINITY_DN870_c0_g1	MT1781	1.24e-54	146/481(30.35)	201	MtC	COG0659	Sulfate permease and related transporters (MFS superfamily)	[P]	METABOLISM	Inorganic ion transport and metabolism 
+TRINITY_DN88967_c0_g1	BH0916_1	7.04e-19	90/353(25.50)	90	Bha	COG3325	Chitinase	[G]	METABOLISM	Carbohydrate transport and metabolism 
+TRINITY_DN90142_c0_g1	SPBP8B7.03c	5.31e-143	203/338(60.06)	415	Spo	COG0088	Ribosomal protein L4	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN9016_c0_g1	BS_yloP_1	7.04e-15	62/233(26.61)	79	Bsu	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN91184_c0_g1	SMc03983	2.56e-103	170/335(50.75)	313	Sme	COG3588	Fructose-1,6-bisphosphate aldolase	[G]	METABOLISM	Carbohydrate transport and metabolism 
+TRINITY_DN9193_c0_g1	BH2504_1	3.92e-15	57/206(27.67)	79	Bha	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN95065_c0_g1	BS_pnbA	4.00e-63	175/532(32.89)	216	Bsu	COG2272	Carboxylesterase type B	[I]	METABOLISM	Lipid transport and metabolism 
+TRINITY_DN13425_c0_g1	Cgl0181	1.06e-09	63/244(25.82)	64	Cgl	COG0477	Permeases of the major facilitator superfamily	[GEPR]	--	--
+TRINITY_DN10068_c0_g1	mlr0365	1.97e-12	100/380(26.32)	70	Mlo	COG1252	NADH dehydrogenase, FAD-containing subunit	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN10113_c0_g1	ECU11g1500	1.88e-14	62/209(29.67)	77	Ecu	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN13808_c0_g1	YOR231w	7.28e-17	72/274(26.28)	86	Sce	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN13848_c0_g1	AGl2706	4.46e-237	336/524(64.12)	672	Atu	COG4799	Acetyl-CoA carboxylase, carboxyltransferase component (subunits alpha and beta)	[I]	METABOLISM	Lipid transport and metabolism 
+TRINITY_DN13893_c0_g1	BH0539	4.23e-88	146/279(52.33)	285	Bha	COG1012	NAD-dependent aldehyde dehydrogenases	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN13905_c0_g1	YFL038c	1.75e-44	93/200(46.50)	154	Sce	COG1100	GTPase SAR1 and related small G proteins	[R]	POORLY CHARACTERIZED	General function prediction only 
+TRINITY_DN13956_c0_g1	all1865	2.00e-103	175/365(47.95)	316	Nos	COG1902	NADH:flavin oxidoreductases, Old Yellow Enzyme family	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN14225_c0_g1	DR1375	2.75e-123	209/503(41.55)	377	Dra	COG0366	Glycosidases	[G]	METABOLISM	Carbohydrate transport and metabolism 
+TRINITY_DN1458_c0_g1	SA1063_1	1.39e-17	66/204(32.35)	88	Sau	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN1458_c0_g2	SA1063_1	4.33e-16	63/200(31.50)	83	Sau	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN14991_c4_g1	SPAC13G6.02c	5.00e-90	135/237(56.96)	269	Spo	COG1890	Ribosomal protein S3AE	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN149_c0_g2	STM2037	2.00e-17	84/256(32.81)	83	Sty	COG0580	Glycerol uptake facilitator and related permeases (Major Intrinsic Protein Family)	[G]	METABOLISM	Carbohydrate transport and metabolism 
+TRINITY_DN15061_c0_g1	SPCC4F11.02	8.69e-32	91/252(36.11)	125	Spo	COG0631	Serine/threonine protein phosphatase	[T]	CELLULAR PROCESSES AND SIGNALING	Signal transduction mechanisms 
+TRINITY_DN15161_c0_g1	RSc2565	2.52e-30	73/203(35.96)	119	Rso	COG0454	Histone acetyltransferase HPA2 and related acetyltransferases	[KR]	--	--
+TRINITY_DN15219_c0_g1	SMc00013	1.09e-28	72/188(38.30)	117	Sme	COG1845	Heme/copper-type cytochrome/quinol oxidase, subunit 3	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN1521_c2_g1	BS_spoVK	1.50e-38	78/192(40.62)	147	Bsu	COG0464	ATPases of the AAA+ class	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+TRINITY_DN1529_c0_g1	SPCC74.03c	1.08e-14	65/221(29.41)	80	Spo	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN154812_c0_g1	alr4404	5.72e-65	109/218(50.00)	203	Nos	COG0450	Peroxiredoxin	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+TRINITY_DN1569_c1_g1	YGR028w	4.19e-67	130/285(45.61)	233	Sce	COG0464	ATPases of the AAA+ class	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+TRINITY_DN10181_c0_g1	alr2751	2.71e-42	82/185(44.32)	144	Nos	COG0702	Predicted nucleoside-diphosphate-sugar epimerases	[MG]	--	--
+TRINITY_DN10194_c0_g2	ECU11g1180	5.43e-31	121/415(29.16)	133	Ecu	COG1502	Phosphatidylserine/phosphatidylglycerophosphate/cardiolipin synthases and related enzymes	[I]	METABOLISM	Lipid transport and metabolism 
+TRINITY_DN103582_c0_g1	ECU11g1690	2.26e-36	56/111(50.45)	134	Ecu	COG5147	Myb superfamily proteins, including transcription factors and mRNA splicing factors	[KAD]	--	--
+TRINITY_DN1586_c2_g1	SPCC1739.13	4.42e-191	309/416(74.28)	549	Spo	COG0443	Molecular chaperone	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+TRINITY_DN1623_c0_g1	SPCC188.13c	2.14e-39	134/407(32.92)	159	Spo	COG0571	dsRNA-specific ribonuclease	[K]	INFORMATION STORAGE AND PROCESSING	Transcription 
+TRINITY_DN16338_c0_g1	CAC3503	3.66e-31	88/270(32.59)	121	Cac	COG0451	Nucleoside-diphosphate-sugar epimerases	[MG]	--	--
+TRINITY_DN1645_c0_g1	STM2037	1.80e-17	79/256(30.86)	84	Sty	COG0580	Glycerol uptake facilitator and related permeases (Major Intrinsic Protein Family)	[G]	METABOLISM	Carbohydrate transport and metabolism 
+TRINITY_DN17291_c0_g1	all1597	1.03e-13	36/93(38.71)	72	Nos	COG3239	Fatty acid desaturase	[I]	METABOLISM	Lipid transport and metabolism 
+TRINITY_DN17525_c0_g2	SPAPB8E5.06c	2.58e-191	261/395(66.08)	536	Spo	COG0087	Ribosomal protein L3	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN17705_c0_g1	YHR047c	1.87e-100	239/805(29.69)	337	Sce	COG0308	Aminopeptidase N	[E]	METABOLISM	Amino acid transport and metabolism 
+TRINITY_DN1796_c0_g1	SPAC9E9.09c	1.50e-156	229/470(48.72)	461	Spo	COG1012	NAD-dependent aldehyde dehydrogenases	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN10460_c0_g1	yeaB	3.61e-19	68/217(31.34)	85	Eco	COG0494	NTP pyrophosphohydrolases including oxidative damage repair enzymes	[LR]	--	--
+TRINITY_DN105208_c0_g1	Q0250	6.52e-37	79/220(35.91)	131	Sce	COG1622	Heme/copper-type cytochrome/quinol oxidases, subunit 2	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN10528_c0_g1	CAC1075	7.97e-28	88/231(38.10)	122	Cac	COG1472	Beta-glucosidase-related glycosidases	[G]	METABOLISM	Carbohydrate transport and metabolism 
+TRINITY_DN18620_c0_g1	lin1934_1	3.49e-11	59/218(27.06)	67	Lin	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN10591_c0_g1	YPO1502	5.95e-135	189/369(51.22)	403	Ype	COG1062	Zn-dependent alcohol dehydrogenases, class III	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN1060_c0_g1	SSO2057	7.80e-08	57/185(30.81)	57	Sso	COG0477	Permeases of the major facilitator superfamily	[GEPR]	--	--
+TRINITY_DN10638_c0_g1	CAC1728_1	1.57e-16	62/220(28.18)	84	Cac	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN10714_c0_g1	BS_yxcC	5.75e-79	158/454(34.80)	261	Bsu	COG0477	Permeases of the major facilitator superfamily	[GEPR]	--	--
+TRINITY_DN108189_c0_g1	ECs4109	1.02e-115	187/313(59.74)	342	Ecs	COG0039	Malate/lactate dehydrogenases	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN10842_c0_g1	SPCC1739.13	0.0	498/645(77.21)	939	Spo	COG0443	Molecular chaperone	[O]	CELLULAR PROCESSES AND SIGNALING	Posttranslational modification, protein turnover, chaperones 
+TRINITY_DN19679_c1_g1	RC0359	2.58e-50	108/298(36.24)	175	Rco	COG1290	Cytochrome b subunit of the bc complex	[C]	METABOLISM	Energy production and conversion 
+TRINITY_DN19932_c0_g1	BH2504_1	1.96e-14	63/225(28.00)	78	Bha	COG0515	Serine/threonine protein kinase	[RTKL]	--	--
+TRINITY_DN199997_c0_g1	AGc841	7.23e-18	71/248(28.63)	83	Atu	COG0580	Glycerol uptake facilitator and related permeases (Major Intrinsic Protein Family)	[G]	METABOLISM	Carbohydrate transport and metabolism 
+TRINITY_DN2035_c2_g1	SPCP31B10.07	0.0	573/849(67.49)	1152	Spo	COG0480	Translation elongation factors (GTPases)	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN207562_c0_g1	SPAPB8E5.06c	2.26e-190	264/395(66.84)	534	Spo	COG0087	Ribosomal protein L3	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN2106_c1_g1	PA3628	1.89e-106	157/278(56.47)	316	Pae	COG0627	Predicted esterase	[R]	POORLY CHARACTERIZED	General function prediction only 
+TRINITY_DN2118_c0_g1	PA0567	1.10e-12	28/46(60.87)	62	Pae	COG0401	Uncharacterized homolog of Blt101	[S]	POORLY CHARACTERIZED	Function unknown 
+TRINITY_DN11282_c0_g1	RSp1223	1.01e-56	122/317(38.49)	201	Rso	COG2223	Nitrate/nitrite transporter	[P]	METABOLISM	Inorganic ion transport and metabolism 
+TRINITY_DN212916_c0_g1	YHR203c	1.48e-138	187/261(71.65)	392	Sce	COG1471	Ribosomal protein S4E	[J]	INFORMATION STORAGE AND PROCESSING	Translation, ribosomal structure and biogenesis 
+TRINITY_DN21574_c0_g1	SPBC1703.10	1.06e-51	82/188(43.62)	174	Spo	COG1100	GTPase SAR1 and related small G proteins	[R]	POORLY CHARACTERIZED	General function prediction only 
+TRINITY_DN2171_c0_g1	SPBC31F10.06c	1.04e-11	27/45(60.00)	67	Spo	COG1100	GTPase SAR1 and related small G proteins	[R]	POORLY CHARACTERIZED	General function prediction only 
+TRINITY_DN11552_c0_g1	SPBC216.05	2.02e-142	346/1108(31.23)	501	Spo	COG5032	Phosphatidylinositol kinase and protein kinases of the PI-3 kinase family	[TDBLU]	--	--
+TRINITY_DN11583_c0_g1	AGc2890	2.95e-26	88/369(23.85)	115	Atu	COG2124	Cytochrome P450	[Q]	METABOLISM	Secondary metabolites biosynthesis, transport and catabolism 

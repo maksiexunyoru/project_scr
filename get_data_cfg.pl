@@ -1,1 +1,1 @@
-config/get_data_cfg.pl
+/share/work/wanghj/project_scr/config/get_data_cfg.pl
